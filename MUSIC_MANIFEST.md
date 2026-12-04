@@ -40,3 +40,7 @@
 用户 MP3 完整复制，无重编码，源/目标 SHA256 一致；Unity Streaming 导入，循环 0 → 曲尾，沿用双源淡入淡出、DSP 时间轴与音量存档。资源位于 Resources 内，不依赖 Downloads 或联网播放。未宣称无缝循环、逐小节精调或真人通关试听已完成。
 Unity 2022.3.62f3c1 编译通过，10 条曲目可由运行时 Resources.Load<AudioClip> 加载，七位 Boss 的实际音频 SHA256 均不同。验证输出 Verification/BossMusicValidation.txt；Cloud Heaven 菜单“验证七位Boss音乐不重复”可重新检查。
 旧资源站 BGM 已退出当前曲库；历史来源/许可保留在 MUSIC_MANIFEST_HISTORY_20261201.md。此前七首哈希沿用 AUDIO_HASHES.json / AUDIO_ADDITIONS_20261202.json，本轮新增两首见 AUDIO_BOSS_UNIQUE_20261202.json。修改前配置备份位于工程父目录 Music_BossDistinct_Backup_20261202.zip。
+
+## 公开源码分发记录
+
+2026-12-05，用户分别确认原有九首录音以及 IOSYS《Gorgeous Guardian》、IRON ATTACK!《Magic Masquerade (インスト)》共十一首原始 MP3 均可随公开 Unity 源码分发。此记录依据用户确认。

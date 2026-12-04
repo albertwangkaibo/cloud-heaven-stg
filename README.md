@@ -2,6 +2,10 @@
 
 《游戏开发基础》期末考查第 6 题，2D 飞行射击。背景取材于重庆北碚与西南大学。本作是非官方同人游戏。
 
+## 下载 Windows 版
+
+[下载 Windows 64 位 ZIP](https://github.com/albertwangkaibo/cloud-heaven-stg/releases/download/course-final/CloudHeaven-Windows-x64.zip)。解压后打开 CloudHeaven 文件夹，双击 CloudHeaven.exe。
+
 ## 在 Unity 中运行
 
 1. 使用 Unity Hub 添加本仓库根目录，选择 Unity 2022.3.62f3c1。
