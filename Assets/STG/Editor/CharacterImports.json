@@ -1,0 +1,655 @@
+{
+  "entries": [
+    {
+      "key": "Portraits/Reimu",
+      "path": "Assets/Art/Portraits/Reimu/neutral.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Portraits/Reimu_cutin",
+      "path": "Assets/Art/Portraits/Reimu/cutin.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Portraits/Marisa",
+      "path": "Assets/Art/Portraits/Marisa/neutral.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Portraits/Marisa_cutin",
+      "path": "Assets/Art/Portraits/Marisa/cutin.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Portraits/Qingyun",
+      "path": "Assets/Art/Portraits/Qingyun/neutral.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Portraits/Qingyun_cutin",
+      "path": "Assets/Art/Portraits/Qingyun/cutin.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Portraits/Dengli_neutral",
+      "path": "Assets/Art/Portraits/Dengli/neutral.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Portraits/Dengli",
+      "path": "Assets/Art/Portraits/Dengli/cutin.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Portraits/Dengli_smug",
+      "path": "Assets/Art/Portraits/Dengli/smug.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Portraits/Dengli_angry",
+      "path": "Assets/Art/Portraits/Dengli/angry.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Portraits/Dengli_surprised",
+      "path": "Assets/Art/Portraits/Dengli/surprised.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Expressions/Reimu_neutral",
+      "path": "Assets/Art/Portraits/Reimu/Expressions/neutral.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Expressions/Reimu_happy",
+      "path": "Assets/Art/Portraits/Reimu/Expressions/happy.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Expressions/Reimu_surprised",
+      "path": "Assets/Art/Portraits/Reimu/Expressions/surprised.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Expressions/Reimu_smug",
+      "path": "Assets/Art/Portraits/Reimu/Expressions/smug.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Expressions/Reimu_angry",
+      "path": "Assets/Art/Portraits/Reimu/Expressions/angry.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Expressions/Reimu_defeated",
+      "path": "Assets/Art/Portraits/Reimu/Expressions/defeated.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Expressions/Marisa_neutral",
+      "path": "Assets/Art/Portraits/Marisa/Expressions/neutral.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Expressions/Marisa_happy",
+      "path": "Assets/Art/Portraits/Marisa/Expressions/happy.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Expressions/Marisa_surprised",
+      "path": "Assets/Art/Portraits/Marisa/Expressions/surprised.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Expressions/Marisa_smug",
+      "path": "Assets/Art/Portraits/Marisa/Expressions/smug.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Expressions/Marisa_angry",
+      "path": "Assets/Art/Portraits/Marisa/Expressions/angry.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Expressions/Marisa_defeated",
+      "path": "Assets/Art/Portraits/Marisa/Expressions/defeated.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Expressions/Qingyun_neutral",
+      "path": "Assets/Art/Portraits/Qingyun/Expressions/neutral.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Expressions/Qingyun_happy",
+      "path": "Assets/Art/Portraits/Qingyun/Expressions/happy.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Expressions/Qingyun_surprised",
+      "path": "Assets/Art/Portraits/Qingyun/Expressions/surprised.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Expressions/Qingyun_smug",
+      "path": "Assets/Art/Portraits/Qingyun/Expressions/smug.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Expressions/Qingyun_angry",
+      "path": "Assets/Art/Portraits/Qingyun/Expressions/angry.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Expressions/Qingyun_defeated",
+      "path": "Assets/Art/Portraits/Qingyun/Expressions/defeated.png",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Reimu_Idle0",
+      "path": "Assets/Art/Sprites/Players/Reimu/Idle0.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Reimu_Idle1",
+      "path": "Assets/Art/Sprites/Players/Reimu/Idle1.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Reimu_Idle2",
+      "path": "Assets/Art/Sprites/Players/Reimu/Idle2.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Reimu_Idle3",
+      "path": "Assets/Art/Sprites/Players/Reimu/Idle3.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Reimu_MoveLeft0",
+      "path": "Assets/Art/Sprites/Players/Reimu/MoveLeft0.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Reimu_MoveLeft1",
+      "path": "Assets/Art/Sprites/Players/Reimu/MoveLeft1.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Reimu_MoveLeft2",
+      "path": "Assets/Art/Sprites/Players/Reimu/MoveLeft2.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Reimu_MoveLeft3",
+      "path": "Assets/Art/Sprites/Players/Reimu/MoveLeft3.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Reimu_MoveRight0",
+      "path": "Assets/Art/Sprites/Players/Reimu/MoveRight0.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Reimu_MoveRight1",
+      "path": "Assets/Art/Sprites/Players/Reimu/MoveRight1.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Reimu_MoveRight2",
+      "path": "Assets/Art/Sprites/Players/Reimu/MoveRight2.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Reimu_MoveRight3",
+      "path": "Assets/Art/Sprites/Players/Reimu/MoveRight3.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Reimu_Cast0",
+      "path": "Assets/Art/Sprites/Players/Reimu/Cast0.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Reimu_Cast1",
+      "path": "Assets/Art/Sprites/Players/Reimu/Cast1.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Reimu_Cast2",
+      "path": "Assets/Art/Sprites/Players/Reimu/Cast2.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Reimu_Cast3",
+      "path": "Assets/Art/Sprites/Players/Reimu/Cast3.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Reimu_Hit0",
+      "path": "Assets/Art/Sprites/Players/Reimu/Hit0.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Reimu_Hit1",
+      "path": "Assets/Art/Sprites/Players/Reimu/Hit1.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Reimu_Hit2",
+      "path": "Assets/Art/Sprites/Players/Reimu/Hit2.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Reimu_Hit3",
+      "path": "Assets/Art/Sprites/Players/Reimu/Hit3.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Marisa_Idle0",
+      "path": "Assets/Art/Sprites/Players/Marisa/Idle0.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Marisa_Idle1",
+      "path": "Assets/Art/Sprites/Players/Marisa/Idle1.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Marisa_Idle2",
+      "path": "Assets/Art/Sprites/Players/Marisa/Idle2.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Marisa_Idle3",
+      "path": "Assets/Art/Sprites/Players/Marisa/Idle3.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Marisa_MoveLeft0",
+      "path": "Assets/Art/Sprites/Players/Marisa/MoveLeft0.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Marisa_MoveLeft1",
+      "path": "Assets/Art/Sprites/Players/Marisa/MoveLeft1.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Marisa_MoveLeft2",
+      "path": "Assets/Art/Sprites/Players/Marisa/MoveLeft2.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Marisa_MoveLeft3",
+      "path": "Assets/Art/Sprites/Players/Marisa/MoveLeft3.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Marisa_MoveRight0",
+      "path": "Assets/Art/Sprites/Players/Marisa/MoveRight0.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Marisa_MoveRight1",
+      "path": "Assets/Art/Sprites/Players/Marisa/MoveRight1.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Marisa_MoveRight2",
+      "path": "Assets/Art/Sprites/Players/Marisa/MoveRight2.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Marisa_MoveRight3",
+      "path": "Assets/Art/Sprites/Players/Marisa/MoveRight3.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Marisa_Cast0",
+      "path": "Assets/Art/Sprites/Players/Marisa/Cast0.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Marisa_Cast1",
+      "path": "Assets/Art/Sprites/Players/Marisa/Cast1.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Marisa_Cast2",
+      "path": "Assets/Art/Sprites/Players/Marisa/Cast2.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Marisa_Cast3",
+      "path": "Assets/Art/Sprites/Players/Marisa/Cast3.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Marisa_Hit0",
+      "path": "Assets/Art/Sprites/Players/Marisa/Hit0.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Marisa_Hit1",
+      "path": "Assets/Art/Sprites/Players/Marisa/Hit1.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Marisa_Hit2",
+      "path": "Assets/Art/Sprites/Players/Marisa/Hit2.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Marisa_Hit3",
+      "path": "Assets/Art/Sprites/Players/Marisa/Hit3.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Qingyun_Idle0",
+      "path": "Assets/Art/Sprites/Bosses/Qingyun/Idle0.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Qingyun_Idle1",
+      "path": "Assets/Art/Sprites/Bosses/Qingyun/Idle1.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Qingyun_Idle2",
+      "path": "Assets/Art/Sprites/Bosses/Qingyun/Idle2.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Qingyun_Idle3",
+      "path": "Assets/Art/Sprites/Bosses/Qingyun/Idle3.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Qingyun_MoveLeft0",
+      "path": "Assets/Art/Sprites/Bosses/Qingyun/MoveLeft0.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Qingyun_MoveLeft1",
+      "path": "Assets/Art/Sprites/Bosses/Qingyun/MoveLeft1.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Qingyun_MoveLeft2",
+      "path": "Assets/Art/Sprites/Bosses/Qingyun/MoveLeft2.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Qingyun_MoveLeft3",
+      "path": "Assets/Art/Sprites/Bosses/Qingyun/MoveLeft3.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Qingyun_MoveRight0",
+      "path": "Assets/Art/Sprites/Bosses/Qingyun/MoveRight0.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Qingyun_MoveRight1",
+      "path": "Assets/Art/Sprites/Bosses/Qingyun/MoveRight1.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Qingyun_MoveRight2",
+      "path": "Assets/Art/Sprites/Bosses/Qingyun/MoveRight2.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Qingyun_MoveRight3",
+      "path": "Assets/Art/Sprites/Bosses/Qingyun/MoveRight3.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Qingyun_Cast0",
+      "path": "Assets/Art/Sprites/Bosses/Qingyun/Cast0.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Qingyun_Cast1",
+      "path": "Assets/Art/Sprites/Bosses/Qingyun/Cast1.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Qingyun_Cast2",
+      "path": "Assets/Art/Sprites/Bosses/Qingyun/Cast2.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Qingyun_Cast3",
+      "path": "Assets/Art/Sprites/Bosses/Qingyun/Cast3.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Qingyun_Hit0",
+      "path": "Assets/Art/Sprites/Bosses/Qingyun/Hit0.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Qingyun_Hit1",
+      "path": "Assets/Art/Sprites/Bosses/Qingyun/Hit1.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Qingyun_Hit2",
+      "path": "Assets/Art/Sprites/Bosses/Qingyun/Hit2.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/Qingyun_Hit3",
+      "path": "Assets/Art/Sprites/Bosses/Qingyun/Hit3.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/LanternFairy_Idle0",
+      "path": "Assets/Art/Sprites/Enemies/LanternFairy/Idle0.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/LanternFairy_Idle1",
+      "path": "Assets/Art/Sprites/Enemies/LanternFairy/Idle1.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/LanternFairy_Idle2",
+      "path": "Assets/Art/Sprites/Enemies/LanternFairy/Idle2.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    },
+    {
+      "key": "Flight/LanternFairy_Idle3",
+      "path": "Assets/Art/Sprites/Enemies/LanternFairy/Idle3.png",
+      "pixel": true,
+      "ppu": 64,
+      "source": "用户提供AI生成图片；2026-12-01；裁切、透明去底及姿态变换"
+    }
+  ]
+}

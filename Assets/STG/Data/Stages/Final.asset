@@ -1,0 +1,265 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0efe8c238e266f245aff2d6376050a52, type: 3}
+  m_Name: Final
+  m_EditorClassIdentifier: 
+  timeline: {fileID: 11400000, guid: 5c66ce2ba6ce6004f9845553df86005b, type: 2}
+  stageId: Final
+  title: "Final Stage \xB7 \u7F19\u5CAD\u4E91\u971E\uFF0C\u5DF4\u5C71\u591C\u96E8"
+  location: "\u4E5D\u5CF0\u4E4B\u5DC5"
+  bossId: Jinhua
+  bossTitle: "\u60E7\u6015\u88AB\u9057\u5FD8\u7684\u53E4\u8001\u5C71\u795E"
+  storyPrefix: final
+  background: {fileID: 21300000, guid: cb14ab8afed96494aa200640d9ebb017, type: 3}
+  backgroundKey: Clouds
+  stageMusic: Mountain
+  bossMusic: Masquerade
+  stageDuration: 108
+  bossMoveAmplitude: 1.8
+  bossMoveSpeed: 0.5
+  phases:
+  - {fileID: 11400000, guid: c573b0527a68cdb4789a20de6506d1cd, type: 2}
+  - {fileID: 11400000, guid: c7d416b3ca1fc674ba724b59609fb799, type: 2}
+  - {fileID: 11400000, guid: 0f72940bf0678184f875914bc263b459, type: 2}
+  - {fileID: 11400000, guid: 2aa79ecd36f7cdc49a047b2aa2ff6171, type: 2}
+  waves:
+  - at: 2
+    enemy: BambooFairy
+    count: 4
+    path: 0
+    hp: 66
+    speed: 0.78
+    interval: 1.45
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 0
+  - at: 6.3
+    enemy: WindFairy
+    count: 4
+    path: 1
+    hp: 74
+    speed: 0.96
+    interval: 1.45
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 0
+  - at: 10.6
+    enemy: WindFairy
+    count: 5
+    path: 2
+    hp: 82
+    speed: 1.14
+    interval: 1.45
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 1
+  - at: 14.9
+    enemy: WindFairy
+    count: 4
+    path: 3
+    hp: 90
+    speed: 0.78
+    interval: 1.45
+    origin: {x: -4.2, y: 3.8}
+    spacing: 0.3
+    attack: 1
+  - at: 19.2
+    enemy: BambooFairy
+    count: 4
+    path: 4
+    hp: 66
+    speed: 0.96
+    interval: 1.45
+    origin: {x: 4.2, y: 3.8}
+    spacing: 0.3
+    attack: 2
+  - at: 23.5
+    enemy: WindFairy
+    count: 5
+    path: 0
+    hp: 74
+    speed: 1.14
+    interval: 1.45
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 2
+  - at: 27.8
+    enemy: WindFairy
+    count: 4
+    path: 1
+    hp: 82
+    speed: 0.78
+    interval: 1.45
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 3
+  - at: 32.1
+    enemy: WindFairy
+    count: 4
+    path: 2
+    hp: 90
+    speed: 0.96
+    interval: 1.45
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 3
+  - at: 36.4
+    enemy: BambooFairy
+    count: 5
+    path: 3
+    hp: 66
+    speed: 1.14
+    interval: 1.45
+    origin: {x: -4.2, y: 3.8}
+    spacing: 0.3
+    attack: 4
+  - at: 40.7
+    enemy: WindFairy
+    count: 4
+    path: 4
+    hp: 74
+    speed: 0.78
+    interval: 1.45
+    origin: {x: 4.2, y: 3.8}
+    spacing: 0.3
+    attack: 4
+  - at: 45
+    enemy: WindFairy
+    count: 4
+    path: 0
+    hp: 82
+    speed: 0.96
+    interval: 1.45
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 0
+  - at: 49.3
+    enemy: WindFairy
+    count: 5
+    path: 1
+    hp: 90
+    speed: 1.14
+    interval: 1.45
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 0
+  - at: 53.6
+    enemy: BambooFairy
+    count: 4
+    path: 2
+    hp: 66
+    speed: 0.78
+    interval: 1.45
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 1
+  - at: 57.9
+    enemy: WindFairy
+    count: 4
+    path: 3
+    hp: 74
+    speed: 0.96
+    interval: 1.45
+    origin: {x: -4.2, y: 3.8}
+    spacing: 0.3
+    attack: 1
+  - at: 62.2
+    enemy: WindFairy
+    count: 5
+    path: 4
+    hp: 82
+    speed: 1.14
+    interval: 1.45
+    origin: {x: 4.2, y: 3.8}
+    spacing: 0.3
+    attack: 2
+  - at: 66.5
+    enemy: WindFairy
+    count: 4
+    path: 0
+    hp: 90
+    speed: 0.78
+    interval: 1.45
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 2
+  - at: 70.8
+    enemy: BambooFairy
+    count: 4
+    path: 1
+    hp: 66
+    speed: 0.96
+    interval: 1.45
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 3
+  - at: 75.1
+    enemy: WindFairy
+    count: 5
+    path: 2
+    hp: 74
+    speed: 1.14
+    interval: 1.45
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 3
+  - at: 79.4
+    enemy: WindFairy
+    count: 4
+    path: 3
+    hp: 82
+    speed: 0.78
+    interval: 1.45
+    origin: {x: -4.2, y: 3.8}
+    spacing: 0.3
+    attack: 4
+  - at: 83.7
+    enemy: WindFairy
+    count: 4
+    path: 4
+    hp: 90
+    speed: 0.96
+    interval: 1.45
+    origin: {x: 4.2, y: 3.8}
+    spacing: 0.3
+    attack: 4
+  - at: 88
+    enemy: BambooFairy
+    count: 5
+    path: 0
+    hp: 66
+    speed: 1.14
+    interval: 1.45
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 0
+  - at: 92.3
+    enemy: WindFairy
+    count: 4
+    path: 1
+    hp: 74
+    speed: 0.78
+    interval: 1.45
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 0
+  - at: 96.6
+    enemy: WindFairy
+    count: 4
+    path: 2
+    hp: 82
+    speed: 0.96
+    interval: 1.45
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 1
+  extra: 0

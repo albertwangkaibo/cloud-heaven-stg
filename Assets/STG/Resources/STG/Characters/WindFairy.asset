@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5888af2131824a47bbeaa4c0ff04c2f, type: 3}
+  m_Name: WindFairy
+  m_EditorClassIdentifier: 
+  characterId: WindFairy
+  displayName: "\u5C71\u98CE\u5996\u7CBE"
+  provenance: "Jinyun_EnemySprites_Clean\uFF1BPNG\u56DB\u5E27\uFF0CGIF\u4EC5\u9884\u89C8"
+  qualityStatus: "\u7528\u6237\u6E05\u6670\u50CF\u7D20\u5019\u9009\uFF1Bpalette variation
+    of BambooFairy; shared wingbeat animation"
+  portrait: {fileID: 0}
+  cutin: {fileID: 0}
+  blink: {fileID: 0}
+  expressions: []
+  idle:
+  - {fileID: -1821421665, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+  - {fileID: 679632496, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+  - {fileID: 938205451, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+  - {fileID: -1818535296, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+  moveLeft:
+  - {fileID: -1821421665, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+  - {fileID: 679632496, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+  - {fileID: 938205451, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+  - {fileID: -1818535296, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+  moveRight:
+  - {fileID: -1821421665, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+  - {fileID: 679632496, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+  - {fileID: 938205451, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+  - {fileID: -1818535296, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+  cast:
+  - {fileID: -1821421665, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+  - {fileID: 679632496, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+  - {fileID: 938205451, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+  - {fileID: -1818535296, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+  hit:
+  - {fileID: -1821421665, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+  - {fileID: 679632496, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+  - {fileID: 938205451, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+  - {fileID: -1818535296, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+  controller: {fileID: 9100000, guid: 17a6eedd09495ef4b80e3ded74c9b33d, type: 2}
+  visualPrefab: {fileID: 283501279672693531, guid: 633de7f0b4b21854cae341f6d0f3ecc9, type: 3}
+  visualScale: 0.8
+  hitRadius: 0.055

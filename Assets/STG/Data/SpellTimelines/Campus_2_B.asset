@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a41e15856187a32498dde11b92810293, type: 3}
+  m_Name: Campus_2_B
+  m_EditorClassIdentifier: 
+  timeline: {fileID: 0}
+  theme: "\u4E0D\u50AC\u65E9\u516B\u7684\u8DEF\u706F\u5996\u7CBE / \u5929\u751F\u8DEF\u591C\u96E8"
+  image: "\u8DEF\u7B26\u300C\u5357\u5317\u533A\u65E0\u9650\u56DE\u5ECA\u300D"
+  primaryType: Amulet
+  secondaryType: SmallOrb
+  dodge: "\u89C2\u5BDF\u9876\u90E8\u7F3A\u53E3\uFF0C\u6BCF6\u79D2\u4E00\u6B21\u5C0F\u5E45\u6362\u9053\uFF1B\u63D0\u524D\u6A2A\u79FB\u5230\u95E8\u4E2D"
+  expectedDifficulty: "Normal \u5165\u95E8/\u9002\u5E94"
+  previousDifference: "\u7531 Petals \u6539\u4E3A GateWall\uFF0C\u907F\u5F39\u6307\u4EE4\u6539\u53D8"
+  secondaryDescription: "\u65E0\u53E0\u52A0\u526F\u653B\u51FB"
+  mechanism: 0
+  primaryColor: {r: 1, g: 0.82, b: 0.85, a: 1}
+  secondaryColor: {r: 0.7, g: 0.9, b: 1, a: 1}
+  levels:
+  - count: 5
+    aimedCount: 2
+    interval: 1.638
+    speed: 1.4025
+    spread: 54
+    gap: 2
+    warning: 1.6
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 5
+  - count: 7
+    aimedCount: 2
+    interval: 1.409
+    speed: 1.615
+    spread: 54
+    gap: 2
+    warning: 1.5
+    angularSpeed: 23
+    burstDelay: 1.6
+    burstCount: 6
+  - count: 9
+    aimedCount: 2
+    interval: 1.282
+    speed: 1.65
+    spread: 54
+    gap: 2
+    warning: 1.4
+    angularSpeed: 28
+    burstDelay: 1.6
+    burstCount: 7
+  - count: 11
+    aimedCount: 2
+    interval: 1.09
+    speed: 1.799
+    spread: 54
+    gap: 2
+    warning: 1.4
+    angularSpeed: 28
+    burstDelay: 1.6
+    burstCount: 7
+  cycle: 5.7
+  rest: 0
+  primaryEnabled: 1
+  secondaryEnabled: 1

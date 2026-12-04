@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a2c615e6d9d3fc4691cfc39b0032c5b, type: 3}
+  m_Name: Extra_4
+  m_EditorClassIdentifier: 
+  pulseSpacing:
+  - 0.68
+  - 0.73
+  - 0.88
+  sections:
+  - name: "两岸"
+    dodge: "两岸按先后升起，各自转向；穿第一侧弧口后沿交点外沿走。"
+    start: 0
+    emitters: 
+    exitRule: 0
+    moveAmplitude: 0.675
+    moveFrequency: 0.28
+    pulseStretch: 1
+  - name: "相向"
+    dodge: "两岸按先后升起，各自转向；穿第一侧弧口后沿交点外沿走。"
+    start: 2.58
+    emitters: 
+    exitRule: 0
+    moveAmplitude: 0.675
+    moveFrequency: 0.28
+    pulseStretch: 0.95
+  - name: "折出山口"
+    dodge: "两岸按先后升起，各自转向；穿第一侧弧口后沿交点外沿走。"
+    start: 6.26
+    emitters: 
+    exitRule: 0
+    moveAmplitude: 0.675
+    moveFrequency: 0.28
+    pulseStretch: 0.87
+  emitters: []
+  maxShots: 230
+  maxThreatArea: 5.2

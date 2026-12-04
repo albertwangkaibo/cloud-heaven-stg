@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a41e15856187a32498dde11b92810293, type: 3}
+  m_Name: Extra_3_B
+  m_EditorClassIdentifier: 
+  timeline: {fileID: 0}
+  theme: "\u7AEF\u7740\u76D6\u7897\u8336\u7684\u767E\u5E74\u6C5F\u68A6 / \u91D1\u521A\u7891\xB7\u5609\u9675\u6C5F"
+  image: "\u68A6\u7B26\u300C\u77F3\u5DF7\u91CC\u7684\u6162\u65F6\u95F4\u300D"
+  primaryType: Butterfly
+  secondaryType: SmallOrb
+  dodge: "\u89C2\u5BDF\u51CF\u901F\u9A7B\u7559\u6838\uFF0C\u4FDD\u7559\u7EB5\u5411\u7A7A\u95F4\uFF0C\u5728\u518D\u6B21\u52A0\u901F\u524D\u79FB\u52A8\u5230\u7F1D\u9699"
+  expectedDifficulty: "Normal \u540E\u6BB5/Extra\uFF0C\u4FDD\u5B88\u521D\u8C03"
+  previousDifference: "\u7531 DelayedTurn \u6539\u4E3A HoldRelease\uFF0C\u907F\u5F39\u6307\u4EE4\u6539\u53D8"
+  secondaryDescription: "\u65E0\u53E0\u52A0\u526F\u653B\u51FB"
+  mechanism: 10
+  primaryColor: {r: 1, g: 0.82, b: 0.85, a: 1}
+  secondaryColor: {r: 0.7, g: 0.9, b: 1, a: 1}
+  levels:
+  - count: 4
+    aimedCount: 2
+    interval: 1.638
+    speed: 1.4025
+    spread: 54
+    gap: 2
+    warning: 1.6
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 5
+  - count: 5
+    aimedCount: 2
+    interval: 1.409
+    speed: 1.615
+    spread: 54
+    gap: 2
+    warning: 1.5
+    angularSpeed: 23
+    burstDelay: 1.6
+    burstCount: 6
+  - count: 6
+    aimedCount: 2
+    interval: 1.282
+    speed: 1.65
+    spread: 54
+    gap: 2
+    warning: 1.4
+    angularSpeed: 28
+    burstDelay: 1.6
+    burstCount: 7
+  - count: 7
+    aimedCount: 2
+    interval: 1.09
+    speed: 1.799
+    spread: 54
+    gap: 2
+    warning: 1.4
+    angularSpeed: 28
+    burstDelay: 1.6
+    burstCount: 7
+  cycle: 5.7
+  rest: 0
+  primaryEnabled: 1
+  secondaryEnabled: 1

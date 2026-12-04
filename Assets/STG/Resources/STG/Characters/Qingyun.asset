@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5888af2131824a47bbeaa4c0ff04c2f, type: 3}
+  m_Name: Qingyun
+  m_EditorClassIdentifier: 
+  characterId: Qingyun
+  displayName: "\u9752\u7B60"
+  provenance: "\u7528\u6237Jinyun_Boss_Battle_Animations\uFF1B\u6807\u51C6128\u56DB\u683C/7FPS/Point/\u65E0\u635F\uFF1Bbamboo
+    flute and drifting hair\u3002Cast\u63A5\u72EC\u7ACB\u5439\u7B1B\u5E27\uFF0C\u670D\u9970\u5C11\u91CF\u5DEE\u5F02\u3002"
+  qualityStatus: "V3\u516D\u8868\u60C5\u7ACB\u7ED8 + \u72EC\u7ACB\u56DB\u59FF\u52BF\u6218\u6597\u91CD\u7ED8\u5019\u9009"
+  portrait: {fileID: 21300000, guid: 3adc97ff5b4579646898898f03e682ad, type: 3}
+  cutin: {fileID: 21300000, guid: 6c39c8bd6fea97246a1afda106a21a16, type: 3}
+  blink: {fileID: 0}
+  expressions:
+  - id: neutral
+    sprite: {fileID: 21300000, guid: 3adc97ff5b4579646898898f03e682ad, type: 3}
+    portrait: {fileID: 21300000, guid: 3adc97ff5b4579646898898f03e682ad, type: 3}
+    note: "V3\u72EC\u7ACB512\u900F\u660E\u534A\u8EAB\uFF0C\u516D\u8868\u60C5\u6574\u5957\u7ED1\u5B9A"
+  - id: happy
+    sprite: {fileID: 21300000, guid: d8c0e5c97dc3fbb44b649d2b11bbccd3, type: 3}
+    portrait: {fileID: 21300000, guid: d8c0e5c97dc3fbb44b649d2b11bbccd3, type: 3}
+    note: "V3\u72EC\u7ACB512\u900F\u660E\u534A\u8EAB\uFF0C\u516D\u8868\u60C5\u6574\u5957\u7ED1\u5B9A"
+  - id: angry
+    sprite: {fileID: 21300000, guid: 601488c57e8436c46967d28016927f2d, type: 3}
+    portrait: {fileID: 21300000, guid: 601488c57e8436c46967d28016927f2d, type: 3}
+    note: "V3\u72EC\u7ACB512\u900F\u660E\u534A\u8EAB\uFF0C\u516D\u8868\u60C5\u6574\u5957\u7ED1\u5B9A"
+  - id: surprised
+    sprite: {fileID: 21300000, guid: 0b6ee1f8f53107641b1cb3f4e27657e6, type: 3}
+    portrait: {fileID: 21300000, guid: 0b6ee1f8f53107641b1cb3f4e27657e6, type: 3}
+    note: "V3\u72EC\u7ACB512\u900F\u660E\u534A\u8EAB\uFF0C\u516D\u8868\u60C5\u6574\u5957\u7ED1\u5B9A"
+  - id: smug
+    sprite: {fileID: 21300000, guid: 6c39c8bd6fea97246a1afda106a21a16, type: 3}
+    portrait: {fileID: 21300000, guid: 6c39c8bd6fea97246a1afda106a21a16, type: 3}
+    note: "V3\u72EC\u7ACB512\u900F\u660E\u534A\u8EAB\uFF0C\u516D\u8868\u60C5\u6574\u5957\u7ED1\u5B9A"
+  - id: defeated
+    sprite: {fileID: 21300000, guid: 05adb40b68b7eb74cbfbec9c9351d664, type: 3}
+    portrait: {fileID: 21300000, guid: 05adb40b68b7eb74cbfbec9c9351d664, type: 3}
+    note: "V3\u72EC\u7ACB512\u900F\u660E\u534A\u8EAB\uFF0C\u516D\u8868\u60C5\u6574\u5957\u7ED1\u5B9A"
+  idle:
+  - {fileID: 2106034751, guid: 701381171c3160d4dad0c67804ed1557, type: 3}
+  - {fileID: -1843632587, guid: 701381171c3160d4dad0c67804ed1557, type: 3}
+  - {fileID: 1187306297, guid: 701381171c3160d4dad0c67804ed1557, type: 3}
+  - {fileID: -581769640, guid: 701381171c3160d4dad0c67804ed1557, type: 3}
+  moveLeft:
+  - {fileID: 2106034751, guid: 701381171c3160d4dad0c67804ed1557, type: 3}
+  - {fileID: -1843632587, guid: 701381171c3160d4dad0c67804ed1557, type: 3}
+  - {fileID: 1187306297, guid: 701381171c3160d4dad0c67804ed1557, type: 3}
+  - {fileID: -581769640, guid: 701381171c3160d4dad0c67804ed1557, type: 3}
+  moveRight:
+  - {fileID: 2106034751, guid: 701381171c3160d4dad0c67804ed1557, type: 3}
+  - {fileID: -1843632587, guid: 701381171c3160d4dad0c67804ed1557, type: 3}
+  - {fileID: 1187306297, guid: 701381171c3160d4dad0c67804ed1557, type: 3}
+  - {fileID: -581769640, guid: 701381171c3160d4dad0c67804ed1557, type: 3}
+  cast:
+  - {fileID: 1979713879, guid: 59bb7e8e39522e0479755caa1e8c7a7e, type: 3}
+  - {fileID: -1489612032, guid: 59bb7e8e39522e0479755caa1e8c7a7e, type: 3}
+  - {fileID: -733608138, guid: 59bb7e8e39522e0479755caa1e8c7a7e, type: 3}
+  - {fileID: -1547566518, guid: 59bb7e8e39522e0479755caa1e8c7a7e, type: 3}
+  hit:
+  - {fileID: 2106034751, guid: 701381171c3160d4dad0c67804ed1557, type: 3}
+  - {fileID: -1843632587, guid: 701381171c3160d4dad0c67804ed1557, type: 3}
+  - {fileID: 1187306297, guid: 701381171c3160d4dad0c67804ed1557, type: 3}
+  - {fileID: -581769640, guid: 701381171c3160d4dad0c67804ed1557, type: 3}
+  controller: {fileID: 9100000, guid: 893fbd9e8813c864fbc99151daae8260, type: 2}
+  visualPrefab: {fileID: 5583632198465778370, guid: 9bcbe2c4505b3f64b9620db8e55dd982, type: 3}
+  visualScale: 0.8
+  hitRadius: 0.43
+  spellColor: {r: 0.4, g: 1, b: 0.5, a: 1}

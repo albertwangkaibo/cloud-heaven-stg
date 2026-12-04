@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a2c615e6d9d3fc4691cfc39b0032c5b, type: 3}
+  m_Name: Final_2
+  m_EditorClassIdentifier: 
+  pulseSpacing:
+  - 0.64
+  - 0.78
+  - 1.22
+  sections:
+  - name: "错位"
+    dodge: "先在两界速度差里穿过，细光标出缝线后移到警示线外。"
+    start: 0
+    emitters: 
+    exitRule: 0
+    moveAmplitude: 0.675
+    moveFrequency: 0.421
+    pulseStretch: 1
+  - name: "界缝"
+    dodge: "先在两界速度差里穿过，细光标出缝线后移到警示线外。"
+    start: 2.34
+    emitters: 
+    exitRule: 0
+    moveAmplitude: 0.675
+    moveFrequency: 0.421
+    pulseStretch: 1.03
+  - name: "折线"
+    dodge: "先在两界速度差里穿过，细光标出缝线后移到警示线外。"
+    start: 6.05
+    emitters: 
+    exitRule: 0
+    moveAmplitude: 0.675
+    moveFrequency: 0.421
+    pulseStretch: 0.94
+  emitters: []
+  maxShots: 205
+  maxThreatArea: 4.7

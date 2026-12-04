@@ -1,0 +1,204 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0efe8c238e266f245aff2d6376050a52, type: 3}
+  m_Name: Bamboo
+  m_EditorClassIdentifier: 
+  timeline: {fileID: 11400000, guid: 494dcf1d139c338468e89842bd2c6bd1, type: 2}
+  stageId: Bamboo
+  title: "Stage 2 \xB7 \u7AF9\u6D77\u6DF1\u5904\u4E0D\u77E5\u5F52\u8DEF"
+  location: "\u767D\u4E91\u7AF9\u6D77"
+  bossId: Qingyun
+  bossTitle: "\u7AF9\u6D77\u7684\u8FF7\u9014\u5F15\u5BFC\u8005"
+  storyPrefix: bamboo
+  background: {fileID: 21300000, guid: ede299a029657294197de7ba93673296, type: 3}
+  backgroundKey: Bamboo
+  stageMusic: Bamboo
+  bossMusic: Bamboo
+  stageDuration: 84
+  bossMoveAmplitude: 1.4
+  bossMoveSpeed: 0.5
+  phases:
+  - {fileID: 11400000, guid: 71336b9146fbf7d4dac3cdf716edac52, type: 2}
+  - {fileID: 11400000, guid: 8023a04735b60f14c82dd07975ba3780, type: 2}
+  - {fileID: 11400000, guid: 4edee34aa7b171a4f8e5e70406175a0a, type: 2}
+  waves:
+  - at: 2
+    enemy: BambooFairy
+    count: 3
+    path: 1
+    hp: 42
+    speed: 0.78
+    interval: 1.73
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 1
+  - at: 6.3
+    enemy: BambooFairy
+    count: 3
+    path: 2
+    hp: 50
+    speed: 0.96
+    interval: 1.73
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 1
+  - at: 10.6
+    enemy: BambooFairy
+    count: 4
+    path: 3
+    hp: 58
+    speed: 1.14
+    interval: 1.73
+    origin: {x: -4.2, y: 3.8}
+    spacing: 0.3
+    attack: 2
+  - at: 14.9
+    enemy: BambooFairy
+    count: 3
+    path: 4
+    hp: 66
+    speed: 0.78
+    interval: 1.73
+    origin: {x: 4.2, y: 3.8}
+    spacing: 0.3
+    attack: 2
+  - at: 19.2
+    enemy: BambooFairy
+    count: 3
+    path: 0
+    hp: 42
+    speed: 0.96
+    interval: 1.73
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 3
+  - at: 23.5
+    enemy: BambooFairy
+    count: 4
+    path: 1
+    hp: 50
+    speed: 1.14
+    interval: 1.73
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 3
+  - at: 27.8
+    enemy: BambooFairy
+    count: 3
+    path: 2
+    hp: 58
+    speed: 0.78
+    interval: 1.73
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 4
+  - at: 32.1
+    enemy: BambooFairy
+    count: 3
+    path: 3
+    hp: 66
+    speed: 0.96
+    interval: 1.73
+    origin: {x: -4.2, y: 3.8}
+    spacing: 0.3
+    attack: 4
+  - at: 36.4
+    enemy: BambooFairy
+    count: 4
+    path: 4
+    hp: 42
+    speed: 1.14
+    interval: 1.73
+    origin: {x: 4.2, y: 3.8}
+    spacing: 0.3
+    attack: 0
+  - at: 40.7
+    enemy: BambooFairy
+    count: 3
+    path: 0
+    hp: 50
+    speed: 0.78
+    interval: 1.73
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 0
+  - at: 45
+    enemy: BambooFairy
+    count: 3
+    path: 1
+    hp: 58
+    speed: 0.96
+    interval: 1.73
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 1
+  - at: 49.3
+    enemy: BambooFairy
+    count: 4
+    path: 2
+    hp: 66
+    speed: 1.14
+    interval: 1.73
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 1
+  - at: 53.6
+    enemy: BambooFairy
+    count: 3
+    path: 3
+    hp: 42
+    speed: 0.78
+    interval: 1.73
+    origin: {x: -4.2, y: 3.8}
+    spacing: 0.3
+    attack: 2
+  - at: 57.9
+    enemy: BambooFairy
+    count: 3
+    path: 4
+    hp: 50
+    speed: 0.96
+    interval: 1.73
+    origin: {x: 4.2, y: 3.8}
+    spacing: 0.3
+    attack: 2
+  - at: 62.2
+    enemy: BambooFairy
+    count: 4
+    path: 0
+    hp: 58
+    speed: 1.14
+    interval: 1.73
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 3
+  - at: 66.5
+    enemy: BambooFairy
+    count: 3
+    path: 1
+    hp: 66
+    speed: 0.78
+    interval: 1.73
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 3
+  - at: 70.8
+    enemy: BambooFairy
+    count: 3
+    path: 2
+    hp: 42
+    speed: 0.96
+    interval: 1.73
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 4
+  extra: 0

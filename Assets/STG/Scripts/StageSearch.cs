@@ -1,0 +1,10 @@
+using System.Collections.Generic;
+using UnityEngine;
+public static class StageSearch {
+ static readonly Vector2[] Moves={Vector2.zero,Vector2.left,Vector2.right,Vector2.up,Vector2.down,new Vector2(-1,1).normalized,new Vector2(1,1).normalized,new Vector2(-1,-1).normalized,new Vector2(1,-1).normalized};
+ public class Result {public bool success;public float survived,minClearance=999,dangerTime,maxSpeed;public int peak,spawned;public List<Vector2> path=new List<Vector2>(),commands=new List<Vector2>();}
+ public static Result Run(StageTimeline timeline,DanmakuRegistry registry,DanmakuDifficulty difficulty,Vector2 start){StageWorld w=new StageWorld(timeline,registry,difficulty);var result=new Result();Vector2 pos=start;result.path.Add(pos);const float dt=1f/120;const int ticks=24;while(!w.complete&&w.totalTime<timeline.duration+30){bool found=false;float best=-999;Vector2 chosen=Vector2.zero;
+   foreach(var move in Moves){var sim=w.Copy();Vector2 p=pos;float clearance=999;bool safe=true;for(int t=0;t<ticks;t++){var next=DanmakuSearch.Clamp(p+move*1.9f*dt);sim.Step(dt,next);clearance=Mathf.Min(clearance,sim.Clearance(p,next,.105f));if(clearance<0){safe=false;break;}p=next;}if(!safe)continue;float future=999;for(int t=0;t<36;t++){sim.Step(dt,p);future=Mathf.Min(future,sim.Clearance(p,p,.105f));}float score=Mathf.Min(clearance,1.2f)*2+Mathf.Clamp(future,-1,1)*1.4f-Mathf.Abs(p.x)*.025f-Mathf.Abs(p.y+3.1f)*.05f-(move==Vector2.zero?0:.025f);if(score>best){found=true;best=score;chosen=move;}}
+   if(!found){result.survived=w.totalTime;return result;}for(int t=0;t<ticks&&!w.complete;t++){var next=DanmakuSearch.Clamp(pos+chosen*1.9f*dt);w.Step(dt,next);float c=w.Clearance(pos,next,.07f);if(c<result.minClearance){result.minClearance=c;result.dangerTime=w.totalTime;}if(c<0){result.survived=w.totalTime;return result;}result.maxSpeed=Mathf.Max(result.maxSpeed,(next-pos).magnitude/dt);pos=next;}result.path.Add(pos);result.commands.Add(chosen);result.peak=w.peakShots;result.spawned=w.spawned;
+  }result.success=w.complete;result.survived=w.totalTime;return result;}
+}

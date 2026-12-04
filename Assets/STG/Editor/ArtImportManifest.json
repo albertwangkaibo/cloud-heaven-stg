@@ -1,0 +1,1428 @@
+{
+  "entries": [
+    {
+      "key": "Bullets/Rice_Red",
+      "path": "Assets/Art/Bullets/Rice_Red.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "186e7276d39dd47b5c30e4b342dcd844ed182b2c891535a4a7e228c151445bdc"
+    },
+    {
+      "key": "Bullets/Rice_Blue",
+      "path": "Assets/Art/Bullets/Rice_Blue.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "2430d412adc24fd3a7c88d6b5fd4dc306be2d72795344274b68e2d778da28113"
+    },
+    {
+      "key": "Bullets/Rice_Green",
+      "path": "Assets/Art/Bullets/Rice_Green.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "bad22d7b1af16eb0e6a2656d4ba051379b8d539d613f9ed99ffa77d5061185c2"
+    },
+    {
+      "key": "Bullets/Rice_Gold",
+      "path": "Assets/Art/Bullets/Rice_Gold.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "edbe4a049bd16ac6448291a63ca104ff3e982cec63901f5bffed029673762adc"
+    },
+    {
+      "key": "Bullets/Rice_Pink",
+      "path": "Assets/Art/Bullets/Rice_Pink.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "3b5bf4b2ab35c17aa3749219cd58d16023590a4003c06303269d7c3872efcb88"
+    },
+    {
+      "key": "Bullets/Rice_Cyan",
+      "path": "Assets/Art/Bullets/Rice_Cyan.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "9ed010feaffbf174a13a11a211a4e1b600bae3dac82070915189f6519ba838d5"
+    },
+    {
+      "key": "Bullets/Needle_Red",
+      "path": "Assets/Art/Bullets/Needle_Red.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "3504ef57c66888cd5c20aa63bc4090112aa3ca56f97b42a49bff2db67c16c32f"
+    },
+    {
+      "key": "Bullets/Needle_Blue",
+      "path": "Assets/Art/Bullets/Needle_Blue.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "8af24558649afe26bf35fa698192986e4dfc2aad7385a18d5cbdafb02bbe56b5"
+    },
+    {
+      "key": "Bullets/Needle_Green",
+      "path": "Assets/Art/Bullets/Needle_Green.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "190b337dc50edda2f87420e6d6303bc6b5194dfbe1f75975df9dd02b61eee9e7"
+    },
+    {
+      "key": "Bullets/Needle_Gold",
+      "path": "Assets/Art/Bullets/Needle_Gold.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "1801fe125a410ad168f0b4c8fa31b92eb93c235e8c97f0cc1efd66141dcc3484"
+    },
+    {
+      "key": "Bullets/Needle_Pink",
+      "path": "Assets/Art/Bullets/Needle_Pink.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "5b985160811e06c20620de8916fa865bbd3d909f36585750a605e41dc1d2140c"
+    },
+    {
+      "key": "Bullets/Needle_Cyan",
+      "path": "Assets/Art/Bullets/Needle_Cyan.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "ad1608091282a2b0dc3db9e946464f5d6298da7531abf84cb2c9fcfbcb982557"
+    },
+    {
+      "key": "Bullets/Butterfly_Red",
+      "path": "Assets/Art/Bullets/Butterfly_Red.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "b8c7dc3b09da322d1c01989166ba9ffd7d2e57b8f2db8670babf7d56f3888ddd"
+    },
+    {
+      "key": "Bullets/Butterfly_Blue",
+      "path": "Assets/Art/Bullets/Butterfly_Blue.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "b71857fa46b37a76f377f760b8c7c9ae830cfae722bbd06227e8f48d790acabc"
+    },
+    {
+      "key": "Bullets/Butterfly_Green",
+      "path": "Assets/Art/Bullets/Butterfly_Green.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "477bc11960e9a82e85259fb5e497de2a12d1989858b19c2a45a87dcccb206ce9"
+    },
+    {
+      "key": "Bullets/Butterfly_Gold",
+      "path": "Assets/Art/Bullets/Butterfly_Gold.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "c661e34b87cb52f05abb796c2261a9d6456d3d3fdc8ac1f758d1ad157671ff17"
+    },
+    {
+      "key": "Bullets/Butterfly_Pink",
+      "path": "Assets/Art/Bullets/Butterfly_Pink.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "0364320072aa645bd27a700804ec436e1a825be7a3609837e95543f64de68fed"
+    },
+    {
+      "key": "Bullets/Butterfly_Cyan",
+      "path": "Assets/Art/Bullets/Butterfly_Cyan.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "5ec923cbf5bfbbeda96f8ddcfb054de5e60c5ed2262d94ac6c9e40c25577f791"
+    },
+    {
+      "key": "Bullets/Star_Red",
+      "path": "Assets/Art/Bullets/Star_Red.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "d4726ceee3f5e8461ee20e4e5bb7c10f482285b1e7a36431d56af6c484064273"
+    },
+    {
+      "key": "Bullets/Star_Blue",
+      "path": "Assets/Art/Bullets/Star_Blue.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "cb0f06cdc199ff29955ef381a555d442bf8780b3378ab4c5f9120ddc229f387e"
+    },
+    {
+      "key": "Bullets/Star_Green",
+      "path": "Assets/Art/Bullets/Star_Green.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "06533529c0d7220c5588cb7a9882499628d21b5d3b8ce13c9dc120e2226eed3a"
+    },
+    {
+      "key": "Bullets/Star_Gold",
+      "path": "Assets/Art/Bullets/Star_Gold.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "63ebcb3498f1ba7ff16239e2aa97f33fbb58222769455ae661b48042a593c0fc"
+    },
+    {
+      "key": "Bullets/Star_Pink",
+      "path": "Assets/Art/Bullets/Star_Pink.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "1bf51c73a5874bdd3e86c6632b44ffa00d1c59b27efe1b60512acdaff4653338"
+    },
+    {
+      "key": "Bullets/Star_Cyan",
+      "path": "Assets/Art/Bullets/Star_Cyan.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "cb79590cd0f9972b18fe0be72f406d9e9de952e225a5d98e39048417bc4afe7c"
+    },
+    {
+      "key": "Bullets/Drop_Red",
+      "path": "Assets/Art/Bullets/Drop_Red.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "b216c53fcedb04aa712cd550526fda38f1f6abbc75accc6fd688bdd83c71f208"
+    },
+    {
+      "key": "Bullets/Drop_Blue",
+      "path": "Assets/Art/Bullets/Drop_Blue.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "9481b1002ed1a674f86ad695d5d7825cec3707cf09c0714642764f9c35de6ce9"
+    },
+    {
+      "key": "Bullets/Drop_Green",
+      "path": "Assets/Art/Bullets/Drop_Green.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "9defb5c6463e44c358ff92f7e26fe23cd4e3b09c796ca5f3edf61898fac933c5"
+    },
+    {
+      "key": "Bullets/Drop_Gold",
+      "path": "Assets/Art/Bullets/Drop_Gold.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "bf40208b2ec0db81add347b7fba624bd3cd4d8dcf79809e5ec1e07580d3887c4"
+    },
+    {
+      "key": "Bullets/Drop_Pink",
+      "path": "Assets/Art/Bullets/Drop_Pink.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "ed1f77ec354e4548d43d96b4ef55842a63d73618a2f89137532a9a2929f5d269"
+    },
+    {
+      "key": "Bullets/Drop_Cyan",
+      "path": "Assets/Art/Bullets/Drop_Cyan.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "0624206a4aa324eaecf41d62f522fd6c5a69a594564a136fe0428dfbdad1e5e0"
+    },
+    {
+      "key": "Bullets/Amulet_Red",
+      "path": "Assets/Art/Bullets/Amulet_Red.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "1d5b329cc28063a5615d626cdfe085288f043f7153272119a0751543e733286c"
+    },
+    {
+      "key": "Bullets/Amulet_Blue",
+      "path": "Assets/Art/Bullets/Amulet_Blue.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "73b7bfe6bcfb07353f1b05c5a0b067286f1424bbdf9f0a1114ec7dbe050c4e86"
+    },
+    {
+      "key": "Bullets/Amulet_Green",
+      "path": "Assets/Art/Bullets/Amulet_Green.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "883d52870f9a4a900c6d1d445c621cd8b50275838657036313b0f22055121b15"
+    },
+    {
+      "key": "Bullets/Amulet_Gold",
+      "path": "Assets/Art/Bullets/Amulet_Gold.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "9fdc12aab9aee3e4fda58089e28ccca99deec1e8190a49982aca0dfccb634592"
+    },
+    {
+      "key": "Bullets/Amulet_Pink",
+      "path": "Assets/Art/Bullets/Amulet_Pink.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "bca1e652c8db6a482f4b2d7f5730f695efb103e0e470c72a5fe627eeabc8c427"
+    },
+    {
+      "key": "Bullets/Amulet_Cyan",
+      "path": "Assets/Art/Bullets/Amulet_Cyan.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "d1826c5519dadadbe1980cacdfc8751d85866aacac24767c2259c8c150098383"
+    },
+    {
+      "key": "Bullets/Knife_Red",
+      "path": "Assets/Art/Bullets/Knife_Red.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "ac101fbbd5a88b27f3586c62c609d9f7a7c3e33ad9b880cf260cdc71a59cb6b0"
+    },
+    {
+      "key": "Bullets/Knife_Blue",
+      "path": "Assets/Art/Bullets/Knife_Blue.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "b792e3347e1e3be876595dd1dc6c52cf0551e7830ac9a57a9467469ab7ef3d03"
+    },
+    {
+      "key": "Bullets/Knife_Green",
+      "path": "Assets/Art/Bullets/Knife_Green.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "a4b76d280a4634eb2b1ada59d59d9e6736a896f350d0d16bd6ae0ba94eadf11a"
+    },
+    {
+      "key": "Bullets/Knife_Gold",
+      "path": "Assets/Art/Bullets/Knife_Gold.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "5036d3e702e3050ed3fdb6ff08b24ec29537039ed4dbe2dcc40f7eaa27212fd2"
+    },
+    {
+      "key": "Bullets/Knife_Pink",
+      "path": "Assets/Art/Bullets/Knife_Pink.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "4b2066482b47253fe2be22bb2165e4f494adbba75c844bc2d971f56461153b12"
+    },
+    {
+      "key": "Bullets/Knife_Cyan",
+      "path": "Assets/Art/Bullets/Knife_Cyan.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "0116f753f4bb10a22d4d2db21cf43647d0590d0d898e264f44d656601ac28abf"
+    },
+    {
+      "key": "Bullets/LargeOrb_Red",
+      "path": "Assets/Art/Bullets/LargeOrb_Red.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "c56b92c77afa0662d6ce502b7d66bc3db069e3b2eca5382e2fadd1c6c14f910e"
+    },
+    {
+      "key": "Bullets/LargeOrb_Blue",
+      "path": "Assets/Art/Bullets/LargeOrb_Blue.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "63f2a76a69ec54cd5c34862a62da53edceb12a6ccdb44093717e7385ec5e211f"
+    },
+    {
+      "key": "Bullets/LargeOrb_Green",
+      "path": "Assets/Art/Bullets/LargeOrb_Green.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "e62d218aba56e385cd4a5def2ddb53fba81e067edfae41e594784ad88700f29f"
+    },
+    {
+      "key": "Bullets/LargeOrb_Gold",
+      "path": "Assets/Art/Bullets/LargeOrb_Gold.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "604aa8e2fac235b945ae5b0db66674c96f107d27cdee71de6d39226e7b29cca7"
+    },
+    {
+      "key": "Bullets/LargeOrb_Pink",
+      "path": "Assets/Art/Bullets/LargeOrb_Pink.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "7d1f19ab4aa79723c2d5c385817fcaad7dfbac96b26444367e2058cf4f383d83"
+    },
+    {
+      "key": "Bullets/LargeOrb_Cyan",
+      "path": "Assets/Art/Bullets/LargeOrb_Cyan.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "832dea5db3f98fb0e35b211814b43255aa86daabd5c2fbb1b2933f46a3d3159a"
+    },
+    {
+      "key": "Bullets/SmallOrb_Red",
+      "path": "Assets/Art/Bullets/SmallOrb_Red.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "555734f3d9c04d6476948351bbaa5f7d164e8d453a91861fbab70205d40cea9e"
+    },
+    {
+      "key": "Bullets/SmallOrb_Blue",
+      "path": "Assets/Art/Bullets/SmallOrb_Blue.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "6e35baa563c31fc09f6d65aaf1ba404a69e97e97a3373e45b9f805aba64bb1a7"
+    },
+    {
+      "key": "Bullets/SmallOrb_Green",
+      "path": "Assets/Art/Bullets/SmallOrb_Green.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "64e81367c5ed10af1efed1dae7a5b6203d447d2544f306eb328cc37210b0331e"
+    },
+    {
+      "key": "Bullets/SmallOrb_Gold",
+      "path": "Assets/Art/Bullets/SmallOrb_Gold.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "e38e8cee52ef2596d77d4d60b9d88333e71f4cbcf9f033476fccd581d25a202e"
+    },
+    {
+      "key": "Bullets/SmallOrb_Pink",
+      "path": "Assets/Art/Bullets/SmallOrb_Pink.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "2db8eb5206f58a5bc14dfa227aa56d39f68c9b45881ff1472fbc35c6e1901109"
+    },
+    {
+      "key": "Bullets/SmallOrb_Cyan",
+      "path": "Assets/Art/Bullets/SmallOrb_Cyan.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "3abe08cb2212e9c7aaa325756e5f33ebcea76c3ec9759cfeb92cfcdcd463bceb"
+    },
+    {
+      "key": "Bullets/Ring_Red",
+      "path": "Assets/Art/Bullets/Ring_Red.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "35ca14e8c05420090cadb0d988350d6a8817a8a4a471c28736165784b433c36d"
+    },
+    {
+      "key": "Bullets/Ring_Blue",
+      "path": "Assets/Art/Bullets/Ring_Blue.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "72205c759fb92fb1972b2be5e26a1c1fcccab175c6e6ced4efa4cca659663e20"
+    },
+    {
+      "key": "Bullets/Ring_Green",
+      "path": "Assets/Art/Bullets/Ring_Green.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "fd838592079e0cb553318d527a918296f73812c630c415bb094f03769f2f0c15"
+    },
+    {
+      "key": "Bullets/Ring_Gold",
+      "path": "Assets/Art/Bullets/Ring_Gold.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "df17369b6005bf905bd81a37efc154cd087c13b15f90213ae93a93f08847d76f"
+    },
+    {
+      "key": "Bullets/Ring_Pink",
+      "path": "Assets/Art/Bullets/Ring_Pink.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "4e33a5b4679dec0ea6874fad8b2f9d4fb41f0d6ced371c10c0d8d2f30568bc82"
+    },
+    {
+      "key": "Bullets/Ring_Cyan",
+      "path": "Assets/Art/Bullets/Ring_Cyan.png",
+      "source": "Ryann Thierry / MKII Shot Sheet",
+      "pixel": true,
+      "sha256": "8e27d6aa81057b9bef0c6f2c65b091f5ba8666c31246f14bf25fb1b8b53c5dbf"
+    },
+    {
+      "key": "Bullets/RiceRed",
+      "path": "Assets/Art/Bullets/Rice_Red.png",
+      "source": "Ryann Thierry / MKII",
+      "pixel": true
+    },
+    {
+      "key": "Bullets/RiceCyan",
+      "path": "Assets/Art/Bullets/Rice_Cyan.png",
+      "source": "Ryann Thierry / MKII",
+      "pixel": true
+    },
+    {
+      "key": "Bullets/RoundGold",
+      "path": "Assets/Art/Bullets/SmallOrb_Gold.png",
+      "source": "Ryann Thierry / MKII",
+      "pixel": true
+    },
+    {
+      "key": "Bullets/StarPink",
+      "path": "Assets/Art/Bullets/Star_Pink.png",
+      "source": "Ryann Thierry / MKII",
+      "pixel": true
+    },
+    {
+      "key": "Bullets/Amulet",
+      "path": "Assets/Art/Bullets/Amulet_Red.png",
+      "source": "Ryann Thierry / MKII",
+      "pixel": true
+    },
+    {
+      "key": "Bullets/Laser",
+      "path": "Assets/Art/Bullets/Laser.png",
+      "source": "Void dancer",
+      "pixel": true,
+      "sha256": "6567da32eebc74c24f26199adae15f1a57b47d219e6a42be6cd8ae527d7a113b"
+    },
+    {
+      "key": "Portraits/Reimu",
+      "path": "Assets/Art/Portraits/Reimu_Neutral.png",
+      "source": "Ryogo / p-lux.net",
+      "pixel": false,
+      "sha256": "01d46258ac0b96215833ccc83653b443e887a48a990946310621a6a755492ca4"
+    },
+    {
+      "key": "Characters/Reimu_Portrait",
+      "path": "Assets/Art/Portraits/Reimu_Neutral.png",
+      "source": "Ryogo / p-lux.net",
+      "pixel": false
+    },
+    {
+      "key": "Portraits/Marisa",
+      "path": "Assets/Art/Portraits/Marisa_Neutral.png",
+      "source": "Ryogo / p-lux.net",
+      "pixel": false,
+      "sha256": "391bac10f4209abc48011e2499552fb3ad6e25ea4b11896b4a536365d6e254a6"
+    },
+    {
+      "key": "Characters/Marisa_Portrait",
+      "path": "Assets/Art/Portraits/Marisa_Neutral.png",
+      "source": "Ryogo / p-lux.net",
+      "pixel": false
+    },
+    {
+      "key": "Portraits/Daiyousei",
+      "path": "Assets/Art/Portraits/Daiyousei_Neutral.png",
+      "source": "Ryogo / p-lux.net",
+      "pixel": false,
+      "sha256": "3365fddd0517f04e3e728d318a6115e0d2d1b7b796f06b2e7a55b50103c29156"
+    },
+    {
+      "key": "Characters/Daiyousei_Portrait",
+      "path": "Assets/Art/Portraits/Daiyousei_Neutral.png",
+      "source": "Ryogo / p-lux.net",
+      "pixel": false
+    },
+    {
+      "key": "Characters/Reimu_Idle0",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Up_Idle0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "563baad560ca8bcb7e3a4426740678dbc784dfc14853f0a68fd3231075ed3365"
+    },
+    {
+      "key": "Characters/Reimu_Idle1",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Up_Idle1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "f574a4afd98d06d437d07e66fe6c42e27aba01646d24bd597c3a5792f789f713"
+    },
+    {
+      "key": "Characters/Reimu_Down_Idle0",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Down_Idle0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "987ac5e23990566400b9fecdbb16e6efe21aa696dc1713e0f707a109d20a08a0"
+    },
+    {
+      "key": "Characters/Reimu_Down_Idle1",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Down_Idle1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "f04fd74a7395a5937fc9f5f63fc097d83ff80d99920fa147de73564c9934bd8c"
+    },
+    {
+      "key": "Characters/Reimu_Left_Idle0",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Left_Idle0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "428027f4010cf640f46b8ac14a5c0ca0f0fb41037c95744d556e2dcdd468a4f9"
+    },
+    {
+      "key": "Characters/Reimu_Left_Idle1",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Left_Idle1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "f39012b89fef8e95f34c221299b619199fc5f1d9b48dca8dca00b2f087745676"
+    },
+    {
+      "key": "Characters/Reimu_Right_Idle0",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Right_Idle0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "64e4e8f4c259210a65411e81619d110083a30d9f29a3becc900154c15599695a"
+    },
+    {
+      "key": "Characters/Reimu_Right_Idle1",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Right_Idle1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "ffe14348551ddca1f5237b216eac760e66993dc9c4ccfeca3e63a2b921f3a61f"
+    },
+    {
+      "key": "Characters/Reimu_Walk0",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Up_Walk0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "32a8695cd2cf7e46341c45a2ad2f5bdfa4d245fe35b80657401ed9492fa60dbd"
+    },
+    {
+      "key": "Characters/Reimu_Walk1",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Up_Walk1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "21aae0d04b1994e828670213747e259c4e97e8601ec62f1c53376991d8e3b681"
+    },
+    {
+      "key": "Characters/Reimu_Walk2",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Up_Walk2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "32a8695cd2cf7e46341c45a2ad2f5bdfa4d245fe35b80657401ed9492fa60dbd"
+    },
+    {
+      "key": "Characters/Reimu_Walk3",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Up_Walk3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "da18d6676c3db5ae37a9187dd88485750525176e339eeb58168218dcc998bf10"
+    },
+    {
+      "key": "Characters/Reimu_Down_Walk0",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Down_Walk0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "2fe8372523d066668ef9ef56a1dd611271edb1680e2cdd25418659cc07893796"
+    },
+    {
+      "key": "Characters/Reimu_Down_Walk1",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Down_Walk1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "ec80ee0238e10968421f48e1e86f6b2bbf29bd71c374c2e301ea0ee80b2ea794"
+    },
+    {
+      "key": "Characters/Reimu_Down_Walk2",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Down_Walk2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "2fe8372523d066668ef9ef56a1dd611271edb1680e2cdd25418659cc07893796"
+    },
+    {
+      "key": "Characters/Reimu_Down_Walk3",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Down_Walk3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "8cdcbad824e7fbc8e26eb0184d570973b2d28cc161b017f5e4ab71c0c2ad8405"
+    },
+    {
+      "key": "Characters/Reimu_Left_Walk0",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Left_Walk0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "50bf27d4b2d75eaf2ce2357e9bde53adf84a80356e1fd8daa5713cb764a850fb"
+    },
+    {
+      "key": "Characters/Reimu_Left_Walk1",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Left_Walk1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "1d43dfc304aec5c65cd22723316a35d87b0248224ab4036ce119632041934027"
+    },
+    {
+      "key": "Characters/Reimu_Left_Walk2",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Left_Walk2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "50bf27d4b2d75eaf2ce2357e9bde53adf84a80356e1fd8daa5713cb764a850fb"
+    },
+    {
+      "key": "Characters/Reimu_Left_Walk3",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Left_Walk3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "aba7649b864c3e75e601b2663bbaa99c519d65154983f1f29f43e46a1c9710f0"
+    },
+    {
+      "key": "Characters/Reimu_Right_Walk0",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Right_Walk0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "26c9f8523663bbcc1020422a7c0ed7b53a425534694fe2f6cd861e3e36de67fa"
+    },
+    {
+      "key": "Characters/Reimu_Right_Walk1",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Right_Walk1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "d8986ea80c80e5a50d5a58413b9052500a29c3c29279f478fb9865288f7d53f0"
+    },
+    {
+      "key": "Characters/Reimu_Right_Walk2",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Right_Walk2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "26c9f8523663bbcc1020422a7c0ed7b53a425534694fe2f6cd861e3e36de67fa"
+    },
+    {
+      "key": "Characters/Reimu_Right_Walk3",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Right_Walk3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "7bede4c2b21d50efd43a8bbf110e7d866f40643e8eb6168a2c44d77adf5e5a36"
+    },
+    {
+      "key": "Characters/Reimu_Attack0",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Up_Attack0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "9cd681424f30d736cd71340a5f248b7eb1cb577573545d0aca011f25c04c7c03"
+    },
+    {
+      "key": "Characters/Reimu_Attack1",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Up_Attack1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "85a71b3f5132899edc98636881b5a0e07a3b1a096583935458fc0b77e6233091"
+    },
+    {
+      "key": "Characters/Reimu_Attack2",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Up_Attack2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Reimu_Attack3",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Up_Attack3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Reimu_Down_Attack0",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Down_Attack0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "ff119f3e711e00036b5de35ac3359d1c2c3a4848a98b22bcdf609c7beb10f4e8"
+    },
+    {
+      "key": "Characters/Reimu_Down_Attack1",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Down_Attack1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "085464d7739786463fef422ef2a1fe03e8bad5dfb7508f4511de1da218f79bcf"
+    },
+    {
+      "key": "Characters/Reimu_Down_Attack2",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Down_Attack2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Reimu_Down_Attack3",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Down_Attack3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Reimu_Left_Attack0",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Left_Attack0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "b895d453884239ef819267a032de7f33da332f3a47676b0fc00d1051fbd41a40"
+    },
+    {
+      "key": "Characters/Reimu_Left_Attack1",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Left_Attack1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "df3134ae20a0f67023891fee439ab91050effa9e2739bce130fe1a05f3694021"
+    },
+    {
+      "key": "Characters/Reimu_Left_Attack2",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Left_Attack2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Reimu_Left_Attack3",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Left_Attack3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Reimu_Right_Attack0",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Right_Attack0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "ab95527e2677e2424d83bbde60248ccf3a8370f06b328c49f1a09c2b2782c1a0"
+    },
+    {
+      "key": "Characters/Reimu_Right_Attack1",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Right_Attack1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "62a3d55cf6a74bdebc67bdac82a70c4c1f1565660a9936c0f42f73307bdf65fd"
+    },
+    {
+      "key": "Characters/Reimu_Right_Attack2",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Right_Attack2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Reimu_Right_Attack3",
+      "path": "Assets/Art/Characters/Reimu/Reimu_Right_Attack3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Marisa_Idle0",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Up_Idle0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "97d798a2e458d4e397379535e956a1f4b513c01b499e2478033353dafaa22f0d"
+    },
+    {
+      "key": "Characters/Marisa_Idle1",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Up_Idle1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "041c9e8ef32f88557321d575a082970c03932640686ac8e0b1d2d8d148e3cf9a"
+    },
+    {
+      "key": "Characters/Marisa_Down_Idle0",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Down_Idle0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "c610c3fde7af4f6e3924715c2bdc1b7dade0e61a38421e652b1c7f6ede8e8167"
+    },
+    {
+      "key": "Characters/Marisa_Down_Idle1",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Down_Idle1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "db4897380f9eef2576c22224976548fd807507d98db607c6c6628a7a4f1649f6"
+    },
+    {
+      "key": "Characters/Marisa_Left_Idle0",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Left_Idle0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "30c339a237b53a84b4477c685d50f770ac32e59f45bdaaa33b731e6cc878eff5"
+    },
+    {
+      "key": "Characters/Marisa_Left_Idle1",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Left_Idle1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "a24bcc493f869936c695645ae9e2e2750d828b1dc5413d658146a3b38c3b581f"
+    },
+    {
+      "key": "Characters/Marisa_Right_Idle0",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Right_Idle0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "77ba19177a72253a49901c52ab28141e46853f04dace7a21faaf5d98acbafb5f"
+    },
+    {
+      "key": "Characters/Marisa_Right_Idle1",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Right_Idle1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "db3e79fd4cb707461ae2544828b76e4388790f5cbf6bb404433cdbad7df6d9fb"
+    },
+    {
+      "key": "Characters/Marisa_Walk0",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Up_Walk0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "12bb77729648bddebddcfe2b307e470791d4f6d798dccc1d3eea67c6403e2ff4"
+    },
+    {
+      "key": "Characters/Marisa_Walk1",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Up_Walk1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "38c6c4572ff0e5d5e297adaf993e420c64e5bb4eef7b7dfcc15e70dc35fa3105"
+    },
+    {
+      "key": "Characters/Marisa_Walk2",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Up_Walk2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "12bb77729648bddebddcfe2b307e470791d4f6d798dccc1d3eea67c6403e2ff4"
+    },
+    {
+      "key": "Characters/Marisa_Walk3",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Up_Walk3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "558941781016309f46181e958be8270c9df93c9c87cdb49aeac7a33ca98c137e"
+    },
+    {
+      "key": "Characters/Marisa_Down_Walk0",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Down_Walk0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "5ae8afe8ea6ad77aa40be8cb6caf34bd0587428035c2348fb7bd257963f3f86c"
+    },
+    {
+      "key": "Characters/Marisa_Down_Walk1",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Down_Walk1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "ad7d6f173b27c5bb9dca0c351f2c641eca4213be0591cb36497900df4987753e"
+    },
+    {
+      "key": "Characters/Marisa_Down_Walk2",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Down_Walk2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "5ae8afe8ea6ad77aa40be8cb6caf34bd0587428035c2348fb7bd257963f3f86c"
+    },
+    {
+      "key": "Characters/Marisa_Down_Walk3",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Down_Walk3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "c7b34adade502c01d213e35102f9b4c3c504a8628c477abf5f68e3e1d6ea58db"
+    },
+    {
+      "key": "Characters/Marisa_Left_Walk0",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Left_Walk0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "2cb17f2ea3ac6fd0bfae07e59623a226fa31d46720482f1f01b32a611fddaa46"
+    },
+    {
+      "key": "Characters/Marisa_Left_Walk1",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Left_Walk1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "4b046bb1bab7e99917dcfee0b1d7b7069938a7c0655cfdea8354f60e4cea4a8f"
+    },
+    {
+      "key": "Characters/Marisa_Left_Walk2",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Left_Walk2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "2cb17f2ea3ac6fd0bfae07e59623a226fa31d46720482f1f01b32a611fddaa46"
+    },
+    {
+      "key": "Characters/Marisa_Left_Walk3",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Left_Walk3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "2a70ca380b8389e066326e88acd56fbadc1e0bc5fcd9deac5404183def6cec51"
+    },
+    {
+      "key": "Characters/Marisa_Right_Walk0",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Right_Walk0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "0faa771e2dc4778605128380d47b2c0d321c10dfa48ec9de989df27ee8f36ec8"
+    },
+    {
+      "key": "Characters/Marisa_Right_Walk1",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Right_Walk1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "c30f8150c19c43931b576d511074ae2d65ed72040932c128ec850c1603713630"
+    },
+    {
+      "key": "Characters/Marisa_Right_Walk2",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Right_Walk2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "0faa771e2dc4778605128380d47b2c0d321c10dfa48ec9de989df27ee8f36ec8"
+    },
+    {
+      "key": "Characters/Marisa_Right_Walk3",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Right_Walk3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "d90a8730f44dfc423ddb78ab8762d357077daf23a784408f5dbf2f5a48c81654"
+    },
+    {
+      "key": "Characters/Marisa_Attack0",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Up_Attack0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "f972c01c0c745ca33eb0f4a6edcff81baa50b8bbac6126dc5f12d480a10f2363"
+    },
+    {
+      "key": "Characters/Marisa_Attack1",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Up_Attack1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "25c1007fa7d650915853cd1b4f58bf6e0f2757088111418af6ea612e3d859858"
+    },
+    {
+      "key": "Characters/Marisa_Attack2",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Up_Attack2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Marisa_Attack3",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Up_Attack3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Marisa_Down_Attack0",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Down_Attack0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "0d3b8680fadfcd7bf1f224d5742e83765d5163281f930dcea24ab781e8c46c66"
+    },
+    {
+      "key": "Characters/Marisa_Down_Attack1",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Down_Attack1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "b6d217e3f35a4a3029a86d9fad9e527488df4068ce4d49ed4aeedd93084d85d9"
+    },
+    {
+      "key": "Characters/Marisa_Down_Attack2",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Down_Attack2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Marisa_Down_Attack3",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Down_Attack3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Marisa_Left_Attack0",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Left_Attack0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "90945f093132cc9c11731b427c7d7a7ffd6500e8b834162832259bdd429dd0ff"
+    },
+    {
+      "key": "Characters/Marisa_Left_Attack1",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Left_Attack1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "4f5c0ffcaf156836e0becbb20fafe33bcb1b5c09be5b34e3f4834ba68504e07e"
+    },
+    {
+      "key": "Characters/Marisa_Left_Attack2",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Left_Attack2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Marisa_Left_Attack3",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Left_Attack3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Marisa_Right_Attack0",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Right_Attack0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "afce15bd8fc7cfc6b925a90852c386ed98494c4fdf302d43378405fbcda2e53b"
+    },
+    {
+      "key": "Characters/Marisa_Right_Attack1",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Right_Attack1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "2ed01cf2d42a5e6b157918f17bb5438908bb46e2af667cff8a96f94ec86af23f"
+    },
+    {
+      "key": "Characters/Marisa_Right_Attack2",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Right_Attack2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Marisa_Right_Attack3",
+      "path": "Assets/Art/Characters/Marisa/Marisa_Right_Attack3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Fairy_Idle0",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Up_Idle0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "cf9fde348a3de27a5e3002aac628069ddb0c05146cbb9624966d555279d4ac3e"
+    },
+    {
+      "key": "Characters/Fairy_Idle1",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Up_Idle1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "f38f0701574c49ad4c2de19d6f7a0256a259111e852fbfe9f555cdda93f7a5b3"
+    },
+    {
+      "key": "Characters/Fairy_Down_Idle0",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Down_Idle0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "a176f051b3177dfc4c01cdd475e1dadb6a2b98cf32bb2b20f9e9161e0c22110b"
+    },
+    {
+      "key": "Characters/Fairy_Down_Idle1",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Down_Idle1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "429fb189f5c9eb10a1f2c92a19eaec8d4c7e98244617e662f6bdb87be36e0203"
+    },
+    {
+      "key": "Characters/Fairy_Left_Idle0",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Left_Idle0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "df6e7886dde1906e9249e3ce87e777685bb3ab255306286a314bdb2dad120194"
+    },
+    {
+      "key": "Characters/Fairy_Left_Idle1",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Left_Idle1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "ff13e6ca926f1b01d1d56b3bcbd8e65671d50ba99615277cda2d657a5b9c5eca"
+    },
+    {
+      "key": "Characters/Fairy_Right_Idle0",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Right_Idle0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "0afc35cb89b94533c309a26475e0d247ee16fb671fe8914453f9c5719be11f55"
+    },
+    {
+      "key": "Characters/Fairy_Right_Idle1",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Right_Idle1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "fd401be429ca0007a9d2b8ef0d87039dbae1894c33303efe68a69fc97aa8c99e"
+    },
+    {
+      "key": "Characters/Fairy_Walk0",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Up_Walk0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "cf9fde348a3de27a5e3002aac628069ddb0c05146cbb9624966d555279d4ac3e"
+    },
+    {
+      "key": "Characters/Fairy_Walk1",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Up_Walk1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "2094383465597b526d70b8f2fdcde4a8b4b5c0b832fcae95abed51fe169b03ab"
+    },
+    {
+      "key": "Characters/Fairy_Walk2",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Up_Walk2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "cf9fde348a3de27a5e3002aac628069ddb0c05146cbb9624966d555279d4ac3e"
+    },
+    {
+      "key": "Characters/Fairy_Walk3",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Up_Walk3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "99aeabe60a513b3a31eb9cc1f996cfa58e218f5fb85c4e1e29f324d2c5fc43ca"
+    },
+    {
+      "key": "Characters/Fairy_Down_Walk0",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Down_Walk0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "07c0b4ee13a56c863cf8d2e87729ddcf7c84b6797374ab7900467723a965f0e4"
+    },
+    {
+      "key": "Characters/Fairy_Down_Walk1",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Down_Walk1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "4d518c4e3a0bafa4591e31077937c37db077008221ca7c3be0313ed632aa22c7"
+    },
+    {
+      "key": "Characters/Fairy_Down_Walk2",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Down_Walk2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "07c0b4ee13a56c863cf8d2e87729ddcf7c84b6797374ab7900467723a965f0e4"
+    },
+    {
+      "key": "Characters/Fairy_Down_Walk3",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Down_Walk3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "703018b961405e3bd88e864c89d68f892d2a3076c91199c78d2f6f1e00609a11"
+    },
+    {
+      "key": "Characters/Fairy_Left_Walk0",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Left_Walk0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "779327d19c06ee9fbcb14875a8f9d7d4f16f1ed87f9e383a58060de3e1ac82d5"
+    },
+    {
+      "key": "Characters/Fairy_Left_Walk1",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Left_Walk1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "c1809d7427567c6c21f60096ca799678b2316c10244eb5ed44f3cca9709dd615"
+    },
+    {
+      "key": "Characters/Fairy_Left_Walk2",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Left_Walk2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "779327d19c06ee9fbcb14875a8f9d7d4f16f1ed87f9e383a58060de3e1ac82d5"
+    },
+    {
+      "key": "Characters/Fairy_Left_Walk3",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Left_Walk3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "110e5d29e4b0c7b051117a4ae887950b8cdb1d93979244a7de4dc180ce516ce1"
+    },
+    {
+      "key": "Characters/Fairy_Right_Walk0",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Right_Walk0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "e65165af662e9b8c5b9102301ac08ffca7fdad470ffb27222deafd36d4e18aed"
+    },
+    {
+      "key": "Characters/Fairy_Right_Walk1",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Right_Walk1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "afb7bde1358ca08a738ec88e47d6ed1ab6a0cb013fdf1e346eb34c46e33ff38c"
+    },
+    {
+      "key": "Characters/Fairy_Right_Walk2",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Right_Walk2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "e65165af662e9b8c5b9102301ac08ffca7fdad470ffb27222deafd36d4e18aed"
+    },
+    {
+      "key": "Characters/Fairy_Right_Walk3",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Right_Walk3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "5f35a035caf8e38b95ee721a1fd0c29ad5a30a135bebc67a72c1432b3b7018e8"
+    },
+    {
+      "key": "Characters/Fairy_Attack0",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Up_Attack0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "3ea41b0cdc2efaf14e970302089753ec07ed98d85da510f144ac26844c694161"
+    },
+    {
+      "key": "Characters/Fairy_Attack1",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Up_Attack1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "4d26c496c8339c0cd75ac584afd7f85ed1445f8232074cdf493aa52d47cec345"
+    },
+    {
+      "key": "Characters/Fairy_Attack2",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Up_Attack2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Fairy_Attack3",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Up_Attack3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Fairy_Down_Attack0",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Down_Attack0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "9cf7499eee369e2312e561249f5ed2fa384377887a0109d53e39010a4d83294d"
+    },
+    {
+      "key": "Characters/Fairy_Down_Attack1",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Down_Attack1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "388bf14e3923db6d95c7f32f3b0166e2b23a166ab01e52aa4412820bfc886178"
+    },
+    {
+      "key": "Characters/Fairy_Down_Attack2",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Down_Attack2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Fairy_Down_Attack3",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Down_Attack3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Fairy_Left_Attack0",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Left_Attack0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "a65b2698f0564127703cb3c17bf6ffd63ff08f4739cc339fe940de689ae97af3"
+    },
+    {
+      "key": "Characters/Fairy_Left_Attack1",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Left_Attack1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "98fdb1177c41a90928c3f044b337644a4c6952aded80c7f9b6546e1cb9e089a4"
+    },
+    {
+      "key": "Characters/Fairy_Left_Attack2",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Left_Attack2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Fairy_Left_Attack3",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Left_Attack3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Fairy_Right_Attack0",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Right_Attack0.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "322cbfd865f9a93843adcc4f06896c6e4c1d03a6269753894c84dc41fb96c31a"
+    },
+    {
+      "key": "Characters/Fairy_Right_Attack1",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Right_Attack1.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "4e206d2296ad78fef50462aa089776843c01a6fce867c23e7d8a7d62fd4377f1"
+    },
+    {
+      "key": "Characters/Fairy_Right_Attack2",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Right_Attack2.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Fairy_Right_Attack3",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Right_Attack3.png",
+      "source": "code farmer",
+      "pixel": true,
+      "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+    },
+    {
+      "key": "Characters/Fairy",
+      "path": "Assets/Art/Characters/Enemies/Fairy_Down_Idle0.png",
+      "source": "code farmer",
+      "pixel": true
+    },
+    {
+      "key": "Characters/Qingyun",
+      "path": "Assets/Art/Characters/Bosses/Qingyun.png",
+      "source": "Existing original pixel boss, temporary",
+      "pixel": true
+    },
+    {
+      "key": "Characters/QingyunPortrait",
+      "path": "Assets/Art/Characters/Bosses/QingyunPortrait.png",
+      "source": "Existing original pixel boss, temporary",
+      "pixel": true
+    },
+    {
+      "key": "Items/Power",
+      "path": "Assets/Art/Items/Power.png",
+      "source": "Void dancer",
+      "pixel": true,
+      "sha256": "98f195bf366e235a1d300cb8b8bcf25f96816e5ef763b0cd7bd9b88890830a09"
+    },
+    {
+      "key": "Items/Point",
+      "path": "Assets/Art/Items/Point.png",
+      "source": "Void dancer",
+      "pixel": true,
+      "sha256": "0d26e18d5e86e4e6156161713d5923572f970867eb8cac5e217cf4c7a7e04b87"
+    },
+    {
+      "key": "Items/Bomb",
+      "path": "Assets/Art/Items/Bomb.png",
+      "source": "Void dancer",
+      "pixel": true,
+      "sha256": "6483af3d5463948934beb6f004c4ef58ae691e9ad53a4e1403dd98c2f3af0809"
+    },
+    {
+      "key": "Items/Life",
+      "path": "Assets/Art/Items/Life.png",
+      "source": "Void dancer",
+      "pixel": true,
+      "sha256": "69a785b6ab24435a49b26a10170e673ff532e6aea47d89904b9f087f5b8e4c4f"
+    },
+    {
+      "key": "Backgrounds/Bamboo",
+      "path": "Assets/Art/Backgrounds/Bamboo.png",
+      "source": "MOMONGA / karsiori credited composite",
+      "pixel": true
+    },
+    {
+      "key": "Backgrounds/Lake",
+      "path": "Assets/Art/Backgrounds/Lake.png",
+      "source": "MOMONGA / karsiori credited composite",
+      "pixel": true
+    },
+    {
+      "key": "Backgrounds/Peaks",
+      "path": "Assets/Art/Backgrounds/Peaks.png",
+      "source": "MOMONGA / karsiori credited composite",
+      "pixel": true
+    },
+    {
+      "key": "Backgrounds/Title",
+      "path": "Assets/Art/Backgrounds/Title.png",
+      "source": "MOMONGA / karsiori credited composite",
+      "pixel": true
+    },
+    {
+      "key": "UI/Button",
+      "path": "Assets/Art/UI/Button.png",
+      "source": "Existing project pixel UI",
+      "pixel": true
+    },
+    {
+      "key": "UI/Card",
+      "path": "Assets/Art/UI/Card.png",
+      "source": "Existing project pixel UI",
+      "pixel": true
+    },
+    {
+      "key": "UI/Panel",
+      "path": "Assets/Art/UI/Panel.png",
+      "source": "Existing project pixel UI",
+      "pixel": true
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d56296da9beedb42a081b49da5daa32, type: 3}
+  m_Name: Mountain_7
+  m_EditorClassIdentifier: 
+  characterId: WindFairy
+  identity: "峰口风哨"
+  dodge: "先看减速玉停的位置，再引开风哨箭。"
+  role: 14
+  path: 9
+  bullet: SmallOrb
+  levels:
+  - count: 3
+    hp: 450
+    moveSpeed: 1
+    shotInterval: 2.08
+    bulletSpeed: 1.45
+    shotCount: 3
+  - count: 4
+    hp: 508
+    moveSpeed: 1.1
+    shotInterval: 1.717
+    bulletSpeed: 1.65
+    shotCount: 5
+  - count: 5
+    hp: 567
+    moveSpeed: 1.2
+    shotInterval: 1.634
+    bulletSpeed: 1.85
+    shotCount: 6
+  - count: 5
+    hp: 567
+    moveSpeed: 1.2
+    shotInterval: 1.324
+    bulletSpeed: 2.054
+    shotCount: 8
+  powerDrops: 1
+  pointDrops: 1
+  bombDrops: 0
+  lifeDrops: 0
+  score: 160
+  entryWarning: 1
+  lifetime: 9

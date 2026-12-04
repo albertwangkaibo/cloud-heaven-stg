@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5888af2131824a47bbeaa4c0ff04c2f, type: 3}
+  m_Name: MistJelly
+  m_EditorClassIdentifier: 
+  characterId: MistJelly
+  displayName: "雾湖水母"
+  provenance: "Cloud Heaven / OpenAI ImageGen 2026-12-04"
+  qualityStatus: "四帧道中循环"
+  portrait: {fileID: 0}
+  cutin: {fileID: 0}
+  blink: {fileID: 0}
+  expressions: []
+  idle:
+  - {fileID: -1280254393, guid: d15a6b5d6d2446d2a1a0ab9dfb8fc22b, type: 3}
+  - {fileID: 1086398063, guid: d15a6b5d6d2446d2a1a0ab9dfb8fc22b, type: 3}
+  - {fileID: 499324045, guid: d15a6b5d6d2446d2a1a0ab9dfb8fc22b, type: 3}
+  - {fileID: -1845112665, guid: d15a6b5d6d2446d2a1a0ab9dfb8fc22b, type: 3}
+  moveLeft:
+  - {fileID: -1280254393, guid: d15a6b5d6d2446d2a1a0ab9dfb8fc22b, type: 3}
+  - {fileID: 1086398063, guid: d15a6b5d6d2446d2a1a0ab9dfb8fc22b, type: 3}
+  - {fileID: 499324045, guid: d15a6b5d6d2446d2a1a0ab9dfb8fc22b, type: 3}
+  - {fileID: -1845112665, guid: d15a6b5d6d2446d2a1a0ab9dfb8fc22b, type: 3}
+  moveRight:
+  - {fileID: -1280254393, guid: d15a6b5d6d2446d2a1a0ab9dfb8fc22b, type: 3}
+  - {fileID: 1086398063, guid: d15a6b5d6d2446d2a1a0ab9dfb8fc22b, type: 3}
+  - {fileID: 499324045, guid: d15a6b5d6d2446d2a1a0ab9dfb8fc22b, type: 3}
+  - {fileID: -1845112665, guid: d15a6b5d6d2446d2a1a0ab9dfb8fc22b, type: 3}
+  cast:
+  - {fileID: -1280254393, guid: d15a6b5d6d2446d2a1a0ab9dfb8fc22b, type: 3}
+  - {fileID: 1086398063, guid: d15a6b5d6d2446d2a1a0ab9dfb8fc22b, type: 3}
+  - {fileID: 499324045, guid: d15a6b5d6d2446d2a1a0ab9dfb8fc22b, type: 3}
+  - {fileID: -1845112665, guid: d15a6b5d6d2446d2a1a0ab9dfb8fc22b, type: 3}
+  hit:
+  - {fileID: -1280254393, guid: d15a6b5d6d2446d2a1a0ab9dfb8fc22b, type: 3}
+  - {fileID: 1086398063, guid: d15a6b5d6d2446d2a1a0ab9dfb8fc22b, type: 3}
+  - {fileID: 499324045, guid: d15a6b5d6d2446d2a1a0ab9dfb8fc22b, type: 3}
+  - {fileID: -1845112665, guid: d15a6b5d6d2446d2a1a0ab9dfb8fc22b, type: 3}
+  controller: {fileID: 0}
+  visualPrefab: {fileID: 0}
+  visualScale: 0.8
+  hitRadius: 0.055

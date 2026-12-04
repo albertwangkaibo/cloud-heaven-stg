@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a41e15856187a32498dde11b92810293, type: 3}
+  m_Name: Mountain_1_B
+  m_EditorClassIdentifier: 
+  timeline: {fileID: 0}
+  theme: "\u63A0\u8FC7\u6C5F\u9762\u7684\u5C71\u98CE\u4F7F\u8005 / \u72EE\u5B50\u5CF0"
+  image: "\u98CE\u7B26\u300C\u5609\u9675\u6C5F\u4E0A\u884C\u821F\u300D"
+  primaryType: Needle
+  secondaryType: SmallOrb
+  dodge: "\u5EF6\u8FDF\u540E0.7\u79D2\u8FDE\u7EED\u8F6C\u5F2F\uFF0C\u89C2\u5BDF\u5F2F\u5411\u5E76\u4ECE\u5916\u4FA7\u8D8A\u8FC7"
+  expectedDifficulty: "Normal \u4E2D\u6BB5"
+  previousDifference: "\u7531 SpeedLayers \u6539\u4E3A DelayedTurn\uFF0C\u907F\u5F39\u6307\u4EE4\u6539\u53D8"
+  secondaryDescription: "\u65E0\u53E0\u52A0\u526F\u653B\u51FB"
+  mechanism: 8
+  primaryColor: {r: 1, g: 0.82, b: 0.85, a: 1}
+  secondaryColor: {r: 0.7, g: 0.9, b: 1, a: 1}
+  levels:
+  - count: 4
+    aimedCount: 2
+    interval: 1.638
+    speed: 1.4025
+    spread: 54
+    gap: 2
+    warning: 1.6
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 5
+  - count: 5
+    aimedCount: 2
+    interval: 1.409
+    speed: 1.615
+    spread: 54
+    gap: 2
+    warning: 1.5
+    angularSpeed: 23
+    burstDelay: 1.6
+    burstCount: 6
+  - count: 6
+    aimedCount: 2
+    interval: 1.282
+    speed: 1.65
+    spread: 54
+    gap: 2
+    warning: 1.4
+    angularSpeed: 28
+    burstDelay: 1.6
+    burstCount: 7
+  - count: 7
+    aimedCount: 2
+    interval: 1.09
+    speed: 1.799
+    spread: 54
+    gap: 2
+    warning: 1.4
+    angularSpeed: 28
+    burstDelay: 1.6
+    burstCount: 7
+  cycle: 5.7
+  rest: 0
+  primaryEnabled: 1
+  secondaryEnabled: 1

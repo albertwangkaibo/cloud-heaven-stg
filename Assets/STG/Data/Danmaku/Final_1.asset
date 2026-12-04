@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a41e15856187a32498dde11b92810293, type: 3}
+  m_Name: Final_1
+  m_EditorClassIdentifier: 
+  timeline: {fileID: 11400000, guid: 90c4cd381216a544e9b944f78f4809db, type: 2}
+  theme: "\u60E7\u6015\u88AB\u9057\u5FD8\u7684\u53E4\u8001\u5C71\u795E / \u4E5D\u5CF0\u4E4B\u5DC5"
+  image: "\u795E\u7B26\u300C\u4E5D\u5CF0\u516B\u5341\u4E00\u91CD\u7ED3\u754C\u300D"
+  primaryType: Star
+  secondaryType: Amulet
+  dodge: "从山脊主口穿入，在第三拍转进侧隘口躲封线。"
+  expectedDifficulty: "Normal \u540E\u6BB5/Extra\uFF0C\u4FDD\u5B88\u521D\u8C03"
+  previousDifference: "峰纹、错阶、横封。需要辨识相邻拍的路线变化。"
+  secondaryDescription: "同一组内由当前一拍触发的应答。"
+  mechanism: 35
+  primaryColor: {r: 1, g: 0.97, b: 0.75, a: 1}
+  secondaryColor: {r: 1, g: 0.93, b: 0.82, a: 1}
+  levels:
+  - count: 14
+    aimedCount: 1
+    interval: 1.13
+    speed: 2.03
+    spread: 21
+    gap: 2.09
+    warning: 1.65
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 3
+  - count: 19
+    aimedCount: 2
+    interval: 1
+    speed: 2.54
+    spread: 21
+    gap: 1.56
+    warning: 1.55
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 4
+  - count: 23
+    aimedCount: 2
+    interval: 0.91
+    speed: 2.72
+    spread: 21
+    gap: 1.44
+    warning: 1.47
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 5
+  - count: 27
+    aimedCount: 3
+    interval: 0.84
+    speed: 2.9
+    spread: 21
+    gap: 1.34
+    warning: 1.4
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 6
+  cycle: 6
+  rest: 1.4
+  primaryEnabled: 1
+  secondaryEnabled: 1

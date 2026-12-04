@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a41e15856187a32498dde11b92810293, type: 3}
+  m_Name: Final_0
+  m_EditorClassIdentifier: 
+  timeline: {fileID: 11400000, guid: 3d164ab5bbcd60a44a744a16c081518e, type: 2}
+  theme: "\u60E7\u6015\u88AB\u9057\u5FD8\u7684\u53E4\u8001\u5C71\u795E / \u4E5D\u5CF0\u4E4B\u5DC5"
+  image: "\u975E\u7B26 \xB7 \u7F19\u5CAD\u4E5D\u91CD\u4E91"
+  primaryType: LargeOrb
+  secondaryType: SmallOrb
+  dodge: "沿山形弹墙的谷口移动，星弹抵达时借用侧面的隘口。"
+  expectedDifficulty: "Normal \u540E\u6BB5/Extra\uFF0C\u4FDD\u5B88\u521D\u8C03"
+  previousDifference: "\u5EFA\u7ACB\u89D2\u8272\u6838\u5FC3\u5F39\u578B"
+  secondaryDescription: "\u65E0\u53E0\u52A0\u526F\u653B\u51FB"
+  mechanism: 14
+  primaryColor: {r: 1, g: 1, b: 1, a: 1}
+  secondaryColor: {r: 0.7, g: 0.9, b: 1, a: 1}
+  levels:
+  - count: 3
+    aimedCount: 2
+    interval: 2.2
+    speed: 0.99
+    spread: 90
+    gap: 1.7
+    warning: 1.6
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 5
+  - count: 5
+    aimedCount: 2
+    interval: 2.2
+    speed: 1.14
+    spread: 100
+    gap: 1.45
+    warning: 1.5
+    angularSpeed: 23
+    burstDelay: 1.6
+    burstCount: 6
+  - count: 7
+    aimedCount: 2
+    interval: 2.2
+    speed: 1.2900001
+    spread: 110
+    gap: 1.2
+    warning: 1.4
+    angularSpeed: 28
+    burstDelay: 1.6
+    burstCount: 7
+  - count: 7
+    aimedCount: 2
+    interval: 1.87
+    speed: 1.406
+    spread: 110
+    gap: 1.2
+    warning: 1.4
+    angularSpeed: 28
+    burstDelay: 1.6
+    burstCount: 7
+  cycle: 6
+  rest: 1.4
+  primaryEnabled: 1
+  secondaryEnabled: 1

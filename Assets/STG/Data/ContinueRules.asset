@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9be7b424e53d134395d12d44b9fb87b, type: 3}
+  m_Name: ContinueRules
+  m_EditorClassIdentifier: 
+  easyCredits: 3
+  normalCredits: 3
+  hardCredits: 3
+  lunaticCredits: 3
+  restoredLives: 3
+  restoredBombs: 3
+  restoredPower: 200
+  invincibility: 3
+  transition: 0.85
+  inputGuard: 0.4
+  respawn: {x: 0, y: -3.7}

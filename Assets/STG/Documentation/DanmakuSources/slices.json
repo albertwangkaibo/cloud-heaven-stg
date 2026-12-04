@@ -1,0 +1,206 @@
+[
+  {
+    "id": "SmallOrb",
+    "source": "Void dancer / Shot_01.png",
+    "rect": [
+      160,
+      16,
+      16,
+      16
+    ],
+    "trim": [
+      0,
+      0,
+      16,
+      16
+    ],
+    "output": "JinyunSTG\\Assets\\STG\\Resources\\STG\\Danmaku\\SmallOrb.png"
+  },
+  {
+    "id": "MediumOrb",
+    "source": "Void dancer / Shot_01.png",
+    "rect": [
+      672,
+      0,
+      32,
+      32
+    ],
+    "trim": [
+      1,
+      1,
+      31,
+      31
+    ],
+    "output": "JinyunSTG\\Assets\\STG\\Resources\\STG\\Danmaku\\MediumOrb.png"
+  },
+  {
+    "id": "LargeOrb",
+    "source": "Void dancer / Shot_01.png",
+    "rect": [
+      1152,
+      192,
+      64,
+      64
+    ],
+    "trim": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "output": "JinyunSTG\\Assets\\STG\\Resources\\STG\\Danmaku\\LargeOrb.png"
+  },
+  {
+    "id": "Rice",
+    "source": "Void dancer / Shot_01.png",
+    "rect": [
+      160,
+      48,
+      16,
+      16
+    ],
+    "trim": [
+      3,
+      0,
+      13,
+      16
+    ],
+    "output": "JinyunSTG\\Assets\\STG\\Resources\\STG\\Danmaku\\Rice.png"
+  },
+  {
+    "id": "Scale",
+    "source": "Void dancer / Shot_01.png",
+    "rect": [
+      160,
+      304,
+      16,
+      32
+    ],
+    "trim": [
+      0,
+      2,
+      16,
+      28
+    ],
+    "output": "JinyunSTG\\Assets\\STG\\Resources\\STG\\Danmaku\\Scale.png"
+  },
+  {
+    "id": "Needle",
+    "source": "Void dancer / Shot_01.png",
+    "rect": [
+      160,
+      112,
+      16,
+      16
+    ],
+    "trim": [
+      4,
+      0,
+      12,
+      16
+    ],
+    "output": "JinyunSTG\\Assets\\STG\\Resources\\STG\\Danmaku\\Needle.png"
+  },
+  {
+    "id": "Amulet",
+    "source": "Void dancer / Shot_01.png",
+    "rect": [
+      160,
+      64,
+      16,
+      16
+    ],
+    "trim": [
+      1,
+      0,
+      15,
+      16
+    ],
+    "output": "JinyunSTG\\Assets\\STG\\Resources\\STG\\Danmaku\\Amulet.png"
+  },
+  {
+    "id": "Star",
+    "source": "Void dancer / Shot_01.png",
+    "rect": [
+      160,
+      160,
+      16,
+      16
+    ],
+    "trim": [
+      1,
+      1,
+      15,
+      15
+    ],
+    "output": "JinyunSTG\\Assets\\STG\\Resources\\STG\\Danmaku\\Star.png"
+  },
+  {
+    "id": "Butterfly",
+    "source": "Void dancer / Shot_01.png",
+    "rect": [
+      672,
+      224,
+      32,
+      32
+    ],
+    "trim": [
+      0,
+      2,
+      32,
+      30
+    ],
+    "output": "JinyunSTG\\Assets\\STG\\Resources\\STG\\Danmaku\\Butterfly.png"
+  },
+  {
+    "id": "Flame",
+    "source": "Void dancer / Shot_01.png",
+    "rect": [
+      96,
+      336,
+      16,
+      32
+    ],
+    "trim": [
+      0,
+      2,
+      16,
+      30
+    ],
+    "output": "JinyunSTG\\Assets\\STG\\Resources\\STG\\Danmaku\\Flame.png"
+  },
+  {
+    "id": "Ice",
+    "source": "Void dancer / Shot_01.png",
+    "rect": [
+      672,
+      736,
+      32,
+      32
+    ],
+    "trim": [
+      0,
+      5,
+      32,
+      28
+    ],
+    "output": "JinyunSTG\\Assets\\STG\\Resources\\STG\\Danmaku\\Ice.png"
+  },
+  {
+    "id": "Laser",
+    "source": "Void dancer / Shot_01.png",
+    "rect": [
+      96,
+      896,
+      16,
+      256
+    ],
+    "trim": [
+      2,
+      2,
+      14,
+      254
+    ],
+    "output": "JinyunSTG\\Assets\\STG\\Resources\\STG\\Danmaku\\Laser.png"
+  }
+]

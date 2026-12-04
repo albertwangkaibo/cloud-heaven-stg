@@ -1,0 +1,153 @@
+{
+  "game": "東方縉雲異聞",
+  "characters": [
+    {
+      "id": "Qingjun",
+      "name": "青筠",
+      "stage": "Stage 2",
+      "source": "independently AI-generated four-pose pixel-style animation; reconstructed source layout and resampled with nearest-neighbor",
+      "notes": "bamboo flute and drifting hair",
+      "status": "candidate",
+      "frames": 4,
+      "cell_size": [
+        128,
+        128
+      ],
+      "duration_ms": 140,
+      "loop": true,
+      "sheet": "Qingjun/Qingjun_Hover_4x1.png",
+      "gif": "Qingjun/Qingjun_Hover.gif",
+      "high_res": {
+        "sheet": "Qingjun/HighRes/Qingjun_Hover_4x1.png",
+        "gif": "Qingjun/HighRes/Qingjun_Hover.gif",
+        "cell_size": [
+          256,
+          256
+        ]
+      },
+      "unity_tested": false,
+      "optional_cast": {
+        "sheet": "Qingjun/OptionalCast/Qingjun_Cast_4x1.png",
+        "gif": "Qingjun/OptionalCast/Qingjun_Cast.gif",
+        "cell_size": [
+          128,
+          128
+        ],
+        "frames": 4,
+        "notes": "separately generated flute-playing poses; minor costume and pose differences from hover animation"
+      }
+    },
+    {
+      "id": "Danxia",
+      "name": "丹霞",
+      "stage": "Stage 4",
+      "source": "independently AI-generated four-pose pixel-style animation; reconstructed source layout and resampled with nearest-neighbor",
+      "notes": "talisman, gourd and moving sleeves",
+      "status": "candidate",
+      "frames": 4,
+      "cell_size": [
+        128,
+        128
+      ],
+      "duration_ms": 140,
+      "loop": true,
+      "sheet": "Danxia/Danxia_Hover_4x1.png",
+      "gif": "Danxia/Danxia_Hover.gif",
+      "high_res": {
+        "sheet": "Danxia/HighRes/Danxia_Hover_4x1.png",
+        "gif": "Danxia/HighRes/Danxia_Hover.gif",
+        "cell_size": [
+          256,
+          256
+        ]
+      },
+      "unity_tested": false
+    },
+    {
+      "id": "Yunling",
+      "name": "云翎",
+      "stage": "Stage 5",
+      "source": "independently AI-generated four-pose pixel-style animation; reconstructed source layout and resampled with nearest-neighbor",
+      "notes": "four distinct wing positions",
+      "status": "candidate",
+      "frames": 4,
+      "cell_size": [
+        128,
+        128
+      ],
+      "duration_ms": 140,
+      "loop": true,
+      "sheet": "Yunling/Yunling_Hover_4x1.png",
+      "gif": "Yunling/Yunling_Hover.gif",
+      "high_res": {
+        "sheet": "Yunling/HighRes/Yunling_Hover_4x1.png",
+        "gif": "Yunling/HighRes/Yunling_Hover.gif",
+        "cell_size": [
+          256,
+          256
+        ]
+      },
+      "unity_tested": false
+    },
+    {
+      "id": "Jinhua",
+      "name": "缙华",
+      "stage": "Stage 6",
+      "source": "independently AI-generated four-pose pixel-style animation; reconstructed source layout and resampled with nearest-neighbor",
+      "notes": "mountain crown, jade pendants and flowing robes",
+      "status": "candidate",
+      "frames": 4,
+      "cell_size": [
+        128,
+        128
+      ],
+      "duration_ms": 140,
+      "loop": true,
+      "sheet": "Jinhua/Jinhua_Hover_4x1.png",
+      "gif": "Jinhua/Jinhua_Hover.gif",
+      "high_res": {
+        "sheet": "Jinhua/HighRes/Jinhua_Hover_4x1.png",
+        "gif": "Jinhua/HighRes/Jinhua_Hover.gif",
+        "cell_size": [
+          256,
+          256
+        ]
+      },
+      "unity_tested": false
+    },
+    {
+      "id": "Yuchuan",
+      "name": "渝川",
+      "stage": "Extra",
+      "source": "independently AI-generated four-pose pixel-style animation; reconstructed source layout and resampled with nearest-neighbor",
+      "notes": "wave-patterned dress and folding fan",
+      "status": "candidate",
+      "frames": 4,
+      "cell_size": [
+        128,
+        128
+      ],
+      "duration_ms": 140,
+      "loop": true,
+      "sheet": "Yuchuan/Yuchuan_Hover_4x1.png",
+      "gif": "Yuchuan/Yuchuan_Hover.gif",
+      "high_res": {
+        "sheet": "Yuchuan/HighRes/Yuchuan_Hover_4x1.png",
+        "gif": "Yuchuan/HighRes/Yuchuan_Hover.gif",
+        "cell_size": [
+          256,
+          256
+        ]
+      },
+      "unity_tested": false
+    }
+  ],
+  "missing": [
+    {
+      "id": "Dailing",
+      "name": "黛泠",
+      "stage": 3,
+      "reason": "Independent image generation repeatedly returned other characters; rejected low-resolution reference-board crops."
+    }
+  ]
+}

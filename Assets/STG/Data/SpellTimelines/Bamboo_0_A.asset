@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a41e15856187a32498dde11b92810293, type: 3}
+  m_Name: Bamboo_0_A
+  m_EditorClassIdentifier: 
+  timeline: {fileID: 0}
+  theme: "\u7AF9\u6D77\u7684\u8FF7\u9014\u5F15\u5BFC\u8005 / \u767D\u4E91\u7AF9\u6D77"
+  image: "\u975E\u7B26 \xB7 \u7AF9\u5F71\u81EA\u673A\u72D9"
+  primaryType: Rice
+  secondaryType: SmallOrb
+  dodge: "每四束米弹锁定一次方向，等锁定后小幅引到一侧。"
+  expectedDifficulty: "Normal \u5165\u95E8/\u9002\u5E94"
+  previousDifference: "\u5EFA\u7ACB\u89D2\u8272\u6838\u5FC3\u5F39\u578B"
+  secondaryDescription: "\u65E0\u53E0\u52A0\u526F\u653B\u51FB"
+  mechanism: 1
+  primaryColor: {r: 1, g: 1, b: 1, a: 1}
+  secondaryColor: {r: 0.7, g: 0.9, b: 1, a: 1}
+  levels:
+  - count: 11
+    aimedCount: 2
+    interval: 0.32
+    speed: 1.45
+    spread: 90
+    gap: 1.8
+    warning: 1.6
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 5
+  - count: 18
+    aimedCount: 2
+    interval: 0.25
+    speed: 1.7
+    spread: 100
+    gap: 1.22
+    warning: 1.5
+    angularSpeed: 23
+    burstDelay: 1.6
+    burstCount: 6
+  - count: 21
+    aimedCount: 2
+    interval: 0.228
+    speed: 1.9
+    spread: 110
+    gap: 1.06
+    warning: 1.4
+    angularSpeed: 28
+    burstDelay: 1.6
+    burstCount: 7
+  - count: 24
+    aimedCount: 2
+    interval: 0.207
+    speed: 2.071
+    spread: 110
+    gap: 0.94
+    warning: 1.4
+    angularSpeed: 28
+    burstDelay: 1.6
+    burstCount: 7
+  cycle: 6.7
+  rest: 0
+  primaryEnabled: 1
+  secondaryEnabled: 1

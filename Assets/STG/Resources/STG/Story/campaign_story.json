@@ -1,0 +1,3201 @@
+{
+  "version": 3,
+  "scenes": [
+    {
+      "id": "reimu_campus_prologue",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "天生路2号的雨里，路灯照出了不在地图上的竹林。",
+          "background": "Campus",
+          "bgm": "Title",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_campus_prologue_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "只要把异变收好，回去应该还能赶上喝茶。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_campus_prologue_1"
+        }
+      ]
+    },
+    {
+      "id": "reimu_campus_boss_before",
+      "lines": [
+        {
+          "character": "灯璃",
+          "portrait": "Dengli",
+          "expression": "neutral",
+          "side": "right",
+          "text": "慢点，夜间校园车不走这条路。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_campus_boss_before_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "surprised",
+          "side": "left",
+          "text": "那你为什么把整条路照进了竹林？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_campus_boss_before_1"
+        },
+        {
+          "character": "灯璃",
+          "portrait": "Dengli",
+          "expression": "neutral",
+          "side": "right",
+          "text": "我只负责灯亮。灯照到哪里，山雾偏要往哪里长。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_campus_boss_before_2"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "angry",
+          "side": "left",
+          "text": "你把路标也照反了。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_campus_boss_before_3"
+        },
+        {
+          "character": "灯璃",
+          "portrait": "Dengli",
+          "expression": "smug",
+          "side": "right",
+          "text": "南区到北区本来就远，绕一圈也不容易发现。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_campus_boss_before_4"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "别拿赶早课的人练这个。先把路让开。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_campus_boss_before_5"
+        },
+        {
+          "character": "灯璃",
+          "portrait": "Dengli",
+          "expression": "happy",
+          "side": "right",
+          "text": "要得！过了这盏灯，你就晓得山上出了什么事。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_campus_boss_before_6"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "用符卡指路？这个我熟。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_campus_boss_before_7"
+        }
+      ]
+    },
+    {
+      "id": "reimu_campus_boss_after",
+      "lines": [
+        {
+          "character": "灯璃",
+          "portrait": "Dengli",
+          "expression": "neutral",
+          "side": "right",
+          "text": "灯朝正路照，雾还在往山上退。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_campus_boss_after_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "下次记得给校园车留条能到站的路。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_campus_boss_after_1"
+        },
+        {
+          "character": "灯璃",
+          "portrait": "Dengli",
+          "expression": "smug",
+          "side": "right",
+          "text": "山里的青筠知道近路——大概。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_campus_boss_after_2"
+        }
+      ]
+    },
+    {
+      "id": "reimu_campus_ending",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "天生路夜雨的雾散开了，来路重新有了方向。",
+          "background": "Campus",
+          "bgm": "Ending",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_campus_ending_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "happy",
+          "side": "left",
+          "text": "下山的坡终于没有增加。回去以后，先把神社的茶烧上。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_campus_ending_1"
+        }
+      ]
+    },
+    {
+      "id": "reimu_bamboo_prologue",
+      "lines": [
+        {
+          "id": "reimu_bamboo_prologue_0",
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "left",
+          "text": "天生路2号的雨下得很轻。崇德湖里却多了一轮月亮，连校园车的灯，都照进了不该存在的竹林。",
+          "background": "Bamboo",
+          "bgm": "Title",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "reimu_bamboo_prologue_1",
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "angry",
+          "side": "left",
+          "text": "明明刚把神社门口扫干净。外界的异变能不能也先排个队？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "reimu_bamboo_prologue_2",
+          "character": "路边的竹叶声",
+          "portrait": "Qingyun",
+          "expression": "smug",
+          "side": "right",
+          "text": "莫慌。去北边，翻过前面那个坡就到了。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "reimu_bamboo_prologue_3",
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "surprised",
+          "side": "left",
+          "text": "这句话我已经听过三次了。你们这里的“前面”，是会自己长出来吗？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "reimu_bamboo_prologue_4",
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "left",
+          "text": "六号线仍在山下运行，雾里的归途却没有站名。灵梦顺着大结界异常的回响，进入白云竹海。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        }
+      ]
+    },
+    {
+      "id": "reimu_bamboo_boss_before",
+      "lines": [
+        {
+          "id": "reimu_bamboo_boss_before_0",
+          "character": "青筠",
+          "portrait": "Qingyun",
+          "expression": "neutral",
+          "side": "right",
+          "text": "来都来了，先喝口茶。山路要慢慢走，走急了，就只记得目的地。",
+          "background": "Bamboo",
+          "bgm": "Bamboo",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "reimu_bamboo_boss_before_1",
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "我记得目的地就够了。现在目的地是你，还有那辆被你绕迷路的校园车。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "reimu_bamboo_boss_before_2",
+          "character": "青筠",
+          "portrait": "Qingyun",
+          "expression": "smug",
+          "side": "right",
+          "text": "我只是把竹径借给它。车上的人一直说“南区到北区怎么这么远”，我想让他们歇歇。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "reimu_bamboo_boss_before_3",
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "surprised",
+          "side": "left",
+          "text": "歇到早八结束？你这服务挺彻底。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "reimu_bamboo_boss_before_4",
+          "character": "青筠",
+          "portrait": "Qingyun",
+          "expression": "surprised",
+          "side": "right",
+          "text": "早八是什么时辰？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "reimu_bamboo_boss_before_5",
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "一种最好别让我也参加的仪式。把路打开。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "reimu_bamboo_boss_before_6",
+          "character": "青筠",
+          "portrait": "Qingyun",
+          "expression": "angry",
+          "side": "right",
+          "text": "缙华大人说，山里的名字正被忘掉。若不把归路编进竹子，总有一天，连访客也不会来了。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "reimu_bamboo_boss_before_7",
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "happy",
+          "side": "left",
+          "text": "把客人困住，只会让人记住你很麻烦。想让人再来，至少先让人回去。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "reimu_bamboo_boss_before_8",
+          "character": "青筠",
+          "portrait": "Qingyun",
+          "expression": "neutral",
+          "side": "right",
+          "text": "要得。那就按你们的规矩，打一场有路可走的符卡。",
+          "background": "",
+          "bgm": "",
+          "eventName": "battle_ready",
+          "eventValue": "bamboo_boss"
+        }
+      ]
+    },
+    {
+      "id": "reimu_bamboo_boss_after",
+      "lines": [
+        {
+          "id": "reimu_bamboo_boss_after_0",
+          "character": "青筠",
+          "portrait": "Qingyun",
+          "expression": "defeated",
+          "side": "right",
+          "text": "明明每一道风都有间隙，你怎么还嫌麻烦？",
+          "background": "Bamboo",
+          "bgm": "Ending",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "reimu_bamboo_boss_after_1",
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "能直接走的路，被你写成了九页说明书。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "reimu_bamboo_boss_after_2",
+          "character": "青筠",
+          "portrait": "Qingyun",
+          "expression": "surprised",
+          "side": "right",
+          "text": "缙华大人想替被遗忘的生灵找个去处。她说幻想乡能接住山里的梦。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "reimu_bamboo_boss_after_3",
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "surprised",
+          "side": "left",
+          "text": "接住梦可以，顺手把大学搬过去不行。黛湖那轮月亮也是她弄的？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "reimu_bamboo_boss_after_4",
+          "character": "青筠",
+          "portrait": "Qingyun",
+          "expression": "surprised",
+          "side": "right",
+          "text": "去问黛泠吧。她把倒影看得比真月亮还认真。往前——",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "reimu_bamboo_boss_after_5",
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "别再说那个坡了。给我一个不会移动的路标。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        }
+      ]
+    },
+    {
+      "id": "reimu_bamboo_ending",
+      "lines": [
+        {
+          "id": "reimu_bamboo_ending_0",
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "left",
+          "text": "竹叶让出一条笔直的路。校园车的灯重新落回路面，乘客只以为多坐了一段安静的夜路。",
+          "background": "Bamboo",
+          "bgm": "Ending",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "reimu_bamboo_ending_1",
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "happy",
+          "side": "left",
+          "text": "先把这一段还回去了。山神要搬家，也该先和门的另一边商量。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "reimu_bamboo_ending_2",
+          "character": "青筠",
+          "portrait": "Qingyun",
+          "expression": "surprised",
+          "side": "right",
+          "text": "你们外界的人，知道得越多，就越不信山里的故事吗？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "reimu_bamboo_ending_3",
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "懂得月亮怎么转，不耽误看月亮。你先别替人把故事的结尾写死。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "reimu_bamboo_ending_4",
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "left",
+          "text": "远处黛湖的第二轮月亮还没有落下。调查暂告一段，云上的驿站仍亮着灯。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "reimu_bamboo_ending_5",
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "茶倒是不错。下次我休息的时候再来——不要用异变邀请。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        }
+      ]
+    },
+    {
+      "id": "reimu_lake_prologue",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "黛湖上空的月亮只有一轮，湖里却有两个方向。",
+          "background": "LakeNight",
+          "bgm": "Lake",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_lake_prologue_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "只要把异变收好，回去应该还能赶上喝茶。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_lake_prologue_1"
+        }
+      ]
+    },
+    {
+      "id": "reimu_lake_boss_before",
+      "lines": [
+        {
+          "character": "黛泠",
+          "portrait": "Dailing",
+          "expression": "neutral",
+          "side": "right",
+          "text": "水里那个月亮，比天上的还清楚。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_lake_boss_before_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "surprised",
+          "side": "left",
+          "text": "清楚到能把另一座湖也照进来？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_lake_boss_before_1"
+        },
+        {
+          "character": "黛泠",
+          "portrait": "Dailing",
+          "expression": "surprised",
+          "side": "right",
+          "text": "崇德湖的学生总在岸边拍照。你说，他们会不会记得水里的人？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_lake_boss_before_2"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "他们要是知道你把倒影借走了，大概会先问照片怎么糊了。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_lake_boss_before_3"
+        },
+        {
+          "character": "黛泠",
+          "portrait": "Dailing",
+          "expression": "neutral",
+          "side": "right",
+          "text": "我只是想给被忘掉的影子留个位置。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_lake_boss_before_4"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "angry",
+          "side": "left",
+          "text": "位置留在水里就好，别把整座城翻过来。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_lake_boss_before_5"
+        },
+        {
+          "character": "黛泠",
+          "portrait": "Dailing",
+          "expression": "smug",
+          "side": "right",
+          "text": "那请你分清，哪一轮月亮才是出口。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_lake_boss_before_6"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "打碎假的，剩下的总能看清。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_lake_boss_before_7"
+        }
+      ]
+    },
+    {
+      "id": "reimu_lake_boss_after",
+      "lines": [
+        {
+          "character": "黛泠",
+          "portrait": "Dailing",
+          "expression": "defeated",
+          "side": "right",
+          "text": "月亮归到一处，水里反而亮了。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_lake_boss_after_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "不必把所有倒影都留在同一个夜晚。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_lake_boss_after_1"
+        },
+        {
+          "character": "黛泠",
+          "portrait": "Dailing",
+          "expression": "surprised",
+          "side": "right",
+          "text": "去寺外找炉火吧。打开山路的热气从那里起。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_lake_boss_after_2"
+        }
+      ]
+    },
+    {
+      "id": "reimu_lake_ending",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "黛湖幻月的雾散开了，来路重新有了方向。",
+          "background": "LakeNight",
+          "bgm": "Ending",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_lake_ending_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "happy",
+          "side": "left",
+          "text": "下山的坡终于没有增加。回去以后，先把神社的茶烧上。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_lake_ending_1"
+        }
+      ]
+    },
+    {
+      "id": "reimu_temple_prologue",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "古寺之外的幻想山境，炉火把夜雾烧成了朱色。",
+          "background": "Temple",
+          "bgm": "Temple",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_temple_prologue_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "只要把异变收好，回去应该还能赶上喝茶。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_temple_prologue_1"
+        }
+      ]
+    },
+    {
+      "id": "reimu_temple_boss_before",
+      "lines": [
+        {
+          "character": "丹霞",
+          "portrait": "Danxia",
+          "expression": "smug",
+          "side": "right",
+          "text": "炉温正好。山雾只是试剂逸散，一切尚在计算之中。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_temple_boss_before_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "smug",
+          "side": "left",
+          "text": "你这个说法，听起来像实验报告写不下去。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_temple_boss_before_1"
+        },
+        {
+          "character": "丹霞",
+          "portrait": "Danxia",
+          "expression": "smug",
+          "side": "right",
+          "text": "报告可以补，千年的炉火停了可补不回来。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_temple_boss_before_2"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "angry",
+          "side": "left",
+          "text": "别把打开边界算成你的实验现象。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_temple_boss_before_3"
+        },
+        {
+          "character": "丹霞",
+          "portrait": "Danxia",
+          "expression": "angry",
+          "side": "right",
+          "text": "山神借我的炉火炼一条路。现代人只要答案，不肯听她讲故事。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_temple_boss_before_4"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "那就让她讲，没必要把听众困在山里。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_temple_boss_before_5"
+        },
+        {
+          "character": "丹霞",
+          "portrait": "Danxia",
+          "expression": "smug",
+          "side": "right",
+          "text": "先看看你过不过得了这一炉。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_temple_boss_before_6"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "今天的结论，我会亲手写清楚。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_temple_boss_before_7"
+        }
+      ]
+    },
+    {
+      "id": "reimu_temple_boss_after",
+      "lines": [
+        {
+          "character": "丹霞",
+          "portrait": "Danxia",
+          "expression": "defeated",
+          "side": "right",
+          "text": "炉火收了，边界却还没合。最后一道印在九峰。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_temple_boss_after_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "smug",
+          "side": "left",
+          "text": "这次实验报告里，记得写上“请勿擅自扩大范围”。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_temple_boss_after_1"
+        },
+        {
+          "character": "丹霞",
+          "portrait": "Danxia",
+          "expression": "surprised",
+          "side": "right",
+          "text": "要得。先让江风替你把山路吹开。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_temple_boss_after_2"
+        }
+      ]
+    },
+    {
+      "id": "reimu_temple_ending",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "缙云寺外山境的雾散开了，来路重新有了方向。",
+          "background": "Temple",
+          "bgm": "Ending",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_temple_ending_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "happy",
+          "side": "left",
+          "text": "下山的坡终于没有增加。回去以后，先把神社的茶烧上。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_temple_ending_1"
+        }
+      ]
+    },
+    {
+      "id": "reimu_mountain_prologue",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "狮子峰的风停了一瞬，嘉陵江的回声从远处赶来。",
+          "background": "Peaks",
+          "bgm": "Mountain",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_mountain_prologue_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "只要把异变收好，回去应该还能赶上喝茶。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_mountain_prologue_1"
+        }
+      ]
+    },
+    {
+      "id": "reimu_mountain_boss_before",
+      "lines": [
+        {
+          "character": "云翎",
+          "portrait": "Yunling",
+          "expression": "neutral",
+          "side": "right",
+          "text": "上面风大，先把帽子收好。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_mountain_boss_before_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "surprised",
+          "side": "left",
+          "text": "你能把山下的雾也收一收吗？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_mountain_boss_before_1"
+        },
+        {
+          "character": "云翎",
+          "portrait": "Yunling",
+          "expression": "surprised",
+          "side": "right",
+          "text": "江风带来新楼、新车、新课表，山神听成了忘记她的脚步声。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_mountain_boss_before_2"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "新的声音又不会吃掉旧的山。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_mountain_boss_before_3"
+        },
+        {
+          "character": "云翎",
+          "portrait": "Yunling",
+          "expression": "angry",
+          "side": "right",
+          "text": "我晓得。可她把九峰的风都缚住了，只留一道向上的路。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_mountain_boss_before_4"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "smug",
+          "side": "left",
+          "text": "所以你守在这里替她叹气？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_mountain_boss_before_5"
+        },
+        {
+          "character": "云翎",
+          "portrait": "Yunling",
+          "expression": "happy",
+          "side": "right",
+          "text": "替她等一个肯把话讲明白的人。来，先别被风吹下去。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_mountain_boss_before_6"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "放心，我飞过比山路还难懂的路。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_mountain_boss_before_7"
+        }
+      ]
+    },
+    {
+      "id": "reimu_mountain_boss_after",
+      "lines": [
+        {
+          "character": "云翎",
+          "portrait": "Yunling",
+          "expression": "defeated",
+          "side": "right",
+          "text": "风松了。她已经知道你来了。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_mountain_boss_after_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "那就别再让她拿整座山等一个答案。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_mountain_boss_after_1"
+        },
+        {
+          "character": "云翎",
+          "portrait": "Yunling",
+          "expression": "surprised",
+          "side": "right",
+          "text": "下山时看一眼嘉陵江，新的和旧的都在那里流。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_mountain_boss_after_2"
+        }
+      ]
+    },
+    {
+      "id": "reimu_mountain_ending",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "狮子峰的雾散开了，来路重新有了方向。",
+          "background": "Peaks",
+          "bgm": "Ending",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_mountain_ending_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "happy",
+          "side": "left",
+          "text": "下山的坡终于没有增加。回去以后，先把神社的茶烧上。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_mountain_ending_1"
+        }
+      ]
+    },
+    {
+      "id": "reimu_final_prologue",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "九峰之上没有路牌，云霞围着一个不肯散去的名字。",
+          "background": "Clouds",
+          "bgm": "Mountain",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_final_prologue_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "只要把异变收好，回去应该还能赶上喝茶。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_final_prologue_1"
+        }
+      ]
+    },
+    {
+      "id": "reimu_final_boss_before",
+      "lines": [
+        {
+          "character": "缙华",
+          "portrait": "Jinhua",
+          "expression": "neutral",
+          "side": "right",
+          "text": "你带着外面的名字，一路走到了九峰之上。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_final_boss_before_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "angry",
+          "side": "left",
+          "text": "山下的路都被你弄乱了。总得有人上来。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_final_boss_before_1"
+        },
+        {
+          "character": "缙华",
+          "portrait": "Jinhua",
+          "expression": "surprised",
+          "side": "right",
+          "text": "他们学会解释风雨，就不再向山问路。我怕最后连名字也不剩。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_final_boss_before_2"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "知道云怎样形成，和喜欢看云，是两回事。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_final_boss_before_3"
+        },
+        {
+          "character": "缙华",
+          "portrait": "Jinhua",
+          "expression": "neutral",
+          "side": "right",
+          "text": "幻想乡会接纳山里的旧梦。我只是想为它们找条归途。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_final_boss_before_4"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "angry",
+          "side": "left",
+          "text": "可你没问过住在现实里的人，要不要一起搬家。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_final_boss_before_5"
+        },
+        {
+          "character": "缙华",
+          "portrait": "Jinhua",
+          "expression": "surprised",
+          "side": "right",
+          "text": "若我停下来，谁还愿意记住九峰？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_final_boss_before_6"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "那些爬坡、拍月亮、赶校园车的人，已经在记。让他们自己选择。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_final_boss_before_7"
+        },
+        {
+          "character": "缙华",
+          "portrait": "Jinhua",
+          "expression": "neutral",
+          "side": "right",
+          "text": "那么，就以符卡问一回：幻想能否不靠禁锢留下？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_final_boss_before_8"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "打完这一场，我们下山慢慢讲。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_final_boss_before_9"
+        }
+      ]
+    },
+    {
+      "id": "reimu_final_boss_after",
+      "lines": [
+        {
+          "character": "缙华",
+          "portrait": "Jinhua",
+          "expression": "defeated",
+          "side": "right",
+          "text": "原来不必把人留住，名字也能留下。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_final_boss_after_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "先把路还回去，剩下的让人们慢慢记。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_final_boss_after_1"
+        },
+        {
+          "character": "缙华",
+          "portrait": "Jinhua",
+          "expression": "surprised",
+          "side": "right",
+          "text": "山雾散后，仍有人会来看云吗？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_final_boss_after_2"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "happy",
+          "side": "left",
+          "text": "会的。晴天也来，下雨也来。那条坡可一直没变短。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_final_boss_after_3"
+        }
+      ]
+    },
+    {
+      "id": "reimu_final_ending",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "校园车沿着正常路线驶过，崇德湖只映一轮月亮。有人在山下复习，有人在山顶看云。",
+          "background": "Campus",
+          "bgm": "Ending",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_final_ending_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "happy",
+          "side": "left",
+          "text": "这回没人需要搬去幻想乡。想记住一座山，来看看它就够了。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_final_ending_1"
+        },
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "异变退去，故事仍有人继续。西行停云驿，暂且到站。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_final_ending_2"
+        }
+      ]
+    },
+    {
+      "id": "reimu_extra_prologue",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "异变结束后的金刚碑，石阶上还留着不属于今天的足音。",
+          "background": "River",
+          "bgm": "Lake",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_extra_prologue_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "只要把异变收好，回去应该还能赶上喝茶。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_extra_prologue_1"
+        }
+      ]
+    },
+    {
+      "id": "reimu_extra_boss_before",
+      "lines": [
+        {
+          "character": "渝川",
+          "portrait": "Yuchuan",
+          "expression": "smug",
+          "side": "right",
+          "text": "来都来了，坐下喝盏茶。江水不催人。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_extra_boss_before_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "surprised",
+          "side": "left",
+          "text": "山上的事刚完，这边又多了一条不在地图上的石巷。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_extra_boss_before_1"
+        },
+        {
+          "character": "渝川",
+          "portrait": "Yuchuan",
+          "expression": "surprised",
+          "side": "right",
+          "text": "地图记路，石阶记脚步。有人怕被忘记，我倒怕回忆把人绊住。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_extra_boss_before_2"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "angry",
+          "side": "left",
+          "text": "你这条巷子已经绊到我的回程了。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_extra_boss_before_3"
+        },
+        {
+          "character": "渝川",
+          "portrait": "Yuchuan",
+          "expression": "smug",
+          "side": "right",
+          "text": "那摆个龙门阵？一张符卡算一回合，打完就放你过江。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_extra_boss_before_4"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "smug",
+          "side": "left",
+          "text": "你把喝茶也排成了战斗流程。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_extra_boss_before_5"
+        },
+        {
+          "character": "渝川",
+          "portrait": "Yuchuan",
+          "expression": "happy",
+          "side": "right",
+          "text": "这叫慢慢来。输赢都得把茶喝完。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_extra_boss_before_6"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "茶可以等，弹幕别洒进碗里。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_extra_boss_before_7"
+        }
+      ]
+    },
+    {
+      "id": "reimu_extra_boss_after",
+      "lines": [
+        {
+          "character": "渝川",
+          "portrait": "Yuchuan",
+          "expression": "defeated",
+          "side": "right",
+          "text": "茶还温着，回忆也不必赶路。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_extra_boss_after_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "left",
+          "text": "巷口总算肯通向江边了。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_extra_boss_after_1"
+        },
+        {
+          "character": "渝川",
+          "portrait": "Yuchuan",
+          "expression": "surprised",
+          "side": "right",
+          "text": "把故事带走就好，不用把整条江装进口袋。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_extra_boss_after_2"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "smug",
+          "side": "left",
+          "text": "这话你最好也对魔法使讲一遍。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_extra_boss_after_3"
+        }
+      ]
+    },
+    {
+      "id": "reimu_extra_ending",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "金刚碑·嘉陵江的雾散开了，来路重新有了方向。",
+          "background": "River",
+          "bgm": "Ending",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_extra_ending_0"
+        },
+        {
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "happy",
+          "side": "left",
+          "text": "下山的坡终于没有增加。回去以后，先把神社的茶烧上。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "reimu_extra_ending_1"
+        }
+      ]
+    },
+    {
+      "id": "marisa_campus_prologue",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "天生路2号的雨里，路灯照出了不在地图上的竹林。",
+          "background": "Campus",
+          "bgm": "Title",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_campus_prologue_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "山雾、炉火、会说话的江水——这趟的笔记本得换厚一点。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_campus_prologue_1"
+        }
+      ]
+    },
+    {
+      "id": "marisa_campus_boss_before",
+      "lines": [
+        {
+          "character": "灯璃",
+          "portrait": "Dengli",
+          "expression": "neutral",
+          "side": "right",
+          "text": "慢点，夜间校园车不走这条路。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_campus_boss_before_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "surprised",
+          "side": "left",
+          "text": "那你为什么把整条路照进了竹林？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_campus_boss_before_1"
+        },
+        {
+          "character": "灯璃",
+          "portrait": "Dengli",
+          "expression": "neutral",
+          "side": "right",
+          "text": "我只负责灯亮。灯照到哪里，山雾偏要往哪里长。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_campus_boss_before_2"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "angry",
+          "side": "left",
+          "text": "你把路标也照反了。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_campus_boss_before_3"
+        },
+        {
+          "character": "灯璃",
+          "portrait": "Dengli",
+          "expression": "smug",
+          "side": "right",
+          "text": "南区到北区本来就远，绕一圈也不容易发现。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_campus_boss_before_4"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "这路要是通到魔法仓库就好了。先让我看看你的本事。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_campus_boss_before_5"
+        },
+        {
+          "character": "灯璃",
+          "portrait": "Dengli",
+          "expression": "happy",
+          "side": "right",
+          "text": "要得！过了这盏灯，你就晓得山上出了什么事。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_campus_boss_before_6"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "用符卡指路？这个我熟。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_campus_boss_before_7"
+        }
+      ]
+    },
+    {
+      "id": "marisa_campus_boss_after",
+      "lines": [
+        {
+          "character": "灯璃",
+          "portrait": "Dengli",
+          "expression": "neutral",
+          "side": "right",
+          "text": "灯朝正路照，雾还在往山上退。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_campus_boss_after_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "下次记得给校园车留条能到站的路。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_campus_boss_after_1"
+        },
+        {
+          "character": "灯璃",
+          "portrait": "Dengli",
+          "expression": "smug",
+          "side": "right",
+          "text": "山里的青筠知道近路——大概。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_campus_boss_after_2"
+        }
+      ]
+    },
+    {
+      "id": "marisa_campus_ending",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "天生路夜雨的雾散开了，来路重新有了方向。",
+          "background": "Campus",
+          "bgm": "Ending",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_campus_ending_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "happy",
+          "side": "left",
+          "text": "把这页记下来：现代知识和幻想，原来都很擅长留下好奇心。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_campus_ending_1"
+        }
+      ]
+    },
+    {
+      "id": "marisa_bamboo_prologue",
+      "lines": [
+        {
+          "id": "marisa_bamboo_prologue_0",
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "left",
+          "text": "文渊湖的夜风带来一张潮湿的传单：缙云山古玉，能把一炉未成的丹火保存千年。没有落款。",
+          "background": "Bamboo",
+          "bgm": "Title",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "marisa_bamboo_prologue_1",
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "surprised",
+          "side": "left",
+          "text": "没有落款？那就是等着一位负责任的魔法使替它做研究记录。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "marisa_bamboo_prologue_2",
+          "character": "博丽灵梦",
+          "portrait": "Reimu",
+          "expression": "neutral",
+          "side": "right",
+          "text": "先把归途研究明白。校园车已经比你先飞进竹林了。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "marisa_bamboo_prologue_3",
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "它有校园卡，我有扫帚，公平竞争嘛。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "marisa_bamboo_prologue_4",
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "left",
+          "text": "桑树山的夕色被雾收走，通往九峰的风却留下淡淡竹香。魔理沙把那张传单收进帽子，向竹海飞去。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        }
+      ]
+    },
+    {
+      "id": "marisa_bamboo_boss_before",
+      "lines": [
+        {
+          "id": "marisa_bamboo_boss_before_0",
+          "character": "青筠",
+          "portrait": "Qingyun",
+          "expression": "surprised",
+          "side": "right",
+          "text": "晓得不？这条竹径昨天只绕三圈，今天已经学会绕四圈了。",
+          "background": "Bamboo",
+          "bgm": "Bamboo",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "marisa_bamboo_boss_before_1",
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "happy",
+          "side": "left",
+          "text": "会自己学习的迷宫？让我带两根竹子回去。研究完就还。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "marisa_bamboo_boss_before_2",
+          "character": "青筠",
+          "portrait": "Qingyun",
+          "expression": "surprised",
+          "side": "right",
+          "text": "你看着比那位红白巫女好说话，怎么一开口就要拆路？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "marisa_bamboo_boss_before_3",
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "好奇是职业习惯。听说山上有炼丹古玉，我来检查它有没有受潮。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "marisa_bamboo_boss_before_4",
+          "character": "青筠",
+          "portrait": "Qingyun",
+          "expression": "surprised",
+          "side": "right",
+          "text": "哪门子的检查还带扫帚？那是缙华大人留下的云路，不是摆摊的古董。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "marisa_bamboo_boss_before_5",
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "原来如此。那我更该看看了，魔法研究不能只听宣传。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "marisa_bamboo_boss_before_6",
+          "character": "青筠",
+          "portrait": "Qingyun",
+          "expression": "angry",
+          "side": "right",
+          "text": "先听听风。它知道哪些名字正从山外人的记忆里落下去。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "marisa_bamboo_boss_before_7",
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "我会记在本子上。不过别把人也夹在竹叶里——记忆需要读者，不需要俘虏。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "marisa_bamboo_boss_before_8",
+          "character": "青筠",
+          "portrait": "Qingyun",
+          "expression": "neutral",
+          "side": "right",
+          "text": "巴适，这句话我喜欢。可路还是要你自己找。看招！",
+          "background": "",
+          "bgm": "",
+          "eventName": "battle_ready",
+          "eventValue": "bamboo_boss"
+        }
+      ]
+    },
+    {
+      "id": "marisa_bamboo_boss_after",
+      "lines": [
+        {
+          "id": "marisa_bamboo_boss_after_0",
+          "character": "青筠",
+          "portrait": "Qingyun",
+          "expression": "defeated",
+          "side": "right",
+          "text": "你把我的竹叶都吹成星星了。",
+          "background": "Bamboo",
+          "bgm": "Ending",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "marisa_bamboo_boss_after_1",
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "surprised",
+          "side": "left",
+          "text": "只是照明，没收门票。现在可以讲古玉了吧？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "marisa_bamboo_boss_after_2",
+          "character": "青筠",
+          "portrait": "Qingyun",
+          "expression": "surprised",
+          "side": "right",
+          "text": "它不是宝库的钥匙，是山与外界的一扇门。缙华大人想把门开去幻想乡。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "marisa_bamboo_boss_after_3",
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "所以校园车是走错了站台。这个课题比炼丹还有意思。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "marisa_bamboo_boss_after_4",
+          "character": "青筠",
+          "portrait": "Qingyun",
+          "expression": "surprised",
+          "side": "right",
+          "text": "黛湖里还有一轮假的月亮。别拿瓶子装走，黛泠会生气。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "marisa_bamboo_boss_after_5",
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "放心，我带的是笔记本。瓶子下次再说。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        }
+      ]
+    },
+    {
+      "id": "marisa_bamboo_ending",
+      "lines": [
+        {
+          "id": "marisa_bamboo_ending_0",
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "left",
+          "text": "风把竹径的最后一圈解开。魔理沙的笔记里，多了一张没有比例尺、却标着茶摊的地图。",
+          "background": "Bamboo",
+          "bgm": "Ending",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "marisa_bamboo_ending_1",
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "原来外界给路编号，妖怪给路起名字。两份地图叠起来，说不定能找到新魔法。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "marisa_bamboo_ending_2",
+          "character": "青筠",
+          "portrait": "Qingyun",
+          "expression": "surprised",
+          "side": "right",
+          "text": "你真会把山里的名字写下来？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "marisa_bamboo_ending_3",
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "smug",
+          "side": "left",
+          "text": "当然。研究需要记录，记录也得有故事。就是别把“借竹子”那句也记上。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "marisa_bamboo_ending_4",
+          "character": "青筠",
+          "portrait": "Qingyun",
+          "expression": "smug",
+          "side": "right",
+          "text": "要得。等异变完了，请你吃小面。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "marisa_bamboo_ending_5",
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "先说明，我不把辣椒当炼丹材料。……至少第一碗不。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        },
+        {
+          "id": "marisa_bamboo_ending_6",
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "left",
+          "text": "黛湖尚有倒月，九峰尚藏云门。竹海这一页翻过，归途与好奇心一起向前。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": ""
+        }
+      ]
+    },
+    {
+      "id": "marisa_lake_prologue",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "黛湖上空的月亮只有一轮，湖里却有两个方向。",
+          "background": "LakeNight",
+          "bgm": "Lake",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_lake_prologue_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "山雾、炉火、会说话的江水——这趟的笔记本得换厚一点。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_lake_prologue_1"
+        }
+      ]
+    },
+    {
+      "id": "marisa_lake_boss_before",
+      "lines": [
+        {
+          "character": "黛泠",
+          "portrait": "Dailing",
+          "expression": "neutral",
+          "side": "right",
+          "text": "水里那个月亮，比天上的还清楚。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_lake_boss_before_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "surprised",
+          "side": "left",
+          "text": "清楚到能把另一座湖也照进来？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_lake_boss_before_1"
+        },
+        {
+          "character": "黛泠",
+          "portrait": "Dailing",
+          "expression": "surprised",
+          "side": "right",
+          "text": "崇德湖的学生总在岸边拍照。你说，他们会不会记得水里的人？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_lake_boss_before_2"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "他们要是知道你把倒影借走了，大概会先问照片怎么糊了。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_lake_boss_before_3"
+        },
+        {
+          "character": "黛泠",
+          "portrait": "Dailing",
+          "expression": "neutral",
+          "side": "right",
+          "text": "我只是想给被忘掉的影子留个位置。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_lake_boss_before_4"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "angry",
+          "side": "left",
+          "text": "位置留在水里就好，别把整座城翻过来。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_lake_boss_before_5"
+        },
+        {
+          "character": "黛泠",
+          "portrait": "Dailing",
+          "expression": "smug",
+          "side": "right",
+          "text": "那请你分清，哪一轮月亮才是出口。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_lake_boss_before_6"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "让我研究一下双月的原理！当然，先用星光把路照出来。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_lake_boss_before_7"
+        }
+      ]
+    },
+    {
+      "id": "marisa_lake_boss_after",
+      "lines": [
+        {
+          "character": "黛泠",
+          "portrait": "Dailing",
+          "expression": "defeated",
+          "side": "right",
+          "text": "月亮归到一处，水里反而亮了。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_lake_boss_after_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "不必把所有倒影都留在同一个夜晚。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_lake_boss_after_1"
+        },
+        {
+          "character": "黛泠",
+          "portrait": "Dailing",
+          "expression": "surprised",
+          "side": "right",
+          "text": "去寺外找炉火吧。打开山路的热气从那里起。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_lake_boss_after_2"
+        }
+      ]
+    },
+    {
+      "id": "marisa_lake_ending",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "黛湖幻月的雾散开了，来路重新有了方向。",
+          "background": "LakeNight",
+          "bgm": "Ending",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_lake_ending_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "happy",
+          "side": "left",
+          "text": "把这页记下来：现代知识和幻想，原来都很擅长留下好奇心。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_lake_ending_1"
+        }
+      ]
+    },
+    {
+      "id": "marisa_temple_prologue",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "古寺之外的幻想山境，炉火把夜雾烧成了朱色。",
+          "background": "Temple",
+          "bgm": "Temple",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_temple_prologue_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "山雾、炉火、会说话的江水——这趟的笔记本得换厚一点。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_temple_prologue_1"
+        }
+      ]
+    },
+    {
+      "id": "marisa_temple_boss_before",
+      "lines": [
+        {
+          "character": "丹霞",
+          "portrait": "Danxia",
+          "expression": "smug",
+          "side": "right",
+          "text": "炉温正好。山雾只是试剂逸散，一切尚在计算之中。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_temple_boss_before_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "smug",
+          "side": "left",
+          "text": "你这个说法，听起来像实验报告写不下去。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_temple_boss_before_1"
+        },
+        {
+          "character": "丹霞",
+          "portrait": "Danxia",
+          "expression": "smug",
+          "side": "right",
+          "text": "报告可以补，千年的炉火停了可补不回来。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_temple_boss_before_2"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "angry",
+          "side": "left",
+          "text": "别把打开边界算成你的实验现象。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_temple_boss_before_3"
+        },
+        {
+          "character": "丹霞",
+          "portrait": "Danxia",
+          "expression": "angry",
+          "side": "right",
+          "text": "山神借我的炉火炼一条路。现代人只要答案，不肯听她讲故事。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_temple_boss_before_4"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "那就让她讲，没必要把听众困在山里。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_temple_boss_before_5"
+        },
+        {
+          "character": "丹霞",
+          "portrait": "Danxia",
+          "expression": "smug",
+          "side": "right",
+          "text": "先看看你过不过得了这一炉。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_temple_boss_before_6"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "借你的炉火研究一下——放心，打完会还的。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_temple_boss_before_7"
+        }
+      ]
+    },
+    {
+      "id": "marisa_temple_boss_after",
+      "lines": [
+        {
+          "character": "丹霞",
+          "portrait": "Danxia",
+          "expression": "defeated",
+          "side": "right",
+          "text": "炉火收了，边界却还没合。最后一道印在九峰。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_temple_boss_after_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "smug",
+          "side": "left",
+          "text": "这次实验报告里，记得写上“请勿擅自扩大范围”。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_temple_boss_after_1"
+        },
+        {
+          "character": "丹霞",
+          "portrait": "Danxia",
+          "expression": "surprised",
+          "side": "right",
+          "text": "要得。先让江风替你把山路吹开。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_temple_boss_after_2"
+        }
+      ]
+    },
+    {
+      "id": "marisa_temple_ending",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "缙云寺外山境的雾散开了，来路重新有了方向。",
+          "background": "Temple",
+          "bgm": "Ending",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_temple_ending_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "happy",
+          "side": "left",
+          "text": "把这页记下来：现代知识和幻想，原来都很擅长留下好奇心。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_temple_ending_1"
+        }
+      ]
+    },
+    {
+      "id": "marisa_mountain_prologue",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "狮子峰的风停了一瞬，嘉陵江的回声从远处赶来。",
+          "background": "Peaks",
+          "bgm": "Mountain",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_mountain_prologue_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "山雾、炉火、会说话的江水——这趟的笔记本得换厚一点。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_mountain_prologue_1"
+        }
+      ]
+    },
+    {
+      "id": "marisa_mountain_boss_before",
+      "lines": [
+        {
+          "character": "云翎",
+          "portrait": "Yunling",
+          "expression": "neutral",
+          "side": "right",
+          "text": "上面风大，先把帽子收好。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_mountain_boss_before_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "surprised",
+          "side": "left",
+          "text": "你能把山下的雾也收一收吗？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_mountain_boss_before_1"
+        },
+        {
+          "character": "云翎",
+          "portrait": "Yunling",
+          "expression": "surprised",
+          "side": "right",
+          "text": "江风带来新楼、新车、新课表，山神听成了忘记她的脚步声。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_mountain_boss_before_2"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "新的声音又不会吃掉旧的山。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_mountain_boss_before_3"
+        },
+        {
+          "character": "云翎",
+          "portrait": "Yunling",
+          "expression": "angry",
+          "side": "right",
+          "text": "我晓得。可她把九峰的风都缚住了，只留一道向上的路。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_mountain_boss_before_4"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "smug",
+          "side": "left",
+          "text": "所以你守在这里替她叹气？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_mountain_boss_before_5"
+        },
+        {
+          "character": "云翎",
+          "portrait": "Yunling",
+          "expression": "happy",
+          "side": "right",
+          "text": "替她等一个肯把话讲明白的人。来，先别被风吹下去。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_mountain_boss_before_6"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "放心，我飞过比山路还难懂的路。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_mountain_boss_before_7"
+        }
+      ]
+    },
+    {
+      "id": "marisa_mountain_boss_after",
+      "lines": [
+        {
+          "character": "云翎",
+          "portrait": "Yunling",
+          "expression": "defeated",
+          "side": "right",
+          "text": "风松了。她已经知道你来了。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_mountain_boss_after_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "那就别再让她拿整座山等一个答案。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_mountain_boss_after_1"
+        },
+        {
+          "character": "云翎",
+          "portrait": "Yunling",
+          "expression": "surprised",
+          "side": "right",
+          "text": "下山时看一眼嘉陵江，新的和旧的都在那里流。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_mountain_boss_after_2"
+        }
+      ]
+    },
+    {
+      "id": "marisa_mountain_ending",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "狮子峰的雾散开了，来路重新有了方向。",
+          "background": "Peaks",
+          "bgm": "Ending",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_mountain_ending_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "happy",
+          "side": "left",
+          "text": "把这页记下来：现代知识和幻想，原来都很擅长留下好奇心。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_mountain_ending_1"
+        }
+      ]
+    },
+    {
+      "id": "marisa_final_prologue",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "九峰之上没有路牌，云霞围着一个不肯散去的名字。",
+          "background": "Clouds",
+          "bgm": "Mountain",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_final_prologue_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "山雾、炉火、会说话的江水——这趟的笔记本得换厚一点。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_final_prologue_1"
+        }
+      ]
+    },
+    {
+      "id": "marisa_final_boss_before",
+      "lines": [
+        {
+          "character": "缙华",
+          "portrait": "Jinhua",
+          "expression": "neutral",
+          "side": "right",
+          "text": "你带着外面的名字，一路走到了九峰之上。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_final_boss_before_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "angry",
+          "side": "left",
+          "text": "山下的路都被你弄乱了。总得有人上来。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_final_boss_before_1"
+        },
+        {
+          "character": "缙华",
+          "portrait": "Jinhua",
+          "expression": "surprised",
+          "side": "right",
+          "text": "他们学会解释风雨，就不再向山问路。我怕最后连名字也不剩。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_final_boss_before_2"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "知道云怎样形成，和喜欢看云，是两回事。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_final_boss_before_3"
+        },
+        {
+          "character": "缙华",
+          "portrait": "Jinhua",
+          "expression": "neutral",
+          "side": "right",
+          "text": "幻想乡会接纳山里的旧梦。我只是想为它们找条归途。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_final_boss_before_4"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "angry",
+          "side": "left",
+          "text": "可你没问过住在现实里的人，要不要一起搬家。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_final_boss_before_5"
+        },
+        {
+          "character": "缙华",
+          "portrait": "Jinhua",
+          "expression": "surprised",
+          "side": "right",
+          "text": "若我停下来，谁还愿意记住九峰？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_final_boss_before_6"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "那些爬坡、拍月亮、赶校园车的人，已经在记。让他们自己选择。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_final_boss_before_7"
+        },
+        {
+          "character": "缙华",
+          "portrait": "Jinhua",
+          "expression": "neutral",
+          "side": "right",
+          "text": "那么，就以符卡问一回：幻想能否不靠禁锢留下？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_final_boss_before_8"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "知识又不妨碍幻想。来，让我的魔法替你演示一次。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_final_boss_before_9"
+        }
+      ]
+    },
+    {
+      "id": "marisa_final_boss_after",
+      "lines": [
+        {
+          "character": "缙华",
+          "portrait": "Jinhua",
+          "expression": "defeated",
+          "side": "right",
+          "text": "原来不必把人留住，名字也能留下。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_final_boss_after_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "先把路还回去，剩下的让人们慢慢记。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_final_boss_after_1"
+        },
+        {
+          "character": "缙华",
+          "portrait": "Jinhua",
+          "expression": "surprised",
+          "side": "right",
+          "text": "山雾散后，仍有人会来看云吗？",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_final_boss_after_2"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "happy",
+          "side": "left",
+          "text": "会的。晴天也来，下雨也来。那条坡可一直没变短。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_final_boss_after_3"
+        }
+      ]
+    },
+    {
+      "id": "marisa_final_ending",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "校园车沿着正常路线驶过，崇德湖只映一轮月亮。有人在山下复习，有人在山顶看云。",
+          "background": "Campus",
+          "bgm": "Ending",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_final_ending_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "happy",
+          "side": "left",
+          "text": "山神没有失去名字，还多了一本研究笔记。下次来，得先问清哪条坡最短。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_final_ending_1"
+        },
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "异变退去，故事仍有人继续。西行停云驿，暂且到站。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_final_ending_2"
+        }
+      ]
+    },
+    {
+      "id": "marisa_extra_prologue",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "异变结束后的金刚碑，石阶上还留着不属于今天的足音。",
+          "background": "River",
+          "bgm": "Lake",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_extra_prologue_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "山雾、炉火、会说话的江水——这趟的笔记本得换厚一点。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_extra_prologue_1"
+        }
+      ]
+    },
+    {
+      "id": "marisa_extra_boss_before",
+      "lines": [
+        {
+          "character": "渝川",
+          "portrait": "Yuchuan",
+          "expression": "smug",
+          "side": "right",
+          "text": "来都来了，坐下喝盏茶。江水不催人。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_extra_boss_before_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "surprised",
+          "side": "left",
+          "text": "山上的事刚完，这边又多了一条不在地图上的石巷。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_extra_boss_before_1"
+        },
+        {
+          "character": "渝川",
+          "portrait": "Yuchuan",
+          "expression": "surprised",
+          "side": "right",
+          "text": "地图记路，石阶记脚步。有人怕被忘记，我倒怕回忆把人绊住。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_extra_boss_before_2"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "angry",
+          "side": "left",
+          "text": "你这条巷子已经绊到我的回程了。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_extra_boss_before_3"
+        },
+        {
+          "character": "渝川",
+          "portrait": "Yuchuan",
+          "expression": "smug",
+          "side": "right",
+          "text": "那摆个龙门阵？一张符卡算一回合，打完就放你过江。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_extra_boss_before_4"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "smug",
+          "side": "left",
+          "text": "你把喝茶也排成了战斗流程。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_extra_boss_before_5"
+        },
+        {
+          "character": "渝川",
+          "portrait": "Yuchuan",
+          "expression": "happy",
+          "side": "right",
+          "text": "这叫慢慢来。输赢都得把茶喝完。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_extra_boss_before_6"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "茶可以等，弹幕别洒进碗里。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_extra_boss_before_7"
+        }
+      ]
+    },
+    {
+      "id": "marisa_extra_boss_after",
+      "lines": [
+        {
+          "character": "渝川",
+          "portrait": "Yuchuan",
+          "expression": "defeated",
+          "side": "right",
+          "text": "茶还温着，回忆也不必赶路。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_extra_boss_after_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "neutral",
+          "side": "left",
+          "text": "巷口总算肯通向江边了。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_extra_boss_after_1"
+        },
+        {
+          "character": "渝川",
+          "portrait": "Yuchuan",
+          "expression": "surprised",
+          "side": "right",
+          "text": "把故事带走就好，不用把整条江装进口袋。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_extra_boss_after_2"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "smug",
+          "side": "left",
+          "text": "我只带走笔记。茶碗？好吧，也先放下。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_extra_boss_after_3"
+        }
+      ]
+    },
+    {
+      "id": "marisa_extra_ending",
+      "lines": [
+        {
+          "character": "旁白",
+          "portrait": "",
+          "expression": "neutral",
+          "side": "right",
+          "text": "金刚碑·嘉陵江的雾散开了，来路重新有了方向。",
+          "background": "River",
+          "bgm": "Ending",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_extra_ending_0"
+        },
+        {
+          "character": "雾雨魔理沙",
+          "portrait": "Marisa",
+          "expression": "happy",
+          "side": "left",
+          "text": "把这页记下来：现代知识和幻想，原来都很擅长留下好奇心。",
+          "background": "",
+          "bgm": "",
+          "eventName": "",
+          "eventValue": "",
+          "id": "marisa_extra_ending_1"
+        }
+      ]
+    }
+  ]
+}

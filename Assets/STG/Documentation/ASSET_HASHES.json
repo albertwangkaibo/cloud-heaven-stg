@@ -1,0 +1,2352 @@
+[
+  {
+    "path": "Assets/Art/Backgrounds/Bamboo.png",
+    "sha256": "d03d4c6830ce05867bc8ffb4cf00a46b63cebefb4c15c48fa3b8014970e1ffec",
+    "bytes": 15947
+  },
+  {
+    "path": "Assets/Art/Backgrounds/Lake.png",
+    "sha256": "7f563e4a0eb5b12d93b967637084e1d10f1e9ad4343050c1f8d6e91e1d273819",
+    "bytes": 14154
+  },
+  {
+    "path": "Assets/Art/Backgrounds/Peaks.png",
+    "sha256": "1864dff5ec908c41a8416777fceb24f516859e21a4913882da7817e7fe9e0eba",
+    "bytes": 10509
+  },
+  {
+    "path": "Assets/Art/Backgrounds/Title.png",
+    "sha256": "53d9da2b2c1846898e79a554d8cdf2254c95a1cc9b3c12b00cc1b34dd01b4e84",
+    "bytes": 15067
+  },
+  {
+    "path": "Assets/Art/Bullets/Amulet_Blue.png",
+    "sha256": "b546c06f1fc966d7b58bb7bded75f6e48a2c79586d79d1587508fdc0824e6246",
+    "bytes": 2429
+  },
+  {
+    "path": "Assets/Art/Bullets/Amulet_Cyan.png",
+    "sha256": "323f6a93ccca1578c804a8ec49dab63940e4e3e1342957fc325b02c69328ba56",
+    "bytes": 2492
+  },
+  {
+    "path": "Assets/Art/Bullets/Amulet_Gold.png",
+    "sha256": "9e0bc0df6532bfc6a5bee41e011056bb4e7deb087ddcefe3fe8920729e95ebbb",
+    "bytes": 2485
+  },
+  {
+    "path": "Assets/Art/Bullets/Amulet_Green.png",
+    "sha256": "35a589e83baa12f671bc7760ccab91857d8b27fc38de3802ef888e3ec00346ed",
+    "bytes": 2491
+  },
+  {
+    "path": "Assets/Art/Bullets/Amulet_Pink.png",
+    "sha256": "59b502e513ee97bc084a7de1a678a61e72b6674b8b2aba89c26d570b3ed38824",
+    "bytes": 2482
+  },
+  {
+    "path": "Assets/Art/Bullets/Amulet_Red.png",
+    "sha256": "5f88b85e8672133c7d7c0574e34b1ab4bd607faec44eae36b91931f01fe08242",
+    "bytes": 2390
+  },
+  {
+    "path": "Assets/Art/Bullets/Butterfly_Blue.png",
+    "sha256": "1476da275d17fc25383f8f204a1420fea5c6e8e8ea2d4982328db66bdbc88c94",
+    "bytes": 3310
+  },
+  {
+    "path": "Assets/Art/Bullets/Butterfly_Cyan.png",
+    "sha256": "583f272befb09db0a67eab39ee217f11275847d20789015ef7db120c4f4485ce",
+    "bytes": 3121
+  },
+  {
+    "path": "Assets/Art/Bullets/Butterfly_Gold.png",
+    "sha256": "15033fdf831790bb11b79a54c5ae1e5fc5eaea0228b241532914a7d9fd22dbdb",
+    "bytes": 3330
+  },
+  {
+    "path": "Assets/Art/Bullets/Butterfly_Green.png",
+    "sha256": "54a92c0cf988759e47fdd364240b17813a461af23cf7b8ac00803b40a13c5b88",
+    "bytes": 3253
+  },
+  {
+    "path": "Assets/Art/Bullets/Butterfly_Pink.png",
+    "sha256": "8028937d33ff8616ece260b2df90d8b67bf636b08ad5e92048345259712975a1",
+    "bytes": 3168
+  },
+  {
+    "path": "Assets/Art/Bullets/Butterfly_Red.png",
+    "sha256": "19fec57f37b1ac6c1edfa55dab1f294878f839e38a5338ca9f1be49129abd90f",
+    "bytes": 3219
+  },
+  {
+    "path": "Assets/Art/Bullets/Drop_Blue.png",
+    "sha256": "91b19a3d2c89c706eb81d0885604a683b08d89464276d2fb865d895a8f1f1ba4",
+    "bytes": 2377
+  },
+  {
+    "path": "Assets/Art/Bullets/Drop_Cyan.png",
+    "sha256": "3a63be1f2c5fc3954a3bc4bfd9e7d9759465b152714a44bf1c5d0e890ee5fe0c",
+    "bytes": 2337
+  },
+  {
+    "path": "Assets/Art/Bullets/Drop_Gold.png",
+    "sha256": "a2f12778bb73be0624bf49d98a9ce18ef05468f890a24539c90cda1ac74f4d49",
+    "bytes": 2374
+  },
+  {
+    "path": "Assets/Art/Bullets/Drop_Green.png",
+    "sha256": "3b2ca6a22cc53635d0f2f3637e33afe2d796cd2c7ed00dadd23954a8556a64b1",
+    "bytes": 2381
+  },
+  {
+    "path": "Assets/Art/Bullets/Drop_Pink.png",
+    "sha256": "f92be1a981d37aa727cf883b9fe6f03667a5cb2e3e2b48b13fcf0ebb048f82db",
+    "bytes": 2371
+  },
+  {
+    "path": "Assets/Art/Bullets/Drop_Red.png",
+    "sha256": "df82d443da0a8a67d5033dde03e2e4157bb5bb31cc268fcfd11040a0d22b604d",
+    "bytes": 2326
+  },
+  {
+    "path": "Assets/Art/Bullets/Knife_Blue.png",
+    "sha256": "90eb4c62679385f03c43a51932a567e461cac4a46022a9c22c6dcd7fa4b766fc",
+    "bytes": 1519
+  },
+  {
+    "path": "Assets/Art/Bullets/Knife_Cyan.png",
+    "sha256": "050c850dc0fa920ce93274e69118c7465a13fd5a8fa224429b46c0ff0eee9cc9",
+    "bytes": 1411
+  },
+  {
+    "path": "Assets/Art/Bullets/Knife_Gold.png",
+    "sha256": "0cd2ce52b36ef357763d7b676401fdc055390ca29832ca3409824c906ed6f199",
+    "bytes": 1526
+  },
+  {
+    "path": "Assets/Art/Bullets/Knife_Green.png",
+    "sha256": "326eff289eed5eaa2d2353421d60cdd0b40fdfb7ea7736bd8897c4d29d790daf",
+    "bytes": 1473
+  },
+  {
+    "path": "Assets/Art/Bullets/Knife_Pink.png",
+    "sha256": "109862d61049f4bdfbf84a914f2beeef61a5807b674c833b05c9af551f6ccb3d",
+    "bytes": 1431
+  },
+  {
+    "path": "Assets/Art/Bullets/Knife_Red.png",
+    "sha256": "5d599b8208b82ac84ec54c55d0f70fc9651b8b6ea1e6fef8f246f95a4109a2a2",
+    "bytes": 1502
+  },
+  {
+    "path": "Assets/Art/Bullets/LargeOrb_Blue.png",
+    "sha256": "ecdab750b8de7aeee054ec7525874b0c042af338853c8f89c8ac0498812a695e",
+    "bytes": 2389
+  },
+  {
+    "path": "Assets/Art/Bullets/LargeOrb_Cyan.png",
+    "sha256": "75c08d63f96b2bb15ff8dd39abf7bccb048e9c213ca1ec1b7f439f2f8e465918",
+    "bytes": 2368
+  },
+  {
+    "path": "Assets/Art/Bullets/LargeOrb_Gold.png",
+    "sha256": "2a105257d64741c7561d8f80d75bd6df44569c6f54b5628d79ff18eaf0dfea12",
+    "bytes": 2415
+  },
+  {
+    "path": "Assets/Art/Bullets/LargeOrb_Green.png",
+    "sha256": "869780fa84cb014ccdea7ca75535e79d767a3a8a37ac95a9c5d213d0ac2c6d23",
+    "bytes": 2404
+  },
+  {
+    "path": "Assets/Art/Bullets/LargeOrb_Pink.png",
+    "sha256": "882a725ad473a2ea250afbb1aae18de8bf7a5fd42f601503e5360979d8f4cc5f",
+    "bytes": 2414
+  },
+  {
+    "path": "Assets/Art/Bullets/LargeOrb_Red.png",
+    "sha256": "a469f54b807f3f763d37b4cf1f338b4017c5229ab87199ba1831c64050a307db",
+    "bytes": 2381
+  },
+  {
+    "path": "Assets/Art/Bullets/Laser.png",
+    "sha256": "6567da32eebc74c24f26199adae15f1a57b47d219e6a42be6cd8ae527d7a113b",
+    "bytes": 1565
+  },
+  {
+    "path": "Assets/Art/Bullets/Needle_Blue.png",
+    "sha256": "9baa72d93c664a21d70a95f14128675ef5b08c41a98e8917ba8f65282ddaa15d",
+    "bytes": 1925
+  },
+  {
+    "path": "Assets/Art/Bullets/Needle_Cyan.png",
+    "sha256": "89629cc542f9f84f5b4e157a7f60768698743e00bc33d1a8f0b3332bd13c2f0a",
+    "bytes": 1975
+  },
+  {
+    "path": "Assets/Art/Bullets/Needle_Gold.png",
+    "sha256": "1f726fb38538f767bccdba3e7aecca2377cbc6b2dbc7e0e9df094089fe9b90a0",
+    "bytes": 1925
+  },
+  {
+    "path": "Assets/Art/Bullets/Needle_Green.png",
+    "sha256": "d7c0f3089328cd4ae2381b4590ae0aa9ca318d7779b786ba37ddf790121ce6b1",
+    "bytes": 1969
+  },
+  {
+    "path": "Assets/Art/Bullets/Needle_Pink.png",
+    "sha256": "3d00aefe648df4a31607781d1bac6f5f33b84a288f9e4f48d25e5a057392e598",
+    "bytes": 1991
+  },
+  {
+    "path": "Assets/Art/Bullets/Needle_Red.png",
+    "sha256": "18b76afd5d1a81562ddb5870e93ef87a1f107aae5a8c8530575d66553a73edfa",
+    "bytes": 1905
+  },
+  {
+    "path": "Assets/Art/Bullets/Rice_Blue.png",
+    "sha256": "17428cc5345de20118aff09a18149f1579935cdbd089260337cceaf044535774",
+    "bytes": 1638
+  },
+  {
+    "path": "Assets/Art/Bullets/Rice_Cyan.png",
+    "sha256": "9bcc2d9e9fc6798f0b545147d14bfb30b030598d42f132dd0719db0e10d6097d",
+    "bytes": 1630
+  },
+  {
+    "path": "Assets/Art/Bullets/Rice_Gold.png",
+    "sha256": "fcd30820e90042b9ec359771d102190ba8d7c1f2236990904a26490dbefcd175",
+    "bytes": 1651
+  },
+  {
+    "path": "Assets/Art/Bullets/Rice_Green.png",
+    "sha256": "d1d223dc75d03ff2578c2254dcc9b5bb53211ad790dbd886d89838ce42e6cadc",
+    "bytes": 1637
+  },
+  {
+    "path": "Assets/Art/Bullets/Rice_Pink.png",
+    "sha256": "09c7c03fd4c5b6c2395f23727b1f2024ea5dfb0ed20b0e04f1586b28023c1393",
+    "bytes": 1650
+  },
+  {
+    "path": "Assets/Art/Bullets/Rice_Red.png",
+    "sha256": "6d0c028757d4ca60240187a31b8787b2a7f119a145bd95a9510cf686198afd5d",
+    "bytes": 1633
+  },
+  {
+    "path": "Assets/Art/Bullets/Ring_Blue.png",
+    "sha256": "b79a1860046afa377e443bf823eb73ac6dcdac0be5f2a38d580f2131ddd6db4c",
+    "bytes": 2813
+  },
+  {
+    "path": "Assets/Art/Bullets/Ring_Cyan.png",
+    "sha256": "3981ee1b9664e7dcf9c4872205fdd242d2dc2b4cf0cdc58d62123cb27dfaa12f",
+    "bytes": 2794
+  },
+  {
+    "path": "Assets/Art/Bullets/Ring_Gold.png",
+    "sha256": "95a3315d92197f948ef3b4aeca9222c7fef8d303a4d1f46685ad4b8a450752c3",
+    "bytes": 2835
+  },
+  {
+    "path": "Assets/Art/Bullets/Ring_Green.png",
+    "sha256": "e939e5db2bfc8862ebd888c32733280987a4c1fc9e87fca4c86d4311b616aca5",
+    "bytes": 2847
+  },
+  {
+    "path": "Assets/Art/Bullets/Ring_Pink.png",
+    "sha256": "300aa5f960feb99ac2a52d02c4250f70837fe6d4419eb59ddcd90afd460dcd9a",
+    "bytes": 2890
+  },
+  {
+    "path": "Assets/Art/Bullets/Ring_Red.png",
+    "sha256": "cd6dc89e054ea1817e604fbcddfc38c6b38c2d07ed3adc7549bc4cf5f075a05e",
+    "bytes": 2736
+  },
+  {
+    "path": "Assets/Art/Bullets/SmallOrb_Blue.png",
+    "sha256": "f08e852eb6d8bb3513a2ea39d4a57b33f3455b488b3e117d18f7f584b5661057",
+    "bytes": 2292
+  },
+  {
+    "path": "Assets/Art/Bullets/SmallOrb_Cyan.png",
+    "sha256": "ae417c885d90272df727401f2aad8eae07e885f9a0c900bf6db80b88ac873e1b",
+    "bytes": 2321
+  },
+  {
+    "path": "Assets/Art/Bullets/SmallOrb_Gold.png",
+    "sha256": "aed49e807d2534dc827579800cceceb7252b126007ff829c8b0d271a057fb65b",
+    "bytes": 2354
+  },
+  {
+    "path": "Assets/Art/Bullets/SmallOrb_Green.png",
+    "sha256": "7854d2237c7dca5b4e0809b7b5c09741e5a09a18c6158eae133b3782e8dffe1e",
+    "bytes": 2334
+  },
+  {
+    "path": "Assets/Art/Bullets/SmallOrb_Pink.png",
+    "sha256": "9351f4b4680846f6ccd3b87b65382f4cd260439480f91628669d4ee21ff4caa0",
+    "bytes": 2345
+  },
+  {
+    "path": "Assets/Art/Bullets/SmallOrb_Red.png",
+    "sha256": "7bfdb6a702c7c3dafac5edd8701d5e2754b1d145d59c65dfb5923fcde0082ff1",
+    "bytes": 2311
+  },
+  {
+    "path": "Assets/Art/Bullets/Star_Blue.png",
+    "sha256": "f9cd03e4ae3d0ed85624aa46526a1e686398087718dd163e1d31fc4e6e797f44",
+    "bytes": 2797
+  },
+  {
+    "path": "Assets/Art/Bullets/Star_Cyan.png",
+    "sha256": "0bd7ddabafe39ec354c1b786033a74a112bec70826b3077b8e786327496872c1",
+    "bytes": 2736
+  },
+  {
+    "path": "Assets/Art/Bullets/Star_Gold.png",
+    "sha256": "db2dcd06677a4bc777731a4c6d86f6f90d951748c0529fdc4636ac805d47efc4",
+    "bytes": 2789
+  },
+  {
+    "path": "Assets/Art/Bullets/Star_Green.png",
+    "sha256": "70463b6033b4046ead00d88552392f894f9c70b5047f8cb7222aa2ee9dc4fa17",
+    "bytes": 2827
+  },
+  {
+    "path": "Assets/Art/Bullets/Star_Pink.png",
+    "sha256": "0e84d2077fd5863ea4d2a7535c98462493b0b8166c67f8ed2f1db556f0fe07f7",
+    "bytes": 2833
+  },
+  {
+    "path": "Assets/Art/Bullets/Star_Red.png",
+    "sha256": "9c77efa950095d1c2b6d3a98d88075b6dde160bc6d170b7a39bea70b2c9303cc",
+    "bytes": 2625
+  },
+  {
+    "path": "Assets/Art/Effects/GrazeSpark.png",
+    "sha256": "b0029bbad3848beb7285d2d3912d6b9f150464eb7ef0db9735f6f4651c7f996a",
+    "bytes": 2249
+  },
+  {
+    "path": "Assets/Art/Effects/MagicCircle.png",
+    "sha256": "5897ee55ef4561a4de06868ea6e4b472be8e2e3075903cc66ce6289ede089c45",
+    "bytes": 1608
+  },
+  {
+    "path": "Assets/Art/Items/Bomb.png",
+    "sha256": "aea854920114fd076cbc1b23957444ba4f7627aa629e6259e0673dc3dced88d2",
+    "bytes": 890
+  },
+  {
+    "path": "Assets/Art/Items/Life.png",
+    "sha256": "99cb09c2753264436fce3d7f2fd891c7740c2de7a4e016a82aa2a9356bd20538",
+    "bytes": 696
+  },
+  {
+    "path": "Assets/Art/Items/Point.png",
+    "sha256": "e080291d350b3479c0571247ea33d9f796eba8845baa0b68a407618833f19722",
+    "bytes": 973
+  },
+  {
+    "path": "Assets/Art/Items/Power.png",
+    "sha256": "32104babd3e46a0f15f3bedcd20251bf04fbacbb6149efdfac2c17b5ed6b7d85",
+    "bytes": 792
+  },
+  {
+    "path": "Assets/Art/Portraits/Daiyousei_Neutral.png",
+    "sha256": "3365fddd0517f04e3e728d318a6115e0d2d1b7b796f06b2e7a55b50103c29156",
+    "bytes": 244049
+  },
+  {
+    "path": "Assets/Art/Portraits/Marisa_Neutral.png",
+    "sha256": "391bac10f4209abc48011e2499552fb3ad6e25ea4b11896b4a536365d6e254a6",
+    "bytes": 239820
+  },
+  {
+    "path": "Assets/Art/Portraits/Reimu_Neutral.png",
+    "sha256": "01d46258ac0b96215833ccc83653b443e887a48a990946310621a6a755492ca4",
+    "bytes": 286275
+  },
+  {
+    "path": "Assets/Art/Title/BoundaryGlow.png",
+    "sha256": "29c6a2e7de477d3319841f5a68256f55bc62e9f76e73b2bdceb81c51064bf21a",
+    "bytes": 9500
+  },
+  {
+    "path": "Assets/Art/Title/MenuInkWash.png",
+    "sha256": "c4ac83a2ddd64a588784c7f0a5dac0667f18d80235d4d2c248dfe7ff14cd03bd",
+    "bytes": 7315
+  },
+  {
+    "path": "Assets/Art/Title/MoonlightMote.png",
+    "sha256": "16302367c450933c502d1f6b632390e10c46f4f37fa69c657b70d6da88aabaeb",
+    "bytes": 617
+  },
+  {
+    "path": "Assets/Art/Title/MoonlitJinyun.png",
+    "sha256": "804f8c1e1b71376a140c2d06a0543e53cf9c85d8d94a7725cf8b81c22151d3b3",
+    "bytes": 3359344
+  },
+  {
+    "path": "Assets/Art/Title/PaintedMist.png",
+    "sha256": "ed85bd431d80e3ab0b5d9a6881077feb287576650e8bc081fdf01eb8edcc4572",
+    "bytes": 32933
+  },
+  {
+    "path": "Assets/Art/Title/RainThread.png",
+    "sha256": "04f0612f2717d866d4f32b11c4e0825779aff50c06c6640f12d061a9cc40e1a4",
+    "bytes": 172
+  },
+  {
+    "path": "Assets/Art/Title/WidescreenHaze.png",
+    "sha256": "c9df89fd6a47b79eae8690d3d68246cc63c144e76514e715ebe06d215682d7aa",
+    "bytes": 394463
+  },
+  {
+    "path": "Assets/Art/UI/BossHPBar.png",
+    "sha256": "508e92238640e05034d4f6ac7d906a3288e82dbe047b7e8f55ff4d993a7523ef",
+    "bytes": 78
+  },
+  {
+    "path": "Assets/Art/UI/Button.png",
+    "sha256": "484117fd535e37d2b71553450df754c451d9f1a35023d38f61ad897dacf98b8a",
+    "bytes": 433
+  },
+  {
+    "path": "Assets/Art/UI/Card.png",
+    "sha256": "57bbd560b00b84eb5bcbad1389d82af748cc41864bbaaef589c3a1e4c91bfa97",
+    "bytes": 438
+  },
+  {
+    "path": "Assets/Art/UI/Panel.png",
+    "sha256": "fc0f30aa903e653688758cd54567d47a309165a65e97ed8bd850e9848e752429",
+    "bytes": 433
+  },
+  {
+    "path": "Assets/Art/Backgrounds/Campaign/Campus.png",
+    "sha256": "9ac674a59d48dae53e14835d30be60d70521becaeb4524e5dea0b5c2508c3503",
+    "bytes": 234818
+  },
+  {
+    "path": "Assets/Art/Backgrounds/Campaign/Clouds.png",
+    "sha256": "14ab2f4484abd05b90a13483c6ee9ab12a3b0c589c968bd78b815266663657a0",
+    "bytes": 10235
+  },
+  {
+    "path": "Assets/Art/Backgrounds/Campaign/LakeNight.png",
+    "sha256": "b41ec986cc19a4409a920de4681b7e37a6a7583b2b085f0cef2281b3c4320574",
+    "bytes": 209614
+  },
+  {
+    "path": "Assets/Art/Backgrounds/Campaign/River.png",
+    "sha256": "612db49c5753b0aabbbcd47076c3aea3ab43addf087093bf5c73e9f41fb6788d",
+    "bytes": 10201
+  },
+  {
+    "path": "Assets/Art/Backgrounds/Campaign/Temple.png",
+    "sha256": "9e2c061f40044716e496f02bbf9987354547a255f0be5dd8fe7e233c95fc217a",
+    "bytes": 239555
+  },
+  {
+    "path": "Assets/Art/Bosses/Dailing/Animation/hover_4x1.png",
+    "sha256": "81f5c8e35b7188b60ddf119da7c01dc07c5d691482723668fd724324125526b4",
+    "bytes": 26791
+  },
+  {
+    "path": "Assets/Art/Bosses/Dailing/Portraits/neutral.png",
+    "sha256": "bfef2a13aa8862d00243e6ac34040115bf1952cc3b4e03396486b5ac8fffc5a2",
+    "bytes": 617577
+  },
+  {
+    "path": "Assets/Art/Bosses/Dailing/Portraits/neutral_native.png",
+    "sha256": "ccc04dc791727580e2e6a39cd3f17efe5cfb5fa956943c453459b3032678c20b",
+    "bytes": 131362
+  },
+  {
+    "path": "Assets/Art/Bosses/Dailing/Animation/Frames/hover_00.png",
+    "sha256": "a6bc2434548db89ea9a707feaf6cf641cbe9088f2744d502d6056417de4ab9b0",
+    "bytes": 7016
+  },
+  {
+    "path": "Assets/Art/Bosses/Dailing/Animation/Frames/hover_01.png",
+    "sha256": "0a77465cd9dfb2bf9be508f36f76e48760971a5123c67f8cd9db9eb5f10426c5",
+    "bytes": 7064
+  },
+  {
+    "path": "Assets/Art/Bosses/Dailing/Animation/Frames/hover_02.png",
+    "sha256": "c5fff176387bd00d2c5f7b78a2184b9fc6b520fe411e8eb2cc5a9a283187b753",
+    "bytes": 7058
+  },
+  {
+    "path": "Assets/Art/Bosses/Dailing/Animation/Frames/hover_03.png",
+    "sha256": "49ff7a0c42046c14de88d98277e62c8dd903392a7b340f8ed6e3900c4efbb414",
+    "bytes": 7078
+  },
+  {
+    "path": "Assets/Art/Bosses/Danxia/Animation/hover_4x1.png",
+    "sha256": "0387d2785a1076530cfd1548e14c0379be5f804a691c555ed3259432d0df53eb",
+    "bytes": 24570
+  },
+  {
+    "path": "Assets/Art/Bosses/Danxia/Portraits/neutral.png",
+    "sha256": "171bc8e31ef7dd726b911de08ecc53c9bba871287b936936a78c483f2c10d91e",
+    "bytes": 637702
+  },
+  {
+    "path": "Assets/Art/Bosses/Danxia/Portraits/neutral_native.png",
+    "sha256": "fbba202bd56e79250dcaaec21c725530e52f6a055ba405d4e72611f0df1c6f70",
+    "bytes": 132888
+  },
+  {
+    "path": "Assets/Art/Bosses/Danxia/Animation/Frames/hover_00.png",
+    "sha256": "e4c6c1c4964f99fe4d92401efb7da2f81c58354dd7fff73f6bab9f48ae3d9daa",
+    "bytes": 6531
+  },
+  {
+    "path": "Assets/Art/Bosses/Danxia/Animation/Frames/hover_01.png",
+    "sha256": "4b06e5e9fdd428384a30d6fe8a98905b7594de0aad3d6e3d9e996a6aedd490b6",
+    "bytes": 6522
+  },
+  {
+    "path": "Assets/Art/Bosses/Danxia/Animation/Frames/hover_02.png",
+    "sha256": "e35f4e8fdd2ec38b64b07a3bcc2b61a56de07fb90d4484643a1bfa647be32fc0",
+    "bytes": 6399
+  },
+  {
+    "path": "Assets/Art/Bosses/Danxia/Animation/Frames/hover_03.png",
+    "sha256": "44ee2896520f70aedeeb2c2fce185b3b4a60f38791f6591fc407e83afddd1a5c",
+    "bytes": 6435
+  },
+  {
+    "path": "Assets/Art/Bosses/Jinhua/Animation/hover_4x1.png",
+    "sha256": "e55f4185d3bbec60031d39ed0f8040d55fa1100bd398bbba18aae0abf88048ad",
+    "bytes": 28268
+  },
+  {
+    "path": "Assets/Art/Bosses/Jinhua/Portraits/neutral.png",
+    "sha256": "da5d4f35ef98347f1af62e149d0502eef0ad5c96f9de931462211bca52b57b4c",
+    "bytes": 623403
+  },
+  {
+    "path": "Assets/Art/Bosses/Jinhua/Portraits/neutral_native.png",
+    "sha256": "790794edd90d5db8d0db8674323da55897ec90266f1c05b9516338676c2b5bf0",
+    "bytes": 142216
+  },
+  {
+    "path": "Assets/Art/Bosses/Jinhua/Animation/Frames/hover_00.png",
+    "sha256": "3413dab0c6aa93cd908223e21ccdc2b924526e2bb5bab096d8f8f1df7a768d01",
+    "bytes": 7447
+  },
+  {
+    "path": "Assets/Art/Bosses/Jinhua/Animation/Frames/hover_01.png",
+    "sha256": "74751d83627c6fccc4c8d91e1d0096e429140b73bc3c51fd75bf6c1efebfafe0",
+    "bytes": 7430
+  },
+  {
+    "path": "Assets/Art/Bosses/Jinhua/Animation/Frames/hover_02.png",
+    "sha256": "5c04c5d17f8e476a172d03b51380986e94bba4592568ed9c2f70ebdb431b880a",
+    "bytes": 7272
+  },
+  {
+    "path": "Assets/Art/Bosses/Jinhua/Animation/Frames/hover_03.png",
+    "sha256": "dbabd1089f3cd9e3dc6bd71bf9465e7634f111eebb3c4139d690aed534a404ad",
+    "bytes": 7467
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Animation/hover_4x1.png",
+    "sha256": "db265ca9e3c070499b8230fa5f08cee90186e07162846dc7f94aa2da7e618e46",
+    "bytes": 24467
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Portraits/angry.png",
+    "sha256": "b03908b9cdfbfd2f9a20fe5e1a70ac0ebc19272b2e99ca4c14f999ff867f67b5",
+    "bytes": 515029
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Portraits/angry_native.png",
+    "sha256": "b26b986b74e56907d743bdcab448c333cc6eef04ee04e00481a911430d507e48",
+    "bytes": 540954
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Portraits/neutral.png",
+    "sha256": "0b6f2bcb8a0ecae97ce0a5e8a31ae619aeffef378c4c1fda1515fad633958abd",
+    "bytes": 516912
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Portraits/neutral_native.png",
+    "sha256": "db2ea46ddb60439212bffd5dee99d5da07b970998e722de3971fc85431d16b6d",
+    "bytes": 543190
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Portraits/smug.png",
+    "sha256": "64174de9d21edc5bda634902cb9126c550a657ccfe622e1d58262444f2a9f9c2",
+    "bytes": 515924
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Portraits/smug_native.png",
+    "sha256": "f07a235f6512b8a83460d85cc576292e74ef07d99307c1cadc5b034924a99997",
+    "bytes": 541014
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Portraits/surprised.png",
+    "sha256": "e4a8481a3a94e66ba27cc0203e26120638fda1be8cfb6af3ac0d238b1c8a260f",
+    "bytes": 517470
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Portraits/surprised_native.png",
+    "sha256": "29d30c779dc752dfc5e189c17121721d8cc410e8328c8c3f3bd731ddce78a896",
+    "bytes": 543193
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Animation/Frames/hover_00.png",
+    "sha256": "f799ed99dcca82dadf89e1ba644914e3ddb8a84cfdcec6cdac955614628cb837",
+    "bytes": 6457
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Animation/Frames/hover_01.png",
+    "sha256": "cd2ef75d95fce46b2986a1d9702bf839ad29318d516364ea8e68dc472b14563b",
+    "bytes": 6467
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Animation/Frames/hover_02.png",
+    "sha256": "d6330c6cf9a3fac17c63c529bf7ea427de4bef11f845cb42eef2a614eb10f608",
+    "bytes": 6439
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Animation/Frames/hover_03.png",
+    "sha256": "163554e00c775c2171bd3f17c46f01eabf2f40847594e09b3a12ff52d2fc1059",
+    "bytes": 6390
+  },
+  {
+    "path": "Assets/Art/Bosses/Yuchuan/Animation/hover_4x1.png",
+    "sha256": "e5cc4d46c59a0f17be97f6366c3a63f891bd7283eeb96fbbf29a5a02b65fbce5",
+    "bytes": 25941
+  },
+  {
+    "path": "Assets/Art/Bosses/Yuchuan/Portraits/neutral.png",
+    "sha256": "31c5969193cf11800a91fa860ae9f82e056c1d15490f903185988935ee8e0bd7",
+    "bytes": 598302
+  },
+  {
+    "path": "Assets/Art/Bosses/Yuchuan/Portraits/neutral_native.png",
+    "sha256": "7b3caa71f14d3119342fa6d6238b6abbd1c5878035b7cdcc45b76ef45e7e3493",
+    "bytes": 134494
+  },
+  {
+    "path": "Assets/Art/Bosses/Yuchuan/Animation/Frames/hover_00.png",
+    "sha256": "c43ad0aa8f8a00506ed85c1f2130527982c01326acf5c6ee735af7b2280bdd32",
+    "bytes": 6921
+  },
+  {
+    "path": "Assets/Art/Bosses/Yuchuan/Animation/Frames/hover_01.png",
+    "sha256": "288d20858522b579c9825011390e1eb981c34d651b8b69120a99c47dfc4ddedf",
+    "bytes": 6831
+  },
+  {
+    "path": "Assets/Art/Bosses/Yuchuan/Animation/Frames/hover_02.png",
+    "sha256": "580737ccae00e120c75c048201926763404c9fd599ea6c5654b21b37e3a8d1e3",
+    "bytes": 6833
+  },
+  {
+    "path": "Assets/Art/Bosses/Yuchuan/Animation/Frames/hover_03.png",
+    "sha256": "57ec3efe09a46a5a5ba9e25e6503feb2d2bae5bc842db1003846f35fa6b2071a",
+    "bytes": 6757
+  },
+  {
+    "path": "Assets/Art/Bosses/Yunling/Animation/hover_4x1.png",
+    "sha256": "a8516c60469e0b7c44cae9bc5603a8f9f0140a9edb80ed17e24314753dfa518d",
+    "bytes": 27675
+  },
+  {
+    "path": "Assets/Art/Bosses/Yunling/Portraits/neutral.png",
+    "sha256": "f6cfecf7c69aee4a17dc9fe67f497f513285690209042f57299a55cf83ad02c7",
+    "bytes": 591294
+  },
+  {
+    "path": "Assets/Art/Bosses/Yunling/Portraits/neutral_native.png",
+    "sha256": "92c3b94f079d860d3173353abf327efea2e0ea7b00c098acdc7519d7097effdf",
+    "bytes": 140808
+  },
+  {
+    "path": "Assets/Art/Bosses/Yunling/Animation/Frames/hover_00.png",
+    "sha256": "c1338390dbba1b934ae11b377c3089ed4de068199584eec7914757baec2f5faf",
+    "bytes": 7208
+  },
+  {
+    "path": "Assets/Art/Bosses/Yunling/Animation/Frames/hover_01.png",
+    "sha256": "c8d75ea4e7e990ee407a9718d09b99a1248507a84d99d305107d2e73a917af60",
+    "bytes": 7193
+  },
+  {
+    "path": "Assets/Art/Bosses/Yunling/Animation/Frames/hover_02.png",
+    "sha256": "59be7dcdd12dabb74e4597c0902be9c0ee362805e8c7732d6b7c21c8322a4d7f",
+    "bytes": 7351
+  },
+  {
+    "path": "Assets/Art/Bosses/Yunling/Animation/Frames/hover_03.png",
+    "sha256": "bbcfcbc0d17270ccac6e2c31a59fb0b69f7e5468875ef2aee26fe2be1de9dd41",
+    "bytes": 7257
+  },
+  {
+    "path": "Assets/Art/Characters/Bosses/Qingyun.png",
+    "sha256": "6c7a951fced74d4eed5f8594f272621672d7f78272d7cb89fee3333ce41a4227",
+    "bytes": 869
+  },
+  {
+    "path": "Assets/Art/Characters/Bosses/QingyunPortrait.png",
+    "sha256": "4e54143d052195e73909c36a28aa1f39999ca7734fba0310e9e1023578e0c48e",
+    "bytes": 1394
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Down_Attack0.png",
+    "sha256": "9cf7499eee369e2312e561249f5ed2fa384377887a0109d53e39010a4d83294d",
+    "bytes": 886
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Down_Attack1.png",
+    "sha256": "388bf14e3923db6d95c7f32f3b0166e2b23a166ab01e52aa4412820bfc886178",
+    "bytes": 1034
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Down_Attack2.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Down_Attack3.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Down_Idle0.png",
+    "sha256": "a176f051b3177dfc4c01cdd475e1dadb6a2b98cf32bb2b20f9e9161e0c22110b",
+    "bytes": 889
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Down_Idle1.png",
+    "sha256": "429fb189f5c9eb10a1f2c92a19eaec8d4c7e98244617e662f6bdb87be36e0203",
+    "bytes": 881
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Down_Walk0.png",
+    "sha256": "07c0b4ee13a56c863cf8d2e87729ddcf7c84b6797374ab7900467723a965f0e4",
+    "bytes": 882
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Down_Walk1.png",
+    "sha256": "4d518c4e3a0bafa4591e31077937c37db077008221ca7c3be0313ed632aa22c7",
+    "bytes": 902
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Down_Walk2.png",
+    "sha256": "07c0b4ee13a56c863cf8d2e87729ddcf7c84b6797374ab7900467723a965f0e4",
+    "bytes": 882
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Down_Walk3.png",
+    "sha256": "703018b961405e3bd88e864c89d68f892d2a3076c91199c78d2f6f1e00609a11",
+    "bytes": 900
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Left_Attack0.png",
+    "sha256": "a65b2698f0564127703cb3c17bf6ffd63ff08f4739cc339fe940de689ae97af3",
+    "bytes": 746
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Left_Attack1.png",
+    "sha256": "98fdb1177c41a90928c3f044b337644a4c6952aded80c7f9b6546e1cb9e089a4",
+    "bytes": 858
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Left_Attack2.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Left_Attack3.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Left_Idle0.png",
+    "sha256": "df6e7886dde1906e9249e3ce87e777685bb3ab255306286a314bdb2dad120194",
+    "bytes": 745
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Left_Idle1.png",
+    "sha256": "ff13e6ca926f1b01d1d56b3bcbd8e65671d50ba99615277cda2d657a5b9c5eca",
+    "bytes": 744
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Left_Walk0.png",
+    "sha256": "779327d19c06ee9fbcb14875a8f9d7d4f16f1ed87f9e383a58060de3e1ac82d5",
+    "bytes": 745
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Left_Walk1.png",
+    "sha256": "c1809d7427567c6c21f60096ca799678b2316c10244eb5ed44f3cca9709dd615",
+    "bytes": 741
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Left_Walk2.png",
+    "sha256": "779327d19c06ee9fbcb14875a8f9d7d4f16f1ed87f9e383a58060de3e1ac82d5",
+    "bytes": 745
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Left_Walk3.png",
+    "sha256": "110e5d29e4b0c7b051117a4ae887950b8cdb1d93979244a7de4dc180ce516ce1",
+    "bytes": 745
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Right_Attack0.png",
+    "sha256": "322cbfd865f9a93843adcc4f06896c6e4c1d03a6269753894c84dc41fb96c31a",
+    "bytes": 829
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Right_Attack1.png",
+    "sha256": "4e206d2296ad78fef50462aa089776843c01a6fce867c23e7d8a7d62fd4377f1",
+    "bytes": 848
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Right_Attack2.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Right_Attack3.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Right_Idle0.png",
+    "sha256": "0afc35cb89b94533c309a26475e0d247ee16fb671fe8914453f9c5719be11f55",
+    "bytes": 743
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Right_Idle1.png",
+    "sha256": "fd401be429ca0007a9d2b8ef0d87039dbae1894c33303efe68a69fc97aa8c99e",
+    "bytes": 738
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Right_Walk0.png",
+    "sha256": "e65165af662e9b8c5b9102301ac08ffca7fdad470ffb27222deafd36d4e18aed",
+    "bytes": 765
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Right_Walk1.png",
+    "sha256": "afb7bde1358ca08a738ec88e47d6ed1ab6a0cb013fdf1e346eb34c46e33ff38c",
+    "bytes": 745
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Right_Walk2.png",
+    "sha256": "e65165af662e9b8c5b9102301ac08ffca7fdad470ffb27222deafd36d4e18aed",
+    "bytes": 765
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Right_Walk3.png",
+    "sha256": "5f35a035caf8e38b95ee721a1fd0c29ad5a30a135bebc67a72c1432b3b7018e8",
+    "bytes": 753
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Up_Attack0.png",
+    "sha256": "3ea41b0cdc2efaf14e970302089753ec07ed98d85da510f144ac26844c694161",
+    "bytes": 788
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Up_Attack1.png",
+    "sha256": "4d26c496c8339c0cd75ac584afd7f85ed1445f8232074cdf493aa52d47cec345",
+    "bytes": 914
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Up_Attack2.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Up_Attack3.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Up_Idle0.png",
+    "sha256": "cf9fde348a3de27a5e3002aac628069ddb0c05146cbb9624966d555279d4ac3e",
+    "bytes": 787
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Up_Idle1.png",
+    "sha256": "f38f0701574c49ad4c2de19d6f7a0256a259111e852fbfe9f555cdda93f7a5b3",
+    "bytes": 782
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Up_Walk0.png",
+    "sha256": "cf9fde348a3de27a5e3002aac628069ddb0c05146cbb9624966d555279d4ac3e",
+    "bytes": 787
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Up_Walk1.png",
+    "sha256": "2094383465597b526d70b8f2fdcde4a8b4b5c0b832fcae95abed51fe169b03ab",
+    "bytes": 775
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Up_Walk2.png",
+    "sha256": "cf9fde348a3de27a5e3002aac628069ddb0c05146cbb9624966d555279d4ac3e",
+    "bytes": 787
+  },
+  {
+    "path": "Assets/Art/Characters/Enemies/Fairy_Up_Walk3.png",
+    "sha256": "99aeabe60a513b3a31eb9cc1f996cfa58e218f5fb85c4e1e29f324d2c5fc43ca",
+    "bytes": 773
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Down_Attack0.png",
+    "sha256": "0d3b8680fadfcd7bf1f224d5742e83765d5163281f930dcea24ab781e8c46c66",
+    "bytes": 810
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Down_Attack1.png",
+    "sha256": "b6d217e3f35a4a3029a86d9fad9e527488df4068ce4d49ed4aeedd93084d85d9",
+    "bytes": 951
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Down_Attack2.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Down_Attack3.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Down_Idle0.png",
+    "sha256": "c610c3fde7af4f6e3924715c2bdc1b7dade0e61a38421e652b1c7f6ede8e8167",
+    "bytes": 889
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Down_Idle1.png",
+    "sha256": "db4897380f9eef2576c22224976548fd807507d98db607c6c6628a7a4f1649f6",
+    "bytes": 896
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Down_Walk0.png",
+    "sha256": "5ae8afe8ea6ad77aa40be8cb6caf34bd0587428035c2348fb7bd257963f3f86c",
+    "bytes": 911
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Down_Walk1.png",
+    "sha256": "ad7d6f173b27c5bb9dca0c351f2c641eca4213be0591cb36497900df4987753e",
+    "bytes": 887
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Down_Walk2.png",
+    "sha256": "5ae8afe8ea6ad77aa40be8cb6caf34bd0587428035c2348fb7bd257963f3f86c",
+    "bytes": 911
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Down_Walk3.png",
+    "sha256": "c7b34adade502c01d213e35102f9b4c3c504a8628c477abf5f68e3e1d6ea58db",
+    "bytes": 886
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Left_Attack0.png",
+    "sha256": "90945f093132cc9c11731b427c7d7a7ffd6500e8b834162832259bdd429dd0ff",
+    "bytes": 852
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Left_Attack1.png",
+    "sha256": "4f5c0ffcaf156836e0becbb20fafe33bcb1b5c09be5b34e3f4834ba68504e07e",
+    "bytes": 918
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Left_Attack2.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Left_Attack3.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Left_Idle0.png",
+    "sha256": "30c339a237b53a84b4477c685d50f770ac32e59f45bdaaa33b731e6cc878eff5",
+    "bytes": 855
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Left_Idle1.png",
+    "sha256": "a24bcc493f869936c695645ae9e2e2750d828b1dc5413d658146a3b38c3b581f",
+    "bytes": 846
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Left_Walk0.png",
+    "sha256": "2cb17f2ea3ac6fd0bfae07e59623a226fa31d46720482f1f01b32a611fddaa46",
+    "bytes": 889
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Left_Walk1.png",
+    "sha256": "4b046bb1bab7e99917dcfee0b1d7b7069938a7c0655cfdea8354f60e4cea4a8f",
+    "bytes": 918
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Left_Walk2.png",
+    "sha256": "2cb17f2ea3ac6fd0bfae07e59623a226fa31d46720482f1f01b32a611fddaa46",
+    "bytes": 889
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Left_Walk3.png",
+    "sha256": "2a70ca380b8389e066326e88acd56fbadc1e0bc5fcd9deac5404183def6cec51",
+    "bytes": 873
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Right_Attack0.png",
+    "sha256": "afce15bd8fc7cfc6b925a90852c386ed98494c4fdf302d43378405fbcda2e53b",
+    "bytes": 890
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Right_Attack1.png",
+    "sha256": "2ed01cf2d42a5e6b157918f17bb5438908bb46e2af667cff8a96f94ec86af23f",
+    "bytes": 991
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Right_Attack2.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Right_Attack3.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Right_Idle0.png",
+    "sha256": "77ba19177a72253a49901c52ab28141e46853f04dace7a21faaf5d98acbafb5f",
+    "bytes": 866
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Right_Idle1.png",
+    "sha256": "db3e79fd4cb707461ae2544828b76e4388790f5cbf6bb404433cdbad7df6d9fb",
+    "bytes": 851
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Right_Walk0.png",
+    "sha256": "0faa771e2dc4778605128380d47b2c0d321c10dfa48ec9de989df27ee8f36ec8",
+    "bytes": 869
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Right_Walk1.png",
+    "sha256": "c30f8150c19c43931b576d511074ae2d65ed72040932c128ec850c1603713630",
+    "bytes": 916
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Right_Walk2.png",
+    "sha256": "0faa771e2dc4778605128380d47b2c0d321c10dfa48ec9de989df27ee8f36ec8",
+    "bytes": 869
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Right_Walk3.png",
+    "sha256": "d90a8730f44dfc423ddb78ab8762d357077daf23a784408f5dbf2f5a48c81654",
+    "bytes": 854
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Up_Attack0.png",
+    "sha256": "f972c01c0c745ca33eb0f4a6edcff81baa50b8bbac6126dc5f12d480a10f2363",
+    "bytes": 781
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Up_Attack1.png",
+    "sha256": "25c1007fa7d650915853cd1b4f58bf6e0f2757088111418af6ea612e3d859858",
+    "bytes": 879
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Up_Attack2.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Up_Attack3.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Up_Idle0.png",
+    "sha256": "97d798a2e458d4e397379535e956a1f4b513c01b499e2478033353dafaa22f0d",
+    "bytes": 818
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Up_Idle1.png",
+    "sha256": "041c9e8ef32f88557321d575a082970c03932640686ac8e0b1d2d8d148e3cf9a",
+    "bytes": 812
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Up_Walk0.png",
+    "sha256": "12bb77729648bddebddcfe2b307e470791d4f6d798dccc1d3eea67c6403e2ff4",
+    "bytes": 818
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Up_Walk1.png",
+    "sha256": "38c6c4572ff0e5d5e297adaf993e420c64e5bb4eef7b7dfcc15e70dc35fa3105",
+    "bytes": 716
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Up_Walk2.png",
+    "sha256": "12bb77729648bddebddcfe2b307e470791d4f6d798dccc1d3eea67c6403e2ff4",
+    "bytes": 818
+  },
+  {
+    "path": "Assets/Art/Characters/Marisa/Marisa_Up_Walk3.png",
+    "sha256": "558941781016309f46181e958be8270c9df93c9c87cdb49aeac7a33ca98c137e",
+    "bytes": 826
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Down_Attack0.png",
+    "sha256": "ff119f3e711e00036b5de35ac3359d1c2c3a4848a98b22bcdf609c7beb10f4e8",
+    "bytes": 865
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Down_Attack1.png",
+    "sha256": "085464d7739786463fef422ef2a1fe03e8bad5dfb7508f4511de1da218f79bcf",
+    "bytes": 1009
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Down_Attack2.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Down_Attack3.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Down_Idle0.png",
+    "sha256": "987ac5e23990566400b9fecdbb16e6efe21aa696dc1713e0f707a109d20a08a0",
+    "bytes": 849
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Down_Idle1.png",
+    "sha256": "f04fd74a7395a5937fc9f5f63fc097d83ff80d99920fa147de73564c9934bd8c",
+    "bytes": 839
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Down_Walk0.png",
+    "sha256": "2fe8372523d066668ef9ef56a1dd611271edb1680e2cdd25418659cc07893796",
+    "bytes": 948
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Down_Walk1.png",
+    "sha256": "ec80ee0238e10968421f48e1e86f6b2bbf29bd71c374c2e301ea0ee80b2ea794",
+    "bytes": 924
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Down_Walk2.png",
+    "sha256": "2fe8372523d066668ef9ef56a1dd611271edb1680e2cdd25418659cc07893796",
+    "bytes": 948
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Down_Walk3.png",
+    "sha256": "8cdcbad824e7fbc8e26eb0184d570973b2d28cc161b017f5e4ab71c0c2ad8405",
+    "bytes": 940
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Left_Attack0.png",
+    "sha256": "b895d453884239ef819267a032de7f33da332f3a47676b0fc00d1051fbd41a40",
+    "bytes": 827
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Left_Attack1.png",
+    "sha256": "df3134ae20a0f67023891fee439ab91050effa9e2739bce130fe1a05f3694021",
+    "bytes": 907
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Left_Attack2.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Left_Attack3.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Left_Idle0.png",
+    "sha256": "428027f4010cf640f46b8ac14a5c0ca0f0fb41037c95744d556e2dcdd468a4f9",
+    "bytes": 786
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Left_Idle1.png",
+    "sha256": "f39012b89fef8e95f34c221299b619199fc5f1d9b48dca8dca00b2f087745676",
+    "bytes": 777
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Left_Walk0.png",
+    "sha256": "50bf27d4b2d75eaf2ce2357e9bde53adf84a80356e1fd8daa5713cb764a850fb",
+    "bytes": 828
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Left_Walk1.png",
+    "sha256": "1d43dfc304aec5c65cd22723316a35d87b0248224ab4036ce119632041934027",
+    "bytes": 859
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Left_Walk2.png",
+    "sha256": "50bf27d4b2d75eaf2ce2357e9bde53adf84a80356e1fd8daa5713cb764a850fb",
+    "bytes": 828
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Left_Walk3.png",
+    "sha256": "aba7649b864c3e75e601b2663bbaa99c519d65154983f1f29f43e46a1c9710f0",
+    "bytes": 799
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Right_Attack0.png",
+    "sha256": "ab95527e2677e2424d83bbde60248ccf3a8370f06b328c49f1a09c2b2782c1a0",
+    "bytes": 863
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Right_Attack1.png",
+    "sha256": "62a3d55cf6a74bdebc67bdac82a70c4c1f1565660a9936c0f42f73307bdf65fd",
+    "bytes": 958
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Right_Attack2.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Right_Attack3.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Right_Idle0.png",
+    "sha256": "64e4e8f4c259210a65411e81619d110083a30d9f29a3becc900154c15599695a",
+    "bytes": 767
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Right_Idle1.png",
+    "sha256": "ffe14348551ddca1f5237b216eac760e66993dc9c4ccfeca3e63a2b921f3a61f",
+    "bytes": 769
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Right_Walk0.png",
+    "sha256": "26c9f8523663bbcc1020422a7c0ed7b53a425534694fe2f6cd861e3e36de67fa",
+    "bytes": 820
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Right_Walk1.png",
+    "sha256": "d8986ea80c80e5a50d5a58413b9052500a29c3c29279f478fb9865288f7d53f0",
+    "bytes": 773
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Right_Walk2.png",
+    "sha256": "26c9f8523663bbcc1020422a7c0ed7b53a425534694fe2f6cd861e3e36de67fa",
+    "bytes": 820
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Right_Walk3.png",
+    "sha256": "7bede4c2b21d50efd43a8bbf110e7d866f40643e8eb6168a2c44d77adf5e5a36",
+    "bytes": 831
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Up_Attack0.png",
+    "sha256": "9cd681424f30d736cd71340a5f248b7eb1cb577573545d0aca011f25c04c7c03",
+    "bytes": 764
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Up_Attack1.png",
+    "sha256": "85a71b3f5132899edc98636881b5a0e07a3b1a096583935458fc0b77e6233091",
+    "bytes": 871
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Up_Attack2.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Up_Attack3.png",
+    "sha256": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "bytes": 96
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Up_Idle0.png",
+    "sha256": "563baad560ca8bcb7e3a4426740678dbc784dfc14853f0a68fd3231075ed3365",
+    "bytes": 626
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Up_Idle1.png",
+    "sha256": "f574a4afd98d06d437d07e66fe6c42e27aba01646d24bd597c3a5792f789f713",
+    "bytes": 611
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Up_Walk0.png",
+    "sha256": "32a8695cd2cf7e46341c45a2ad2f5bdfa4d245fe35b80657401ed9492fa60dbd",
+    "bytes": 748
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Up_Walk1.png",
+    "sha256": "21aae0d04b1994e828670213747e259c4e97e8601ec62f1c53376991d8e3b681",
+    "bytes": 673
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Up_Walk2.png",
+    "sha256": "32a8695cd2cf7e46341c45a2ad2f5bdfa4d245fe35b80657401ed9492fa60dbd",
+    "bytes": 748
+  },
+  {
+    "path": "Assets/Art/Characters/Reimu/Reimu_Up_Walk3.png",
+    "sha256": "da18d6676c3db5ae37a9187dd88485750525176e339eeb58168218dcc998bf10",
+    "bytes": 743
+  },
+  {
+    "path": "Assets/Art/Portraits/Dailing/Draft_neutral.png",
+    "sha256": "28fd4d2014bbf9146a3e173d764338bd78b973cb1daffbf6067a7ffffe79d2c9",
+    "bytes": 300700
+  },
+  {
+    "path": "Assets/Art/Portraits/Danxia/Draft_neutral.png",
+    "sha256": "d3294a5669e6c2cbfc39a9e28c42a0c988a13fba9096450f78ce296bfda31138",
+    "bytes": 281937
+  },
+  {
+    "path": "Assets/Art/Portraits/Dengli/angry.png",
+    "sha256": "fe7f4ae5745d5f3f101d366e0706b7d5e6ce074fe2d30d6607aaa2297c211fd0",
+    "bytes": 340997
+  },
+  {
+    "path": "Assets/Art/Portraits/Dengli/Candidate_cutin.png",
+    "sha256": "d3ab32913171f0ecf85853243127424befb5c918af7e3ac5b9aea99aee7cf917",
+    "bytes": 401484
+  },
+  {
+    "path": "Assets/Art/Portraits/Dengli/Candidate_happy.png",
+    "sha256": "6a2690107df5b998a8b31929d955dc95f010b654272aa560d6e74c7c4147c53d",
+    "bytes": 391328
+  },
+  {
+    "path": "Assets/Art/Portraits/Dengli/Candidate_neutral.png",
+    "sha256": "d3ab32913171f0ecf85853243127424befb5c918af7e3ac5b9aea99aee7cf917",
+    "bytes": 401484
+  },
+  {
+    "path": "Assets/Art/Portraits/Dengli/Candidate_surprised.png",
+    "sha256": "df0d44146633ccbff6b3a92cc7e1dee9d1b198a95e9830c5f3dda6af0d2c838b",
+    "bytes": 387100
+  },
+  {
+    "path": "Assets/Art/Portraits/Dengli/cutin.png",
+    "sha256": "5002668ec859eba73085d1cf6b4ad91d61a9f25697ef192c6a307aefe5a494c0",
+    "bytes": 341806
+  },
+  {
+    "path": "Assets/Art/Portraits/Dengli/neutral.png",
+    "sha256": "5002668ec859eba73085d1cf6b4ad91d61a9f25697ef192c6a307aefe5a494c0",
+    "bytes": 341806
+  },
+  {
+    "path": "Assets/Art/Portraits/Dengli/smug.png",
+    "sha256": "e41f1b9b74f60b7e669078d2eeca8165a3ae52451f7703a4a10bfd887bcc3ddb",
+    "bytes": 341788
+  },
+  {
+    "path": "Assets/Art/Portraits/Dengli/surprised.png",
+    "sha256": "19d3d3cecdfbc48cb512a82a40d05dcce599b854ddde7fc8299910fe205db096",
+    "bytes": 341230
+  },
+  {
+    "path": "Assets/Art/Portraits/Jinhua/Draft_neutral.png",
+    "sha256": "f2be3ac060b300c4bd683f7bf6e5af65d3d9f7ef1e766b8d74a6d31439f36e72",
+    "bytes": 274279
+  },
+  {
+    "path": "Assets/Art/Portraits/Marisa/Candidate_cutin.png",
+    "sha256": "b62e98c1078889d817a19f4230513568cbbd354ca51af2a8301cd2ec68e79b74",
+    "bytes": 452025
+  },
+  {
+    "path": "Assets/Art/Portraits/Marisa/Candidate_happy.png",
+    "sha256": "29e05806d38c1bad202b5844f091ab143e317ca5e5b2ac1161f422d30afe0bd8",
+    "bytes": 451963
+  },
+  {
+    "path": "Assets/Art/Portraits/Marisa/Candidate_neutral.png",
+    "sha256": "b62e98c1078889d817a19f4230513568cbbd354ca51af2a8301cd2ec68e79b74",
+    "bytes": 452025
+  },
+  {
+    "path": "Assets/Art/Portraits/Marisa/Candidate_surprised.png",
+    "sha256": "5666f9a89530dad9c9410e12f6bcea7d2fa2c29fc4c3d373ce43e30895a5a80e",
+    "bytes": 448020
+  },
+  {
+    "path": "Assets/Art/Portraits/Marisa/cutin.png",
+    "sha256": "f56617509932c517ab99e4b901175d27754e08a524f0aa8b8d1396c280885dfb",
+    "bytes": 272195
+  },
+  {
+    "path": "Assets/Art/Portraits/Marisa/neutral.png",
+    "sha256": "f56617509932c517ab99e4b901175d27754e08a524f0aa8b8d1396c280885dfb",
+    "bytes": 272195
+  },
+  {
+    "path": "Assets/Art/Portraits/Qingyun/cutin.png",
+    "sha256": "bdbce9d56a0b33ae2243c55e541beb69d12ef8d6126df3e03d939e42d7421754",
+    "bytes": 225712
+  },
+  {
+    "path": "Assets/Art/Portraits/Qingyun/Draft_neutral.png",
+    "sha256": "b983bb54a63d58a43ad58e28a3e0ad94ff73ec89e5beef4b667f3b7010a2610b",
+    "bytes": 254489
+  },
+  {
+    "path": "Assets/Art/Portraits/Qingyun/neutral.png",
+    "sha256": "bdbce9d56a0b33ae2243c55e541beb69d12ef8d6126df3e03d939e42d7421754",
+    "bytes": 225712
+  },
+  {
+    "path": "Assets/Art/Portraits/Reimu/Candidate_cutin.png",
+    "sha256": "b6985adec425f075998642a124ef06e9329a75b97f8221b67c079fc759eaf2ca",
+    "bytes": 440012
+  },
+  {
+    "path": "Assets/Art/Portraits/Reimu/Candidate_happy.png",
+    "sha256": "85e4ebe1074b898e516dd2e1dd1b84dd74247f2a6f1ef9f44a25fd83c0da7362",
+    "bytes": 438343
+  },
+  {
+    "path": "Assets/Art/Portraits/Reimu/Candidate_neutral.png",
+    "sha256": "b6985adec425f075998642a124ef06e9329a75b97f8221b67c079fc759eaf2ca",
+    "bytes": 440012
+  },
+  {
+    "path": "Assets/Art/Portraits/Reimu/Candidate_surprised.png",
+    "sha256": "7b60f230a2908afc031bc62d64387e60cb2ebb55aac279dec12070b66e228194",
+    "bytes": 438503
+  },
+  {
+    "path": "Assets/Art/Portraits/Reimu/cutin.png",
+    "sha256": "0c75d025eb823bb4f7b1c2bbfcef519442df2e6bc5949b0740c281a5bee37a66",
+    "bytes": 291025
+  },
+  {
+    "path": "Assets/Art/Portraits/Reimu/Independent_angry.png",
+    "sha256": "b2886eccef879e0a285d169a3c7c75c89d53690cc48caee2f67ae076b9e348ba",
+    "bytes": 335178
+  },
+  {
+    "path": "Assets/Art/Portraits/Reimu/Independent_happy.png",
+    "sha256": "5ff9b89699040afcdb64888459102399b0daf8a50c7b5971f365225dd467ccf9",
+    "bytes": 329973
+  },
+  {
+    "path": "Assets/Art/Portraits/Reimu/Independent_neutral.png",
+    "sha256": "c21a117ce516416767f1099b5caa873ff4146ea0984ea7e5a7387b648305d61f",
+    "bytes": 330820
+  },
+  {
+    "path": "Assets/Art/Portraits/Reimu/Independent_surprised.png",
+    "sha256": "1ef4a575342dcede46b61c2a1060aa4d5561b50f6da5bb77be1dda2f5e82ef3c",
+    "bytes": 337628
+  },
+  {
+    "path": "Assets/Art/Portraits/Reimu/neutral.png",
+    "sha256": "0c75d025eb823bb4f7b1c2bbfcef519442df2e6bc5949b0740c281a5bee37a66",
+    "bytes": 291025
+  },
+  {
+    "path": "Assets/Art/Portraits/Yuchuan/Draft_neutral.png",
+    "sha256": "1973df2461f079c211f99a9c1c8820c581f312c326e9fddff528352ff4c81610",
+    "bytes": 319497
+  },
+  {
+    "path": "Assets/Art/Portraits/Yunling/Draft_neutral.png",
+    "sha256": "2c6fa5470dcc9e635092812e59a2c0d40e6a1be3806612ae3aa6919c65eaf5fb",
+    "bytes": 301240
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Dailing/angry.png",
+    "sha256": "0ae66e56c32a0f7637c5cb3659075b09701711a36fff403405e8846a6e95ab8b",
+    "bytes": 361043
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Dailing/defeated.png",
+    "sha256": "60675e8aa924647b754c95f47afdb41ec70936a56c6d444bee965a646e6b57e1",
+    "bytes": 358925
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Dailing/happy.png",
+    "sha256": "4e1854482c3f1082f3057372081324e717584c2012ace2b4ebc205e606a9c4b0",
+    "bytes": 361931
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Dailing/neutral.png",
+    "sha256": "5be866a3834d3733d799a397badb6b9440837d6bb034e129e03ff14d46d933be",
+    "bytes": 363203
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Dailing/smug.png",
+    "sha256": "728d9376a67f59850fe1d0262535cbc9776daea78cffa06ebfe4340798b36814",
+    "bytes": 362300
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Dailing/surprised.png",
+    "sha256": "1e433346fcf7828f2bfb6e7755123da02b9ca6b58974158f21cd784472941640",
+    "bytes": 363321
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Danxia/angry.png",
+    "sha256": "bc859c138b77eeaeb637767b9f8a7abe7b5275f1a6dd947e5a2116b5836ef31b",
+    "bytes": 434613
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Danxia/defeated.png",
+    "sha256": "15b854ec9282d8be3cc3d436f539449a47ac08c49302ad5539875c44b7a704f3",
+    "bytes": 433777
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Danxia/happy.png",
+    "sha256": "c6bd243baa388a624551d6566d19383613eef92a8c65e161d98ecf73be4e3a87",
+    "bytes": 434582
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Danxia/neutral.png",
+    "sha256": "e98f83dfb0753ac828fb4d420ab3b9f78997481fdeaf126f4908d758596f64a9",
+    "bytes": 435383
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Danxia/smug.png",
+    "sha256": "b7a8782fd3250240573ad123ba14ffeb994c41ccea32d19cf0b307f77867e5c2",
+    "bytes": 434719
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Danxia/surprised.png",
+    "sha256": "623d71ead15ef090dd0e487c7b97697e80f0c01d37c502b1a26455cd723cb3b1",
+    "bytes": 436372
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Jinhua/angry.png",
+    "sha256": "b0eab4dcc9a8f37635b2701ded7a605fba2621f46009f7418c249b21a890900d",
+    "bytes": 413033
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Jinhua/defeated.png",
+    "sha256": "6e787a66ed1246eab37402631d5e08b7f8ce9a631f967360d5c91988e0bb8552",
+    "bytes": 412968
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Jinhua/happy.png",
+    "sha256": "718b22a7170d9242efed30143c16cb45de51e4da9ef44149ac26b546108ee653",
+    "bytes": 413686
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Jinhua/neutral.png",
+    "sha256": "c28945eaa24d4051ce6a43f6d2767b0f46b9c9b88d059cc6c71660a89371fd52",
+    "bytes": 414540
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Jinhua/smug.png",
+    "sha256": "fac5d02f2352d4aeafb74d5ec9b19ae90c13f673b382a784d2c901d99996b49e",
+    "bytes": 413670
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Jinhua/surprised.png",
+    "sha256": "2447af0f5e35590344f1b400396ee40e6878e0a23828303f32e4220b2354e524",
+    "bytes": 415390
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Qingjun/angry.png",
+    "sha256": "4fd4738896644dd5d83b58cbddf6a2c32047f0b414714ee01b4f058bea7af942",
+    "bytes": 369593
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Qingjun/defeated.png",
+    "sha256": "449696888fe4055e1ee51e2a4e746068c93c8b824dca770223fbfe4967a06044",
+    "bytes": 369575
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Qingjun/happy.png",
+    "sha256": "0e7567d3190ee92a5d5824ebbda4c2ab9c867a80d4d2e66393fa72f3fe2b7164",
+    "bytes": 368643
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Qingjun/neutral.png",
+    "sha256": "76edaae75dffe7c8fcb9ddbb4f0e13c6ee682e12ef5aa0b172ce68cecf3d7850",
+    "bytes": 369769
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Qingjun/smug.png",
+    "sha256": "737bb67330cbb65ce47c5c91650763082c581a2b948cd674c61b161e4edf1acb",
+    "bytes": 369985
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Qingjun/surprised.png",
+    "sha256": "0c0d2f79142bab2fa47d6fa65727c2d660a9fa095699ea93a575259aadd0560d",
+    "bytes": 371338
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Yuchuan/angry.png",
+    "sha256": "ca948bf0fd5eb6fd37762c126b558c9388c0b923e996562602d76ea52128c74c",
+    "bytes": 410923
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Yuchuan/defeated.png",
+    "sha256": "adbac550c1f8e60d5cc7f0a5088ba2aad765ad128fffd1e765b62173c92db2aa",
+    "bytes": 410290
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Yuchuan/happy.png",
+    "sha256": "77e959c07aedd17fec55511cf037f0f349617a00ef3cf3a958f78bf44ebbb6ed",
+    "bytes": 410331
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Yuchuan/neutral.png",
+    "sha256": "0e4a0c9a950592e40e06c8fcf3d7a9f12f07261f32f36d876849a84123a95f9f",
+    "bytes": 411648
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Yuchuan/smug.png",
+    "sha256": "08f008cccd6f5d59f286f13f143a12bf8a3b65f8e0a0e0ac5377b8a92673880b",
+    "bytes": 410413
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Yuchuan/surprised.png",
+    "sha256": "95a0b93259342a8e0eb713b3f75c8730bb9310277b2b4a318cffee41d2bf5a63",
+    "bytes": 411895
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Yunling/angry.png",
+    "sha256": "3797ded8f7c6bf7cbe98bf0da9c1b54534d5e2b1b91b21d61bbb7aec1cd3debc",
+    "bytes": 471208
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Yunling/defeated.png",
+    "sha256": "aa408d5205aeba683e27081928255b485ebba14f1f05dc2b689153cd9b20ab5d",
+    "bytes": 474869
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Yunling/happy.png",
+    "sha256": "359cfd67e0777e9ec6bf496624875a60f53b1b0558ef1281e1056724a9744fee",
+    "bytes": 472069
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Yunling/neutral.png",
+    "sha256": "f3b1e14287a24c8ce3e368b13613882bfa68babed89d5b33bc0ef1b1497cb6c2",
+    "bytes": 471910
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Yunling/smug.png",
+    "sha256": "3e42ad999945bbdcdda94c8bce343eff47e7cbc8ee20fca2f88dca3124ef0e39",
+    "bytes": 471305
+  },
+  {
+    "path": "Assets/Art/Portraits/Bosses/V3/Yunling/surprised.png",
+    "sha256": "e8490b7622555a5b2c384609d56c93abf8004cb864f16f191451cf8e6f2624ae",
+    "bytes": 472593
+  },
+  {
+    "path": "Assets/Art/Portraits/Dailing/Expressions/angry.png",
+    "sha256": "3ded7abd547e6d452df5aecd68d4f74a2062241853b8a4486a148cbc9b1e4165",
+    "bytes": 7463
+  },
+  {
+    "path": "Assets/Art/Portraits/Dailing/Expressions/defeated.png",
+    "sha256": "1cf47c82af6e81220e9c1916a831fe9e671430b84901393af744972a88eecb59",
+    "bytes": 7365
+  },
+  {
+    "path": "Assets/Art/Portraits/Dailing/Expressions/happy.png",
+    "sha256": "a9842f4a84400fc34bbfb026ab17747955672358b487096002b6b240c384496a",
+    "bytes": 7676
+  },
+  {
+    "path": "Assets/Art/Portraits/Dailing/Expressions/happy2.png",
+    "sha256": "b672f015bb3a9e480ed2689cb39481f9b77479f101f75a1ac94faf1fc90deabe",
+    "bytes": 7805
+  },
+  {
+    "path": "Assets/Art/Portraits/Dailing/Expressions/neutral.png",
+    "sha256": "4fc680d8ee30c18c7e502769883632ddaa7b7e3ff2e6a95c95c1b655aab2d718",
+    "bytes": 7665
+  },
+  {
+    "path": "Assets/Art/Portraits/Dailing/Expressions/surprised.png",
+    "sha256": "1b8e259a2a845e499cc2a27feb74ec5704022027482e4806714a9902b64aaf71",
+    "bytes": 7703
+  },
+  {
+    "path": "Assets/Art/Portraits/Danxia/Expressions/angry.png",
+    "sha256": "5a313c3b292baed967465a5f39b4cc71530fb0a52c26411eb83df44504a5c3a0",
+    "bytes": 7326
+  },
+  {
+    "path": "Assets/Art/Portraits/Danxia/Expressions/defeated.png",
+    "sha256": "5a818417ecdc20057eb546dc970b9046babb79c010b5dd28679f3137afa77a7f",
+    "bytes": 7335
+  },
+  {
+    "path": "Assets/Art/Portraits/Danxia/Expressions/happy.png",
+    "sha256": "ae056fbfeb055f3d154fd14a81bd540cc41ef1c2c20afb21f321770373fb8a07",
+    "bytes": 7362
+  },
+  {
+    "path": "Assets/Art/Portraits/Danxia/Expressions/happy2.png",
+    "sha256": "27671a365d20ef3bcd982e5ed7693706ca7c8f914ecb1cfa3655cd546bee4199",
+    "bytes": 7319
+  },
+  {
+    "path": "Assets/Art/Portraits/Danxia/Expressions/neutral.png",
+    "sha256": "d6fd636a8e280ba506b659dc64ec544bebf1c99fcbc188e3d01b242b2546ca3b",
+    "bytes": 7468
+  },
+  {
+    "path": "Assets/Art/Portraits/Danxia/Expressions/surprised.png",
+    "sha256": "1443db88811dc8f96f75b50515ea9dd41384a5cc062467ade856bd7590c84250",
+    "bytes": 7251
+  },
+  {
+    "path": "Assets/Art/Portraits/Dengli/Expressions/angry.png",
+    "sha256": "d6e8b6f8e199b83ac8a89f4e90cf4602414a8c109aef1a75c29411d71cbe82b2",
+    "bytes": 7197
+  },
+  {
+    "path": "Assets/Art/Portraits/Dengli/Expressions/defeated.png",
+    "sha256": "1141bbc18c180ef15f23b3715c9a03c2b8295bd4575b612c9cce7a536f4d036d",
+    "bytes": 7048
+  },
+  {
+    "path": "Assets/Art/Portraits/Dengli/Expressions/happy.png",
+    "sha256": "871d43ac377f56c630667025da1e4f59558588aab4d709359bfa3b70a075010f",
+    "bytes": 7327
+  },
+  {
+    "path": "Assets/Art/Portraits/Dengli/Expressions/happy2.png",
+    "sha256": "ae7f397061fc632e73da5384e1911673d392ae01f447fac37a932392b1b3e71e",
+    "bytes": 7322
+  },
+  {
+    "path": "Assets/Art/Portraits/Dengli/Expressions/neutral.png",
+    "sha256": "65150ecddbc112f334689f0ae2ce3ec73b7a21ae7e3f09da4e4e3bbe740986f5",
+    "bytes": 7290
+  },
+  {
+    "path": "Assets/Art/Portraits/Dengli/Expressions/surprised.png",
+    "sha256": "2ecc7fd18dd2026d4317ad58806b79205bf4a911c033aec36d39f09805b83e27",
+    "bytes": 7330
+  },
+  {
+    "path": "Assets/Art/Portraits/Jinhua/Expressions/angry.png",
+    "sha256": "72ec002db6386674474b9522b857e80a316e3bffe3b05d3480a5c80b3b0c3365",
+    "bytes": 6926
+  },
+  {
+    "path": "Assets/Art/Portraits/Jinhua/Expressions/defeated.png",
+    "sha256": "efd4afb2cf7ee34c1cab57fb154d8992aca65d56a6ecf6d7966af08f99988e5c",
+    "bytes": 7080
+  },
+  {
+    "path": "Assets/Art/Portraits/Jinhua/Expressions/happy.png",
+    "sha256": "3e334f843e84908e213d57c69cadc5f2aac30bba272956865703e6463b6b9021",
+    "bytes": 7160
+  },
+  {
+    "path": "Assets/Art/Portraits/Jinhua/Expressions/happy2.png",
+    "sha256": "0809e35322cf72a869f3a7e943069b95895d2d2adda792737f8ba739abdd9852",
+    "bytes": 7028
+  },
+  {
+    "path": "Assets/Art/Portraits/Jinhua/Expressions/neutral.png",
+    "sha256": "eb9cac7eed9a5e13e2f8b2e5aaebade79d77c4bb1b94223e81387dd91cbf54e5",
+    "bytes": 7308
+  },
+  {
+    "path": "Assets/Art/Portraits/Jinhua/Expressions/surprised.png",
+    "sha256": "0c86e875dc45e424cc69bb49a3a94a6efeee7915ceb86dd8ebe9b7952cc4767c",
+    "bytes": 6962
+  },
+  {
+    "path": "Assets/Art/Portraits/Marisa/Expressions/angry.png",
+    "sha256": "31992fbbdafa1023e0ac8d7e1eec5e61021734f05d7ac2becc8b66f69a530544",
+    "bytes": 7800
+  },
+  {
+    "path": "Assets/Art/Portraits/Marisa/Expressions/defeated.png",
+    "sha256": "afeee509b319f4e6e07ac11877883f860d7cfe06f93a106164a9a2c47d6ab20c",
+    "bytes": 12401
+  },
+  {
+    "path": "Assets/Art/Portraits/Marisa/Expressions/happy.png",
+    "sha256": "07947a45a8895d649ef045f71c13bbcb734bfda61d29d8487866e91f4fbf1626",
+    "bytes": 7898
+  },
+  {
+    "path": "Assets/Art/Portraits/Marisa/Expressions/happy2.png",
+    "sha256": "61b385470b0fbec659ba10a5e1435e1682c59aa11c59242649818c8fbd8b64be",
+    "bytes": 7854
+  },
+  {
+    "path": "Assets/Art/Portraits/Marisa/Expressions/neutral.png",
+    "sha256": "5e35fe4fdba760b6461775d3504b7aed37066b604e7795225a5530b898e93b45",
+    "bytes": 7895
+  },
+  {
+    "path": "Assets/Art/Portraits/Marisa/Expressions/smug.png",
+    "sha256": "317836e4410e5f1fc832ebedda62a0fc96886fd451b8dbb2b7449c4870cf1b4a",
+    "bytes": 7609
+  },
+  {
+    "path": "Assets/Art/Portraits/Marisa/Expressions/surprised.png",
+    "sha256": "174c90156268b4ee63399f50225f5cd02a426e5b22473dd6bf3d0f82d3d43823",
+    "bytes": 7855
+  },
+  {
+    "path": "Assets/Art/Portraits/Qingyun/Expressions/angry.png",
+    "sha256": "146fae7cdf0def303d2edabf28d6ff2639097b42b982564699f5116a221ad35d",
+    "bytes": 7326
+  },
+  {
+    "path": "Assets/Art/Portraits/Qingyun/Expressions/defeated.png",
+    "sha256": "7042533aba89bee7a15b022a1f95bacc64b618885a159d643346882b29397750",
+    "bytes": 7346
+  },
+  {
+    "path": "Assets/Art/Portraits/Qingyun/Expressions/happy.png",
+    "sha256": "d440298410b87a660b6acfd7d35b507451a7aa6000f468ef7233b5b0a22631d4",
+    "bytes": 7568
+  },
+  {
+    "path": "Assets/Art/Portraits/Qingyun/Expressions/happy2.png",
+    "sha256": "1ae834bf60da2abcefce3569c8b5568ccffc3dff3dcdd5a3a41ea3d796dd733f",
+    "bytes": 7548
+  },
+  {
+    "path": "Assets/Art/Portraits/Qingyun/Expressions/neutral.png",
+    "sha256": "fa7054f0e9e532c9296cf5557cbb3331209968baee1075420b3c3ce97f4e8fea",
+    "bytes": 7621
+  },
+  {
+    "path": "Assets/Art/Portraits/Qingyun/Expressions/smug.png",
+    "sha256": "f4c33049eae1f6356a5aa9c8064f70c062e99a8468889801ab49d7441f509c4f",
+    "bytes": 11621
+  },
+  {
+    "path": "Assets/Art/Portraits/Qingyun/Expressions/surprised.png",
+    "sha256": "a10ec5d04d51c959afc4a31ef0950b91bfe1e5255b8b6c1d7a415c3d45615e83",
+    "bytes": 7304
+  },
+  {
+    "path": "Assets/Art/Portraits/Reimu/Expressions/angry.png",
+    "sha256": "6fbeb2fe594483845789109d485472663d5a36555308c1008bc4b8f5c3015803",
+    "bytes": 7353
+  },
+  {
+    "path": "Assets/Art/Portraits/Reimu/Expressions/defeated.png",
+    "sha256": "329c8f59ee37df3849d1c7f0b282f608158fcd79e9d53a783d385a7b5fb7a9a3",
+    "bytes": 11321
+  },
+  {
+    "path": "Assets/Art/Portraits/Reimu/Expressions/happy.png",
+    "sha256": "6a77f19069aaa21ef7c003658471fc60e2594dc5c801daf9a11a4fce758d6af0",
+    "bytes": 7311
+  },
+  {
+    "path": "Assets/Art/Portraits/Reimu/Expressions/happy2.png",
+    "sha256": "cd36f5e6db0c0ffbab179de20f2d74190aef042184707b9fc0d5bfa006c5bf72",
+    "bytes": 7409
+  },
+  {
+    "path": "Assets/Art/Portraits/Reimu/Expressions/neutral.png",
+    "sha256": "bd4c111ccf9dfafca2a58b2f8628637896b5af97084812a14cda43c1e77ee2d3",
+    "bytes": 7337
+  },
+  {
+    "path": "Assets/Art/Portraits/Reimu/Expressions/smug.png",
+    "sha256": "840beb93492f53a7f0bb20043ddb71abc3a80ddeeac372390daeaafd0e6d57dc",
+    "bytes": 7331
+  },
+  {
+    "path": "Assets/Art/Portraits/Reimu/Expressions/surprised.png",
+    "sha256": "4b6e858f1f8d07e88f4613506abf789a7268799ca576d1d84990e9880ca42b5a",
+    "bytes": 7318
+  },
+  {
+    "path": "Assets/Art/Portraits/Yuchuan/Expressions/angry.png",
+    "sha256": "48c15e25695fd828d343dc67e7187b3b218e9d499f562267193f7207708f06ae",
+    "bytes": 7523
+  },
+  {
+    "path": "Assets/Art/Portraits/Yuchuan/Expressions/defeated.png",
+    "sha256": "d68865b58f0b1b141325fa76b1102588504cc062de08d964a102bef56af5816b",
+    "bytes": 7345
+  },
+  {
+    "path": "Assets/Art/Portraits/Yuchuan/Expressions/happy.png",
+    "sha256": "6cb4aa41a183a1619647a3d82dce68632207e8622e799b71b8e8ef6e0d40122d",
+    "bytes": 7634
+  },
+  {
+    "path": "Assets/Art/Portraits/Yuchuan/Expressions/happy2.png",
+    "sha256": "3661b13e06b274d99e052cf26f6f5876cf3e681e26c8b78c846ca1a1a5abff14",
+    "bytes": 7513
+  },
+  {
+    "path": "Assets/Art/Portraits/Yuchuan/Expressions/neutral.png",
+    "sha256": "56bea9f02ecfc6bde7d364a11f03f759ee55f9e6df2fe09e46f772fbac52f533",
+    "bytes": 7480
+  },
+  {
+    "path": "Assets/Art/Portraits/Yuchuan/Expressions/surprised.png",
+    "sha256": "861741ab07cb1ad6070c425189f7720546e5d3e94029745e2b118ab3b6d057ca",
+    "bytes": 7478
+  },
+  {
+    "path": "Assets/Art/Portraits/Yunling/Expressions/angry.png",
+    "sha256": "9372c80a02c755b266ad2f2c8148430f6addf6a4fee9ac8d4d26168a3f5c3f35",
+    "bytes": 7342
+  },
+  {
+    "path": "Assets/Art/Portraits/Yunling/Expressions/defeated.png",
+    "sha256": "4c31fa844578742d62781d1695a10c835ca9192307a4270627d06c3346602dcb",
+    "bytes": 7233
+  },
+  {
+    "path": "Assets/Art/Portraits/Yunling/Expressions/happy.png",
+    "sha256": "c06b30e58a7bbca748fa40d40012d1f6983fcbcdfc53227b5043ecf1e6376347",
+    "bytes": 7526
+  },
+  {
+    "path": "Assets/Art/Portraits/Yunling/Expressions/happy2.png",
+    "sha256": "a31d36fd08565660483706dd9ed596a2fc3a8f56ab741898608f112d2fa1749c",
+    "bytes": 7495
+  },
+  {
+    "path": "Assets/Art/Portraits/Yunling/Expressions/neutral.png",
+    "sha256": "3b25bd7a4288cbceb6ddd6a27970de73ac37f031a4ddeecf1e75c042f191b541",
+    "bytes": 7457
+  },
+  {
+    "path": "Assets/Art/Portraits/Yunling/Expressions/surprised.png",
+    "sha256": "2cabf452d4f5c9b7a4b8c1ea24d8783554065d1d6d45286c7b83b6d4191a7f1e",
+    "bytes": 7540
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Dailing/Dailing_64x64_DraftSheet.png",
+    "sha256": "b13c857cbb675216c9e32eb5fbda4fce8653832d71b37ccaf56d7c1e39dc7987",
+    "bytes": 30386
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Danxia/Danxia_64x64_DraftSheet.png",
+    "sha256": "d4e1972b44458e6aeece69d384838a332aa9da652f29428ce320a02b9a09d21d",
+    "bytes": 24996
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Dengli/Dengli_128x128_CandidateSheet.png",
+    "sha256": "e4d8aa20bb0e0058a2405ec7f4069f64fa0107c4244ce912c6e2f05e4755cc7a",
+    "bytes": 279640
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Jinhua/Jinhua_64x64_DraftSheet.png",
+    "sha256": "9bac4a67dad8e2b19440bd472ced8d84aeeee6462ef100d7a866ae986de9ecf7",
+    "bytes": 30782
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Qingyun/Cast0.png",
+    "sha256": "32ee2672a1d37c4bb0d52e1b0eaf5751af57295491bc2718d64bca2f4da112f0",
+    "bytes": 5828
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Qingyun/Cast1.png",
+    "sha256": "803d4cf5f1e7a17118652eea41a53c143b642ccb548185d7a97ef46dd2a43caa",
+    "bytes": 5799
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Qingyun/Cast2.png",
+    "sha256": "2484f196d94336a12a6112d87b4369f4117ad73e95fd456aa2f10e664a085abe",
+    "bytes": 5635
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Qingyun/Cast3.png",
+    "sha256": "ac8cf9fa5a4e63df092d16a6deff644a5f3f8b702cb2fbb4201d699ede2332e0",
+    "bytes": 5819
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Qingyun/Hit0.png",
+    "sha256": "32ee2672a1d37c4bb0d52e1b0eaf5751af57295491bc2718d64bca2f4da112f0",
+    "bytes": 5828
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Qingyun/Hit1.png",
+    "sha256": "803d4cf5f1e7a17118652eea41a53c143b642ccb548185d7a97ef46dd2a43caa",
+    "bytes": 5799
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Qingyun/Hit2.png",
+    "sha256": "2484f196d94336a12a6112d87b4369f4117ad73e95fd456aa2f10e664a085abe",
+    "bytes": 5635
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Qingyun/Hit3.png",
+    "sha256": "ac8cf9fa5a4e63df092d16a6deff644a5f3f8b702cb2fbb4201d699ede2332e0",
+    "bytes": 5819
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Qingyun/Idle0.png",
+    "sha256": "32ee2672a1d37c4bb0d52e1b0eaf5751af57295491bc2718d64bca2f4da112f0",
+    "bytes": 5828
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Qingyun/Idle1.png",
+    "sha256": "803d4cf5f1e7a17118652eea41a53c143b642ccb548185d7a97ef46dd2a43caa",
+    "bytes": 5799
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Qingyun/Idle2.png",
+    "sha256": "2484f196d94336a12a6112d87b4369f4117ad73e95fd456aa2f10e664a085abe",
+    "bytes": 5635
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Qingyun/Idle3.png",
+    "sha256": "ac8cf9fa5a4e63df092d16a6deff644a5f3f8b702cb2fbb4201d699ede2332e0",
+    "bytes": 5819
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Qingyun/MoveLeft0.png",
+    "sha256": "15c92d1ce3dc53723a1a073d43e66cf7acbfde91d9e7922ae66e34c58830f699",
+    "bytes": 5941
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Qingyun/MoveLeft1.png",
+    "sha256": "0a024ea3e6ea83dca6fd2c9bbb83ee04e3802443189e145ce88553fc759fb4c2",
+    "bytes": 5839
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Qingyun/MoveLeft2.png",
+    "sha256": "9f24a769514b8516e4b077eab12b922237b80b3061039fd57e125cbc26b05113",
+    "bytes": 5721
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Qingyun/MoveLeft3.png",
+    "sha256": "14f8e33c976dc9e57788281030254890847f314f91d2f07ec41f0d4d9c35aa95",
+    "bytes": 5948
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Qingyun/MoveRight0.png",
+    "sha256": "9fea7c3f0679d892b8f19e90689a4fe3dc073ada6e62600e2fb045f2358fb2cc",
+    "bytes": 5914
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Qingyun/MoveRight1.png",
+    "sha256": "4393bcf9a296bf19d698912de1708bf99ca23efaedf1b4da9990ca3cf09bd77b",
+    "bytes": 5879
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Qingyun/MoveRight2.png",
+    "sha256": "8bafdaba6c59fff5cf01c9e21c56b9c650d4244cad20abb27891b38a97c5e722",
+    "bytes": 5789
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Qingyun/MoveRight3.png",
+    "sha256": "e6185b68ca3ca17347bd2faf89e62dc4cbdc496edf23a54d0663c3e57402f553",
+    "bytes": 5949
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Qingyun/Qingyun_64x64_DraftSheet.png",
+    "sha256": "6ebc1c6bc7327d6115fb01974dc9847127207306f2205f4f916b032c016a8e3c",
+    "bytes": 35593
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Yuchuan/Yuchuan_64x64_DraftSheet.png",
+    "sha256": "cd50575f4ace279ee9404b19c23c8d59a2cf4ce44cb32e54838cd47fcad86362",
+    "bytes": 31166
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/Yunling/Yunling_64x64_DraftSheet.png",
+    "sha256": "7748aa9461667ffb84fdda5015843ab82943ee76dd3ad06f9e54e75634078eff",
+    "bytes": 35117
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/BattleRedraw/Danxia/Danxia_Hover_4x1.png",
+    "sha256": "f359cef606f192e5b59f4bec38c6920741f48da714f5ad1c4fcb9936ca27a765",
+    "bytes": 54360
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/BattleRedraw/Jinhua/Jinhua_Hover_4x1.png",
+    "sha256": "7c9d8fd2285778c5edadc88b1efb9999028272ee91e9e7676f4dc169b9bd26bc",
+    "bytes": 60244
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/BattleRedraw/Qingjun/Qingjun_Hover_4x1.png",
+    "sha256": "78f9e286077b9ee11a0a3dc36cc20911c49f3f80d81f86ffb6973a8aa98e0a46",
+    "bytes": 50658
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/BattleRedraw/Yuchuan/Yuchuan_Hover_4x1.png",
+    "sha256": "95008ee303a9e869a43b3708c9935982b64007e21660589e60b4c7e7b686153f",
+    "bytes": 61644
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/BattleRedraw/Yunling/Yunling_Hover_4x1.png",
+    "sha256": "95a5b5c670bbbfb4e12c03129e5a6ffbcf0c3ddfd53f24cc68ef2a7197717891",
+    "bytes": 58349
+  },
+  {
+    "path": "Assets/Art/Sprites/Bosses/BattleRedraw/Qingjun/OptionalCast/Qingjun_Cast_4x1.png",
+    "sha256": "4c3012dfcce165c9d404203adc6e1301139239af4b548c7045f680c895b41a34",
+    "bytes": 49386
+  },
+  {
+    "path": "Assets/Art/Sprites/CleanEnemies/BambooFairy/BambooFairy_4x1.png",
+    "sha256": "671be922c38784768603265bb82830370850d0a7a3825ae4ae38c23eb4162955",
+    "bytes": 24369
+  },
+  {
+    "path": "Assets/Art/Sprites/CleanEnemies/Dengli/Dengli_4x1.png",
+    "sha256": "be6c7400509e4874cf2738dfc442e986bc072440ddca9961e06a0c038a36e86a",
+    "bytes": 52155
+  },
+  {
+    "path": "Assets/Art/Sprites/CleanEnemies/LakeFairy/LakeFairy_4x1.png",
+    "sha256": "f82d64ff6d8bea40e55314b8bc4d91b46fec913fd8fbc8d979928f18ad74f8bc",
+    "bytes": 24360
+  },
+  {
+    "path": "Assets/Art/Sprites/CleanEnemies/LanternFairy/LanternFairy_4x1.png",
+    "sha256": "9dd8f2055a906f483378290334d79b958db691645d15ff636491449d9add41da",
+    "bytes": 24367
+  },
+  {
+    "path": "Assets/Art/Sprites/CleanEnemies/WindFairy/WindFairy_4x1.png",
+    "sha256": "938c7d1b61e3d055f9f2eed844ee774a60981a49aa337c3aec861ca91349fa4c",
+    "bytes": 24310
+  },
+  {
+    "path": "Assets/Art/Sprites/Enemies/LanternFairy/Idle0.png",
+    "sha256": "74aa4f7a0efca6b28e5c157f037a58ea6fdff2d333e18291e1b07d388753f996",
+    "bytes": 6735
+  },
+  {
+    "path": "Assets/Art/Sprites/Enemies/LanternFairy/Idle1.png",
+    "sha256": "eddda23bc86b8823815081f38694fd634de6f25418caa521443952fea3698608",
+    "bytes": 6738
+  },
+  {
+    "path": "Assets/Art/Sprites/Enemies/LanternFairy/Idle2.png",
+    "sha256": "74aa4f7a0efca6b28e5c157f037a58ea6fdff2d333e18291e1b07d388753f996",
+    "bytes": 6735
+  },
+  {
+    "path": "Assets/Art/Sprites/Enemies/LanternFairy/Idle3.png",
+    "sha256": "408a1a1c99d814dca8ce9e8233cf3921e8ac0141082bc45dae30844ef66ef60c",
+    "bytes": 6739
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Marisa/Cast0.png",
+    "sha256": "a81c335ae4c134c3b061f390f2081fd5c4ce75c9b809742717d60edb7f516ee4",
+    "bytes": 6517
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Marisa/Cast1.png",
+    "sha256": "c74064a3a54a20bb0375af6ef1bb11ce27b939c7421aa29d7d13e94d10ff80d7",
+    "bytes": 6469
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Marisa/Cast2.png",
+    "sha256": "d4901f6fc67e39bb32a54007d8a6a55ecb3fe3f2cdd91665ffcfad09e090cd84",
+    "bytes": 6442
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Marisa/Cast3.png",
+    "sha256": "5fce4e4d34dbc58a2bec3ca82bfa3f6b26f0b0e32092f4616052e643c3f2abb0",
+    "bytes": 6481
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Marisa/Hit0.png",
+    "sha256": "a81c335ae4c134c3b061f390f2081fd5c4ce75c9b809742717d60edb7f516ee4",
+    "bytes": 6517
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Marisa/Hit1.png",
+    "sha256": "c74064a3a54a20bb0375af6ef1bb11ce27b939c7421aa29d7d13e94d10ff80d7",
+    "bytes": 6469
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Marisa/Hit2.png",
+    "sha256": "d4901f6fc67e39bb32a54007d8a6a55ecb3fe3f2cdd91665ffcfad09e090cd84",
+    "bytes": 6442
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Marisa/Hit3.png",
+    "sha256": "5fce4e4d34dbc58a2bec3ca82bfa3f6b26f0b0e32092f4616052e643c3f2abb0",
+    "bytes": 6481
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Marisa/Idle0.png",
+    "sha256": "a81c335ae4c134c3b061f390f2081fd5c4ce75c9b809742717d60edb7f516ee4",
+    "bytes": 6517
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Marisa/Idle1.png",
+    "sha256": "c74064a3a54a20bb0375af6ef1bb11ce27b939c7421aa29d7d13e94d10ff80d7",
+    "bytes": 6469
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Marisa/Idle2.png",
+    "sha256": "d4901f6fc67e39bb32a54007d8a6a55ecb3fe3f2cdd91665ffcfad09e090cd84",
+    "bytes": 6442
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Marisa/Idle3.png",
+    "sha256": "5fce4e4d34dbc58a2bec3ca82bfa3f6b26f0b0e32092f4616052e643c3f2abb0",
+    "bytes": 6481
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Marisa/Marisa_64x64_DraftSheet.png",
+    "sha256": "96e933954a3e2f6c2937f19f412216853097e820d7603277867c93d045ce6ac6",
+    "bytes": 31291
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Marisa/MoveLeft0.png",
+    "sha256": "c7f78e31fa3da86c414846f79d15c606fb1c2d48a2a34281a8fc0b0d2234dd2b",
+    "bytes": 6603
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Marisa/MoveLeft1.png",
+    "sha256": "d22fec13529223d9a633c63d44dc20af9b0e54048031a16ecefa9ae7fcbefc1d",
+    "bytes": 6578
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Marisa/MoveLeft2.png",
+    "sha256": "08a06c04f1ffadfbb17fc18cc9b6c540961bf8571d07acc6c2d2f89cc30e4d4e",
+    "bytes": 6550
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Marisa/MoveLeft3.png",
+    "sha256": "6ab10d4ff71653bb0cf832c961988d0f7d45a111d08dde78f15be6d38281b573",
+    "bytes": 6602
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Marisa/MoveRight0.png",
+    "sha256": "88349f2919b31d8169dd418359a8c4cb0e2da55d97058a5b0c5693520e4d8272",
+    "bytes": 6566
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Marisa/MoveRight1.png",
+    "sha256": "c3f8afe4b9f798cbbfcffb60a7ed791bd84360d9c57cb8b7e959c1db24adcc9b",
+    "bytes": 6512
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Marisa/MoveRight2.png",
+    "sha256": "26c9b15599d8d9dead9dbe23c232c259aaf9ac724891a526ab8e09998fb7f24d",
+    "bytes": 6479
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Marisa/MoveRight3.png",
+    "sha256": "80b37657e845fe1d77a6021d50fa8c79f071b15f25f210ddb8981373d79ae96b",
+    "bytes": 6548
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Reimu/Cast0.png",
+    "sha256": "a58fd054dffbd57ebe86872e56155b64753b18998bb68863b017d924dd10cb3d",
+    "bytes": 5928
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Reimu/Cast1.png",
+    "sha256": "cd5844c112a64e0f1d4679b7bbc03b80633f5f011e9d1f145a15eeb23fa9e1f7",
+    "bytes": 6141
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Reimu/Cast2.png",
+    "sha256": "740603847ae1dba265fb6d3556cb3b176481256246b96851fa7b56421bfa7a8e",
+    "bytes": 6100
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Reimu/Cast3.png",
+    "sha256": "45b766e6bcc7f6400629780f04c01567393677285fca70da6ed7b7207a52c128",
+    "bytes": 6168
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Reimu/Hit0.png",
+    "sha256": "a58fd054dffbd57ebe86872e56155b64753b18998bb68863b017d924dd10cb3d",
+    "bytes": 5928
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Reimu/Hit1.png",
+    "sha256": "cd5844c112a64e0f1d4679b7bbc03b80633f5f011e9d1f145a15eeb23fa9e1f7",
+    "bytes": 6141
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Reimu/Hit2.png",
+    "sha256": "740603847ae1dba265fb6d3556cb3b176481256246b96851fa7b56421bfa7a8e",
+    "bytes": 6100
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Reimu/Hit3.png",
+    "sha256": "45b766e6bcc7f6400629780f04c01567393677285fca70da6ed7b7207a52c128",
+    "bytes": 6168
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Reimu/Idle0.png",
+    "sha256": "a58fd054dffbd57ebe86872e56155b64753b18998bb68863b017d924dd10cb3d",
+    "bytes": 5928
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Reimu/Idle1.png",
+    "sha256": "cd5844c112a64e0f1d4679b7bbc03b80633f5f011e9d1f145a15eeb23fa9e1f7",
+    "bytes": 6141
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Reimu/Idle2.png",
+    "sha256": "740603847ae1dba265fb6d3556cb3b176481256246b96851fa7b56421bfa7a8e",
+    "bytes": 6100
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Reimu/Idle3.png",
+    "sha256": "45b766e6bcc7f6400629780f04c01567393677285fca70da6ed7b7207a52c128",
+    "bytes": 6168
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Reimu/MoveLeft0.png",
+    "sha256": "6060f447c4b04813b82ef4dce6122cbd90716ef6c7cc765f17dd614ae7de709f",
+    "bytes": 6014
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Reimu/MoveLeft1.png",
+    "sha256": "da749d68a3f65e5e757cf4cfa5697442f613abc4f3a2e27ba62b70665a031d28",
+    "bytes": 6257
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Reimu/MoveLeft2.png",
+    "sha256": "b13c939e1e9a97ddcba040b085279574fcfee60b76e612ac8ca69882363744f2",
+    "bytes": 6182
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Reimu/MoveLeft3.png",
+    "sha256": "da2b0cfa487dec013a9f7c57f63bc73113766e2cde4fb522c6fd69d87b96f167",
+    "bytes": 6218
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Reimu/MoveRight0.png",
+    "sha256": "4182c5fceef0e699048e27be09ea2dfd8a9853c222f76437de5560408911f85a",
+    "bytes": 5984
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Reimu/MoveRight1.png",
+    "sha256": "65c3caa5fdbb560de6e61bbe7ac52d5234b167e9ffba3693bf7fe87af9c51a96",
+    "bytes": 6225
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Reimu/MoveRight2.png",
+    "sha256": "11221e61b8b2aedf078951e655acf46c4d30ee38edc7d945a5794bbfc26137f1",
+    "bytes": 6144
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Reimu/MoveRight3.png",
+    "sha256": "843e1bc52111a01b341bb031ca21c7c55c9e4d3a77d7b36f87e43a25a4681db2",
+    "bytes": 6226
+  },
+  {
+    "path": "Assets/Art/Sprites/Players/Reimu/Reimu_64x64_DraftSheet.png",
+    "sha256": "a472af2661a100068e8fb993fb918c8896647fdba8e72ce0439af0d5e3f2a15a",
+    "bytes": 35446
+  }
+]

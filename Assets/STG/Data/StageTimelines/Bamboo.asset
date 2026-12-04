@@ -1,0 +1,152 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c765252a9290be429f6956cc44847b1, type: 3}
+  m_Name: Bamboo
+  m_EditorClassIdentifier: 
+  theme: "\u7AF9\u5F71\u5761\u8DEF\uFF1A\u66F2\u7EBF\u7A81\u5165\u4E0E\u53F6\u5E55\u8F6E\u66FF"
+  signature: "\u7AF9\u5F71\u5761\u8DEF\uFF1A\u66F2\u7EBF\u7A81\u5165\u4E0E\u53F6\u5E55\u8F6E\u66FF"
+  duration: 84
+  events:
+  - name: "SideRush \xB7 1"
+    description: "\u770B\u4FA7\u8FB9\u5165\u573A\u9884\u544A\uFF0C\u4ECE\u66F2\u7EBF\u5185\u4FA7\u79FB\u5F00"
+    at: 3
+    enemy: {fileID: 11400000, guid: 3a7f1ee88664d7646a8cbacd3dc28f12, type: 2}
+    formation: 4
+    origin: {x: 0, y: 4.9}
+    spacing: 1.3
+    midboss: 0
+    waitForClear: 0
+    reward: 0
+    waitTimeout: 12
+    earlyAdvance: 0
+    atmosphere: {r: 1, g: 1, b: 1, a: 1}
+  - name: "Fixed \xB7 2"
+    description: "\u56FA\u5B9A\u6247\u95F4\u7A7F\u9699\uFF0C\u63D0\u524D\u89C2\u5BDF\u65B9\u5411"
+    at: 10
+    enemy: {fileID: 11400000, guid: d97b59e983c571e4394883236af6aa8f, type: 2}
+    formation: 0
+    origin: {x: 0, y: 4.9}
+    spacing: 1.3
+    midboss: 0
+    waitForClear: 0
+    reward: 0
+    waitTimeout: 12
+    earlyAdvance: 0
+    atmosphere: {r: 1, g: 1, b: 1, a: 1}
+  - name: "Summoner \xB7 3"
+    description: "\u53CC\u4FA7\u9A7B\u7559\u5B50\u53D1\u5C04\u70B9\uFF0C\u89C2\u5BDF\u518D\u542F\u52A8\u987A\u5E8F"
+    at: 17
+    enemy: {fileID: 11400000, guid: 19a9607dbc12007409f886f43bf607f4, type: 2}
+    formation: 3
+    origin: {x: 0, y: 4.9}
+    spacing: 1.3
+    midboss: 0
+    waitForClear: 0
+    reward: 0
+    waitTimeout: 12
+    earlyAdvance: 0
+    atmosphere: {r: 1, g: 1, b: 1, a: 1}
+  - name: "Reward \xB7 4"
+    description: "\u77ED\u6682\u7A7A\u6863\u4E3B\u52A8\u4E0A\u6536\uFF0C\u6062\u590D\u706B\u529B"
+    at: 24
+    enemy: {fileID: 11400000, guid: a78c4d79e51966d42baffa486cb553e0, type: 2}
+    formation: 0
+    origin: {x: 0, y: 4.9}
+    spacing: 1.3
+    midboss: 0
+    waitForClear: 0
+    reward: 1
+    waitTimeout: 12
+    earlyAdvance: 0
+    atmosphere: {r: 1, g: 1, b: 1, a: 1}
+  - name: "\u9053\u4E2D\u5B88 \xB7 \u7AF9\u6D77\u7684\u8FF7\u9014\u5F15\u5BFC\u8005
+      \xB7 5"
+    description: "\u5148\u5F15\u72D9\u540E\u8BFB\u7A00\u758F\u73AF\uFF0C\u5FEB\u901F\u51FB\u7834\u53EF\u63D0\u524D\u53D6\u8865\u7ED9"
+    at: 30
+    enemy: {fileID: 11400000, guid: 53813c312b69ada428e758933d1291cc, type: 2}
+    formation: 0
+    origin: {x: 0, y: 4.9}
+    spacing: 1.3
+    midboss: 1
+    waitForClear: 1
+    reward: 0
+    waitTimeout: 19
+    earlyAdvance: 0
+    atmosphere: {r: 1, g: 1, b: 1, a: 1}
+  - name: "Flyby \xB7 6"
+    description: "\u9884\u5224\u5FEB\u901F\u4EA4\u9519\u8DEF\u7EBF\uFF0C\u6A2A\u79FB\u4F18\u5148\u51FB\u7834"
+    at: 36
+    enemy: {fileID: 11400000, guid: ad2b835ab7aab7842a58a80de506aab5, type: 2}
+    formation: 2
+    origin: {x: 0, y: 4.9}
+    spacing: 1.3
+    midboss: 0
+    waitForClear: 0
+    reward: 0
+    waitTimeout: 12
+    earlyAdvance: 0
+    atmosphere: {r: 1, g: 1, b: 1, a: 1}
+  - name: "Mother \xB7 7"
+    description: "\u4E0E\u6BCD\u5F39\u62C9\u5F00\u8DDD\u79BB\uFF0C\u7206\u88C2\u540E\u4ECE\u56DB\u5411\u95F4\u9699\u901A\u8FC7"
+    at: 44
+    enemy: {fileID: 11400000, guid: 783d48949b6e16241a649ff58281864c, type: 2}
+    formation: 0
+    origin: {x: 0, y: 4.9}
+    spacing: 1.3
+    midboss: 0
+    waitForClear: 0
+    reward: 0
+    waitTimeout: 12
+    earlyAdvance: 0
+    atmosphere: {r: 1, g: 1, b: 1, a: 1}
+  - name: "Formation \xB7 8"
+    description: "V\u9635\u9519\u4F4D\u6247\u5C04\uFF0C\u4F18\u5148\u62C6\u9664\u4E00\u7FFC"
+    at: 53
+    enemy: {fileID: 11400000, guid: 8590584ee2b9ca943b6431a762c4cdc7, type: 2}
+    formation: 1
+    origin: {x: 0, y: 4.9}
+    spacing: 1.3
+    midboss: 0
+    waitForClear: 0
+    reward: 0
+    waitTimeout: 12
+    earlyAdvance: 0
+    atmosphere: {r: 1, g: 1, b: 1, a: 1}
+  - name: "Reward \xB7 9"
+    description: "\u77ED\u6682\u7A7A\u6863\u4E3B\u52A8\u4E0A\u6536\uFF0C\u6062\u590D\u706B\u529B"
+    at: 62
+    enemy: {fileID: 11400000, guid: 07eaf6f5a8dc9514db8a1d66fffd607b, type: 2}
+    formation: 0
+    origin: {x: 0, y: 4.9}
+    spacing: 1.3
+    midboss: 0
+    waitForClear: 0
+    reward: 1
+    waitTimeout: 12
+    earlyAdvance: 0
+    atmosphere: {r: 1, g: 1, b: 1, a: 1}
+  - name: "Elite \xB7 10"
+    description: "\u77ED\u72D9\u4E0E\u7A00\u758F\u73AF\u4EA4\u66FF\uFF0C\u4F18\u5148\u51FB\u7834\u89E3\u9664\u5A01\u80C1"
+    at: 70
+    enemy: {fileID: 11400000, guid: 5d34140bd1ad1624490dfdec1cf86bed, type: 2}
+    formation: 0
+    origin: {x: 0, y: 4.9}
+    spacing: 1.3
+    midboss: 0
+    waitForClear: 0
+    reward: 0
+    waitTimeout: 12
+    earlyAdvance: 0
+    atmosphere: {r: 1, g: 1, b: 1, a: 1}
+  maxEnemies: 14
+  maxBullets: 80
+  threatArea: 2.2

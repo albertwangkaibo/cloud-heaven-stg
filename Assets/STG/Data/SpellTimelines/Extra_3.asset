@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a2c615e6d9d3fc4691cfc39b0032c5b, type: 3}
+  m_Name: Extra_3
+  m_EditorClassIdentifier: 
+  pulseSpacing:
+  - 0.77
+  - 0.62
+  - 1.1
+  sections:
+  - name: "巷影"
+    dodge: "慢晶在巷中驻留后再次提速，先过追钟针，再从第二条斜巷出。"
+    start: 0
+    emitters: 
+    exitRule: 0
+    moveAmplitude: 0.58
+    moveFrequency: 0.421
+    pulseStretch: 1
+  - name: "驻留"
+    dodge: "慢晶在巷中驻留后再次提速，先过追钟针，再从第二条斜巷出。"
+    start: 2.91
+    emitters: 
+    exitRule: 0
+    moveAmplitude: 0.58
+    moveFrequency: 0.421
+    pulseStretch: 1.04
+  - name: "追钟"
+    dodge: "慢晶在巷中驻留后再次提速，先过追钟针，再从第二条斜巷出。"
+    start: 6.46
+    emitters: 
+    exitRule: 0
+    moveAmplitude: 0.58
+    moveFrequency: 0.421
+    pulseStretch: 0.92
+  emitters: []
+  maxShots: 225
+  maxThreatArea: 5.1

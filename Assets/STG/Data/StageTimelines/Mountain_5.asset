@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d56296da9beedb42a081b49da5daa32, type: 3}
+  m_Name: Mountain_5
+  m_EditorClassIdentifier: 
+  characterId: WindFairy
+  identity: Formation
+  dodge: "V\u9635\u9519\u4F4D\u6247\u5C04\uFF0C\u4F18\u5148\u62C6\u9664\u4E00\u7FFC"
+  role: 5
+  path: 1
+  bullet: Needle
+  levels:
+  - count: 4
+    hp: 365
+    moveSpeed: 1
+    shotInterval: 2.05
+    bulletSpeed: 1.45
+    shotCount: 3
+  - count: 4
+    hp: 412
+    moveSpeed: 1.1
+    shotInterval: 1.692
+    bulletSpeed: 1.65
+    shotCount: 5
+  - count: 5
+    hp: 460
+    moveSpeed: 1.2
+    shotInterval: 1.625
+    bulletSpeed: 1.85
+    shotCount: 6
+  - count: 5
+    hp: 460
+    moveSpeed: 1.2
+    shotInterval: 1.317
+    bulletSpeed: 2.054
+    shotCount: 8
+  powerDrops: 1
+  pointDrops: 1
+  bombDrops: 0
+  lifeDrops: 0
+  score: 160
+  entryWarning: 1
+  lifetime: 9

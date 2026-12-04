@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d56296da9beedb42a081b49da5daa32, type: 3}
+  m_Name: Extra_9
+  m_EditorClassIdentifier: 
+  characterId: LakeFairy
+  identity: Elite
+  dodge: "\u77ED\u72D9\u4E0E\u7A00\u758F\u73AF\u4EA4\u66FF\uFF0C\u4F18\u5148\u51FB\u7834\u89E3\u9664\u5A01\u80C1"
+  role: 11
+  path: 7
+  bullet: Butterfly
+  levels:
+  - count: 3
+    hp: 1803
+    moveSpeed: 1
+    shotInterval: 1.6
+    bulletSpeed: 1.45
+    shotCount: 3
+  - count: 4
+    hp: 2037
+    moveSpeed: 1.1
+    shotInterval: 1.321
+    bulletSpeed: 1.65
+    shotCount: 5
+  - count: 5
+    hp: 2272
+    moveSpeed: 1.2
+    shotInterval: 1.268
+    bulletSpeed: 1.85
+    shotCount: 6
+  - count: 5
+    hp: 2448
+    moveSpeed: 1.2
+    shotInterval: 1.028
+    bulletSpeed: 2.054
+    shotCount: 8
+  powerDrops: 1
+  pointDrops: 3
+  bombDrops: 0
+  lifeDrops: 0
+  score: 600
+  entryWarning: 1
+  lifetime: 9

@@ -1,0 +1,756 @@
+{
+  "entries": [
+    {
+      "path": "Assets/Art/Portraits/Reimu/Candidate_neutral.png",
+      "key": "Portraits/Reimu_neutral",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Reimu/Candidate_cutin.png",
+      "key": "Portraits/Reimu",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Reimu/Candidate_happy.png",
+      "key": "Portraits/Reimu_happy",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Reimu/Candidate_surprised.png",
+      "key": "Portraits/Reimu_surprised",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Marisa/Candidate_neutral.png",
+      "key": "Portraits/Marisa_neutral",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Marisa/Candidate_cutin.png",
+      "key": "Portraits/Marisa",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Marisa/Candidate_happy.png",
+      "key": "Portraits/Marisa_happy",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Marisa/Candidate_surprised.png",
+      "key": "Portraits/Marisa_surprised",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Dengli/Candidate_neutral.png",
+      "key": "Portraits/Dengli_neutral",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Dengli/Candidate_cutin.png",
+      "key": "Portraits/Dengli",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Dengli/Candidate_happy.png",
+      "key": "Portraits/Dengli_happy",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Dengli/Candidate_surprised.png",
+      "key": "Portraits/Dengli_surprised",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Reimu/Independent_neutral.png",
+      "key": "Portraits/Reimu_neutral",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Reimu/Independent_happy.png",
+      "key": "Portraits/Reimu_happy",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Reimu/Independent_surprised.png",
+      "key": "Portraits/Reimu_surprised",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Reimu/Independent_angry.png",
+      "key": "Portraits/Reimu_angry",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Qingyun/Draft_neutral.png",
+      "key": "Portraits/Qingyun",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Dailing/Draft_neutral.png",
+      "key": "Portraits/Dailing",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Danxia/Draft_neutral.png",
+      "key": "Portraits/Danxia",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Yunling/Draft_neutral.png",
+      "key": "Portraits/Yunling",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Jinhua/Draft_neutral.png",
+      "key": "Portraits/Jinhua",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Yuchuan/Draft_neutral.png",
+      "key": "Portraits/Yuchuan",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Reimu/Expressions/neutral.png",
+      "key": "Expressions/Reimu_neutral",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Reimu/Expressions/happy.png",
+      "key": "Expressions/Reimu_happy",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Reimu/Expressions/happy2.png",
+      "key": "Expressions/Reimu_happy2",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Reimu/Expressions/surprised.png",
+      "key": "Expressions/Reimu_surprised",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Reimu/Expressions/angry.png",
+      "key": "Expressions/Reimu_angry",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Reimu/Expressions/smug.png",
+      "key": "Expressions/Reimu_smug",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Marisa/Expressions/neutral.png",
+      "key": "Expressions/Marisa_neutral",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Marisa/Expressions/happy.png",
+      "key": "Expressions/Marisa_happy",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Marisa/Expressions/happy2.png",
+      "key": "Expressions/Marisa_happy2",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Marisa/Expressions/surprised.png",
+      "key": "Expressions/Marisa_surprised",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Marisa/Expressions/angry.png",
+      "key": "Expressions/Marisa_angry",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Marisa/Expressions/smug.png",
+      "key": "Expressions/Marisa_smug",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Dengli/Expressions/neutral.png",
+      "key": "Expressions/Dengli_neutral",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Dengli/Expressions/happy.png",
+      "key": "Expressions/Dengli_happy",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Dengli/Expressions/happy2.png",
+      "key": "Expressions/Dengli_happy2",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Dengli/Expressions/surprised.png",
+      "key": "Expressions/Dengli_surprised",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Dengli/Expressions/angry.png",
+      "key": "Expressions/Dengli_angry",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Dengli/Expressions/defeated.png",
+      "key": "Expressions/Dengli_defeated",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Qingyun/Expressions/neutral.png",
+      "key": "Expressions/Qingyun_neutral",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Qingyun/Expressions/happy.png",
+      "key": "Expressions/Qingyun_happy",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Qingyun/Expressions/happy2.png",
+      "key": "Expressions/Qingyun_happy2",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Qingyun/Expressions/surprised.png",
+      "key": "Expressions/Qingyun_surprised",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Qingyun/Expressions/angry.png",
+      "key": "Expressions/Qingyun_angry",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Qingyun/Expressions/defeated.png",
+      "key": "Expressions/Qingyun_defeated",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Dailing/Expressions/neutral.png",
+      "key": "Expressions/Dailing_neutral",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Dailing/Expressions/happy.png",
+      "key": "Expressions/Dailing_happy",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Dailing/Expressions/happy2.png",
+      "key": "Expressions/Dailing_happy2",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Dailing/Expressions/surprised.png",
+      "key": "Expressions/Dailing_surprised",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Dailing/Expressions/angry.png",
+      "key": "Expressions/Dailing_angry",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Dailing/Expressions/defeated.png",
+      "key": "Expressions/Dailing_defeated",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Danxia/Expressions/neutral.png",
+      "key": "Expressions/Danxia_neutral",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Danxia/Expressions/happy.png",
+      "key": "Expressions/Danxia_happy",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Danxia/Expressions/happy2.png",
+      "key": "Expressions/Danxia_happy2",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Danxia/Expressions/surprised.png",
+      "key": "Expressions/Danxia_surprised",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Danxia/Expressions/angry.png",
+      "key": "Expressions/Danxia_angry",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Danxia/Expressions/defeated.png",
+      "key": "Expressions/Danxia_defeated",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Yunling/Expressions/neutral.png",
+      "key": "Expressions/Yunling_neutral",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Yunling/Expressions/happy.png",
+      "key": "Expressions/Yunling_happy",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Yunling/Expressions/happy2.png",
+      "key": "Expressions/Yunling_happy2",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Yunling/Expressions/surprised.png",
+      "key": "Expressions/Yunling_surprised",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Yunling/Expressions/angry.png",
+      "key": "Expressions/Yunling_angry",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Yunling/Expressions/defeated.png",
+      "key": "Expressions/Yunling_defeated",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Jinhua/Expressions/neutral.png",
+      "key": "Expressions/Jinhua_neutral",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Jinhua/Expressions/happy.png",
+      "key": "Expressions/Jinhua_happy",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Jinhua/Expressions/happy2.png",
+      "key": "Expressions/Jinhua_happy2",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Jinhua/Expressions/surprised.png",
+      "key": "Expressions/Jinhua_surprised",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Jinhua/Expressions/angry.png",
+      "key": "Expressions/Jinhua_angry",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Jinhua/Expressions/defeated.png",
+      "key": "Expressions/Jinhua_defeated",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Yuchuan/Expressions/neutral.png",
+      "key": "Expressions/Yuchuan_neutral",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Yuchuan/Expressions/happy.png",
+      "key": "Expressions/Yuchuan_happy",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Yuchuan/Expressions/happy2.png",
+      "key": "Expressions/Yuchuan_happy2",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Yuchuan/Expressions/surprised.png",
+      "key": "Expressions/Yuchuan_surprised",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Yuchuan/Expressions/angry.png",
+      "key": "Expressions/Yuchuan_angry",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    },
+    {
+      "path": "Assets/Art/Portraits/Yuchuan/Expressions/defeated.png",
+      "key": "Expressions/Yuchuan_defeated",
+      "pixel": false,
+      "ppu": 64,
+      "source": "用户提供20_01系列AI图；质量分级见CHARACTER_QUALITY.md"
+    }
+  ],
+  "sheets": [
+    {
+      "id": "Reimu",
+      "path": "Assets/Art/Sprites/Players/Reimu/Reimu_64x64_DraftSheet.png",
+      "size": 64,
+      "columns": 4,
+      "states": [
+        "Idle",
+        "MoveLeft",
+        "MoveRight",
+        "Cast",
+        "Hit",
+        "Defeated"
+      ],
+      "ppu": 64,
+      "fps": 8
+    },
+    {
+      "id": "Marisa",
+      "path": "Assets/Art/Sprites/Players/Marisa/Marisa_64x64_DraftSheet.png",
+      "size": 64,
+      "columns": 4,
+      "states": [
+        "Idle",
+        "MoveLeft",
+        "MoveRight",
+        "Cast",
+        "Hit",
+        "Defeated"
+      ],
+      "ppu": 64,
+      "fps": 8
+    },
+    {
+      "id": "Dengli",
+      "path": "Assets/Art/Sprites/Bosses/Dengli/Dengli_128x128_CandidateSheet.png",
+      "size": 128,
+      "columns": 4,
+      "states": [
+        "Idle",
+        "MoveLeft",
+        "MoveRight",
+        "Cast",
+        "Hit",
+        "Defeated"
+      ],
+      "ppu": 128,
+      "fps": 7.6923077
+    },
+    {
+      "id": "Qingyun",
+      "path": "Assets/Art/Sprites/Bosses/Qingyun/Qingyun_64x64_DraftSheet.png",
+      "size": 64,
+      "columns": 4,
+      "states": [
+        "Idle",
+        "MoveLeft",
+        "MoveRight",
+        "Cast",
+        "Hit",
+        "Defeated"
+      ],
+      "ppu": 64,
+      "fps": 8
+    },
+    {
+      "id": "Dailing",
+      "path": "Assets/Art/Sprites/Bosses/Dailing/Dailing_64x64_DraftSheet.png",
+      "size": 64,
+      "columns": 4,
+      "states": [
+        "Idle",
+        "MoveLeft",
+        "MoveRight",
+        "Cast",
+        "Hit",
+        "Defeated"
+      ],
+      "ppu": 64,
+      "fps": 8
+    },
+    {
+      "id": "Danxia",
+      "path": "Assets/Art/Sprites/Bosses/Danxia/Danxia_64x64_DraftSheet.png",
+      "size": 64,
+      "columns": 4,
+      "states": [
+        "Idle",
+        "MoveLeft",
+        "MoveRight",
+        "Cast",
+        "Hit",
+        "Defeated"
+      ],
+      "ppu": 64,
+      "fps": 8
+    },
+    {
+      "id": "Yunling",
+      "path": "Assets/Art/Sprites/Bosses/Yunling/Yunling_64x64_DraftSheet.png",
+      "size": 64,
+      "columns": 4,
+      "states": [
+        "Idle",
+        "MoveLeft",
+        "MoveRight",
+        "Cast",
+        "Hit",
+        "Defeated"
+      ],
+      "ppu": 64,
+      "fps": 8
+    },
+    {
+      "id": "Jinhua",
+      "path": "Assets/Art/Sprites/Bosses/Jinhua/Jinhua_64x64_DraftSheet.png",
+      "size": 64,
+      "columns": 4,
+      "states": [
+        "Idle",
+        "MoveLeft",
+        "MoveRight",
+        "Cast",
+        "Hit",
+        "Defeated"
+      ],
+      "ppu": 64,
+      "fps": 8
+    },
+    {
+      "id": "Yuchuan",
+      "path": "Assets/Art/Sprites/Bosses/Yuchuan/Yuchuan_64x64_DraftSheet.png",
+      "size": 64,
+      "columns": 4,
+      "states": [
+        "Idle",
+        "MoveLeft",
+        "MoveRight",
+        "Cast",
+        "Hit",
+        "Defeated"
+      ],
+      "ppu": 64,
+      "fps": 8
+    }
+  ],
+  "characters": [
+    {
+      "id": "Reimu",
+      "name": "博丽灵梦",
+      "portraitStatus": "独立AI半身正式候选",
+      "spriteStatus": "设定板单动作样本+轻微浮动草稿，非独立逐帧新绘",
+      "hitRadius": 0.055,
+      "hasFullExpressions": true
+    },
+    {
+      "id": "Marisa",
+      "name": "雾雨魔理沙",
+      "portraitStatus": "独立AI半身正式候选",
+      "spriteStatus": "设定板单动作样本+轻微浮动草稿，非独立逐帧新绘",
+      "hitRadius": 0.07,
+      "hasFullExpressions": true
+    },
+    {
+      "id": "Dengli",
+      "name": "灯璃",
+      "portraitStatus": "独立AI半身正式候选",
+      "spriteStatus": "真实GIF四帧候选；移动倾斜/其他状态复用",
+      "hitRadius": 0.43,
+      "hasFullExpressions": true
+    },
+    {
+      "id": "Qingyun",
+      "name": "青筠",
+      "portraitStatus": "设定板裁切草稿，待独立重绘",
+      "spriteStatus": "设定板单动作样本+轻微浮动草稿，非独立逐帧新绘",
+      "hitRadius": 0.43,
+      "hasFullExpressions": false
+    },
+    {
+      "id": "Dailing",
+      "name": "黛泠",
+      "portraitStatus": "设定板裁切草稿，待独立重绘",
+      "spriteStatus": "设定板单动作样本+轻微浮动草稿，非独立逐帧新绘",
+      "hitRadius": 0.43,
+      "hasFullExpressions": false
+    },
+    {
+      "id": "Danxia",
+      "name": "丹霞",
+      "portraitStatus": "设定板裁切草稿，待独立重绘",
+      "spriteStatus": "设定板单动作样本+轻微浮动草稿，非独立逐帧新绘",
+      "hitRadius": 0.43,
+      "hasFullExpressions": false
+    },
+    {
+      "id": "Yunling",
+      "name": "云翎",
+      "portraitStatus": "设定板裁切草稿，待独立重绘",
+      "spriteStatus": "设定板单动作样本+轻微浮动草稿，非独立逐帧新绘",
+      "hitRadius": 0.43,
+      "hasFullExpressions": false
+    },
+    {
+      "id": "Jinhua",
+      "name": "缙华",
+      "portraitStatus": "设定板裁切草稿，待独立重绘",
+      "spriteStatus": "设定板单动作样本+轻微浮动草稿，非独立逐帧新绘",
+      "hitRadius": 0.43,
+      "hasFullExpressions": false
+    },
+    {
+      "id": "Yuchuan",
+      "name": "渝川",
+      "portraitStatus": "设定板裁切草稿，待独立重绘",
+      "spriteStatus": "设定板单动作样本+轻微浮动草稿，非独立逐帧新绘",
+      "hitRadius": 0.43,
+      "hasFullExpressions": false
+    }
+  ]
+}

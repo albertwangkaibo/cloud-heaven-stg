@@ -1,0 +1,169 @@
+{
+  "characters": [
+    {
+      "id": "Qingjun",
+      "name": "青筠",
+      "role": "竹海妖怪",
+      "portrait": "Portraits/neutral.png",
+      "portrait_source_pixels": [
+        627,
+        627
+      ],
+      "portrait_status": "independently generated 4-expression portrait sheet",
+      "portrait_canvas": [
+        640,
+        768
+      ],
+      "expressions": [
+        "neutral",
+        "smug",
+        "surprised",
+        "angry"
+      ],
+      "sprite_sheet": "Animation/hover_4x1.png",
+      "gif": "Animation/Qingjun_hover.gif",
+      "cell_size": [
+        128,
+        128
+      ],
+      "frames": 4,
+      "frame_duration_ms": 140,
+      "animation_status": "four different generated poses cropped from concept artwork; aligned and assembled into GIF, not newly drawn isolated animation"
+    },
+    {
+      "id": "Dailing",
+      "name": "黛泠",
+      "role": "湖中镜妖",
+      "portrait": "Portraits/neutral.png",
+      "portrait_source_pixels": [
+        207,
+        255
+      ],
+      "portrait_status": "cropped and background-cleaned candidate, not a new high-resolution isolated illustration",
+      "portrait_canvas": [
+        640,
+        768
+      ],
+      "expressions": [
+        "neutral"
+      ],
+      "sprite_sheet": "Animation/hover_4x1.png",
+      "gif": "Animation/Dailing_hover.gif",
+      "cell_size": [
+        128,
+        128
+      ],
+      "frames": 4,
+      "frame_duration_ms": 140,
+      "animation_status": "four different generated poses cropped from concept artwork; aligned and assembled into GIF, not newly drawn isolated animation"
+    },
+    {
+      "id": "Danxia",
+      "name": "丹霞",
+      "role": "炼丹术士",
+      "portrait": "Portraits/neutral.png",
+      "portrait_source_pixels": [
+        205,
+        256
+      ],
+      "portrait_status": "cropped and background-cleaned candidate, not a new high-resolution isolated illustration",
+      "portrait_canvas": [
+        640,
+        768
+      ],
+      "expressions": [
+        "neutral"
+      ],
+      "sprite_sheet": "Animation/hover_4x1.png",
+      "gif": "Animation/Danxia_hover.gif",
+      "cell_size": [
+        128,
+        128
+      ],
+      "frames": 4,
+      "frame_duration_ms": 140,
+      "animation_status": "four different generated poses cropped from concept artwork; aligned and assembled into GIF, not newly drawn isolated animation"
+    },
+    {
+      "id": "Yunling",
+      "name": "云翎",
+      "role": "山风使者",
+      "portrait": "Portraits/neutral.png",
+      "portrait_source_pixels": [
+        221,
+        262
+      ],
+      "portrait_status": "cropped and background-cleaned candidate, not a new high-resolution isolated illustration",
+      "portrait_canvas": [
+        640,
+        768
+      ],
+      "expressions": [
+        "neutral"
+      ],
+      "sprite_sheet": "Animation/hover_4x1.png",
+      "gif": "Animation/Yunling_hover.gif",
+      "cell_size": [
+        128,
+        128
+      ],
+      "frames": 4,
+      "frame_duration_ms": 140,
+      "animation_status": "four different generated poses cropped from concept artwork; aligned and assembled into GIF, not newly drawn isolated animation"
+    },
+    {
+      "id": "Jinhua",
+      "name": "缙华",
+      "role": "九峰山神",
+      "portrait": "Portraits/neutral.png",
+      "portrait_source_pixels": [
+        217,
+        262
+      ],
+      "portrait_status": "cropped and background-cleaned candidate, not a new high-resolution isolated illustration",
+      "portrait_canvas": [
+        640,
+        768
+      ],
+      "expressions": [
+        "neutral"
+      ],
+      "sprite_sheet": "Animation/hover_4x1.png",
+      "gif": "Animation/Jinhua_hover.gif",
+      "cell_size": [
+        128,
+        128
+      ],
+      "frames": 4,
+      "frame_duration_ms": 140,
+      "animation_status": "four different generated poses cropped from concept artwork; aligned and assembled into GIF, not newly drawn isolated animation"
+    },
+    {
+      "id": "Yuchuan",
+      "name": "渝川",
+      "role": "嘉陵江水灵",
+      "portrait": "Portraits/neutral.png",
+      "portrait_source_pixels": [
+        211,
+        262
+      ],
+      "portrait_status": "cropped and background-cleaned candidate, not a new high-resolution isolated illustration",
+      "portrait_canvas": [
+        640,
+        768
+      ],
+      "expressions": [
+        "neutral"
+      ],
+      "sprite_sheet": "Animation/hover_4x1.png",
+      "gif": "Animation/Yuchuan_hover.gif",
+      "cell_size": [
+        128,
+        128
+      ],
+      "frames": 4,
+      "frame_duration_ms": 140,
+      "animation_status": "four different generated poses cropped from concept artwork; aligned and assembled into GIF, not newly drawn isolated animation"
+    }
+  ]
+}

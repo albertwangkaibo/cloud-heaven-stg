@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a2c615e6d9d3fc4691cfc39b0032c5b, type: 3}
+  m_Name: Extra_2
+  m_EditorClassIdentifier: 
+  pulseSpacing:
+  - 0.55
+  - 0.7
+  - 0.61
+  - 0.94
+  sections:
+  - name: "换座"
+    dodge: "按席位辨首发与翻牌扇的开口，末巡快针锁定后迅速换边。"
+    start: 0
+    emitters: 
+    exitRule: 0
+    moveAmplitude: 0.96
+    moveFrequency: 0.374
+    pulseStretch: 1
+  - name: "翻牌"
+    dodge: "按席位辨首发与翻牌扇的开口，末巡快针锁定后迅速换边。"
+    start: 2.69
+    emitters: 
+    exitRule: 0
+    moveAmplitude: 0.96
+    moveFrequency: 0.374
+    pulseStretch: 0.92
+  - name: "末巡"
+    dodge: "按席位辨首发与翻牌扇的开口，末巡快针锁定后迅速换边。"
+    start: 5.98
+    emitters: 
+    exitRule: 0
+    moveAmplitude: 0.96
+    moveFrequency: 0.374
+    pulseStretch: 0.86
+  emitters: []
+  maxShots: 220
+  maxThreatArea: 5

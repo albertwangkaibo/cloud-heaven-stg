@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a41e15856187a32498dde11b92810293, type: 3}
+  m_Name: Temple_0_B
+  m_EditorClassIdentifier: 
+  timeline: {fileID: 0}
+  theme: "\u5C1A\u672A\u51B7\u5374\u7684\u5343\u5E74\u7089\u706B / \u7F19\u4E91\u5BFA\u5916\u5C71\u5883"
+  image: "\u975E\u7B26 \xB7 \u4E09\u6627\u7089\u706B"
+  primaryType: Laser
+  secondaryType: SmallOrb
+  dodge: "\u4FDD\u6301\u4E0B\u534A\u573A\uFF0C\u89C2\u5BDF\u6709\u5E8F\u5F39\u5217/\u82B1\u74E3\u95F4\u9699\uFF0C\u5C0F\u5E45\u79FB\u4F4D\uFF1B\u4F11\u6B62\u671F\u6362\u4F4D"
+  expectedDifficulty: "Normal \u4E2D\u6BB5"
+  previousDifference: "\u5EFA\u7ACB\u89D2\u8272\u6838\u5FC3\u5F39\u578B"
+  secondaryDescription: "\u65E0\u53E0\u52A0\u526F\u653B\u51FB"
+  mechanism: 13
+  primaryColor: {r: 1, g: 0.82, b: 0.85, a: 1}
+  secondaryColor: {r: 0.7, g: 0.9, b: 1, a: 1}
+  levels:
+  - count: 1
+    aimedCount: 2
+    interval: 3.8
+    speed: 1.4025
+    spread: 54
+    gap: 2
+    warning: 1.6
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 5
+  - count: 1
+    aimedCount: 2
+    interval: 3.8
+    speed: 1.615
+    spread: 54
+    gap: 2
+    warning: 1.5
+    angularSpeed: 23
+    burstDelay: 1.6
+    burstCount: 6
+  - count: 1
+    aimedCount: 2
+    interval: 3.8
+    speed: 1.65
+    spread: 54
+    gap: 2
+    warning: 1.4
+    angularSpeed: 28
+    burstDelay: 1.6
+    burstCount: 7
+  - count: 1
+    aimedCount: 2
+    interval: 3.8
+    speed: 1.799
+    spread: 54
+    gap: 2
+    warning: 1.4
+    angularSpeed: 28
+    burstDelay: 1.6
+    burstCount: 7
+  cycle: 5.7
+  rest: 0
+  primaryEnabled: 1
+  secondaryEnabled: 1

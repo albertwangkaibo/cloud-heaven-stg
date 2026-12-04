@@ -1,0 +1,24 @@
+[
+  {
+    "id": "Satellite",
+    "file": "豚乙女 - 幻想のサテライト.mp3",
+    "path": "Assets/STG/Resources/STG/Audio/UserProvided/SatelliteUser.mp3",
+    "boss": "Dengli",
+    "sha256": "f1f407d9c5fb1280779fb715fa49b640e325aaaa88fb156996921476f64f3cc1",
+    "seconds": 231.236,
+    "frequency": 44100,
+    "channels": 2,
+    "license": "用户于2026-12-02明确确认已授权加入本游戏。未独立审阅授权文件。"
+  },
+  {
+    "id": "Iroha",
+    "file": "Senya - 色は匂へど散りぬるを (幻想万華鏡 春雪異変の章 OP主題歌).mp3",
+    "path": "Assets/STG/Resources/STG/Audio/UserProvided/IrohaUser.mp3",
+    "boss": "Yuchuan",
+    "sha256": "fd7ba2bb38d917dc8af90227a35a3db22d9546cfd5f50088cd94ade384096c53",
+    "seconds": 218.854,
+    "frequency": 44100,
+    "channels": 2,
+    "license": "用户于2026-12-02明确确认已授权加入本游戏。未独立审阅授权文件。"
+  }
+]

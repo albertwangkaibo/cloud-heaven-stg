@@ -1,0 +1,254 @@
+[
+  {
+    "id": "SmallOrb",
+    "source": "Void dancer — Danmaku.rar / Shot_01.png; Touhou fan guidelines + credit",
+    "sprite": {
+      "fileID": 21300000,
+      "guid": "5d643e28636f9f245b07a7fbc629b09f",
+      "type": 3
+    },
+    "visualSize": {
+      "x": 0.2,
+      "y": 0.24
+    },
+    "hitboxShape": 0,
+    "hitboxRadius": 0.045,
+    "halfLength": 0,
+    "rotationMode": 1,
+    "blendMode": "Alpha",
+    "animation": [],
+    "animationFPS": 8,
+    "movementBehavior": 0
+  },
+  {
+    "id": "MediumOrb",
+    "source": "Void dancer — Danmaku.rar / Shot_01.png; Touhou fan guidelines + credit",
+    "sprite": {
+      "fileID": 21300000,
+      "guid": "53641c616bd372545a9ad6f0d699c64c",
+      "type": 3
+    },
+    "visualSize": {
+      "x": 0.2,
+      "y": 0.24
+    },
+    "hitboxShape": 0,
+    "hitboxRadius": 0.045,
+    "halfLength": 0,
+    "rotationMode": 1,
+    "blendMode": "Alpha",
+    "animation": [],
+    "animationFPS": 8,
+    "movementBehavior": 0
+  },
+  {
+    "id": "LargeOrb",
+    "source": "Void dancer — Danmaku.rar / Shot_01.png; Touhou fan guidelines + credit",
+    "sprite": {
+      "fileID": 21300000,
+      "guid": "4d556ec5ce05ba546ae84631bf99346c",
+      "type": 3
+    },
+    "visualSize": {
+      "x": 0.58,
+      "y": 0.58
+    },
+    "hitboxShape": 0,
+    "hitboxRadius": 0.18,
+    "halfLength": 0,
+    "rotationMode": 1,
+    "blendMode": "Alpha",
+    "animation": [],
+    "animationFPS": 8,
+    "movementBehavior": 0
+  },
+  {
+    "id": "Rice",
+    "source": "Void dancer — Danmaku.rar / Shot_01.png; Touhou fan guidelines + credit",
+    "sprite": {
+      "fileID": 21300000,
+      "guid": "9267ccee76f908e4f8cdf02b0cd6e5ea",
+      "type": 3
+    },
+    "visualSize": {
+      "x": 0.2,
+      "y": 0.24
+    },
+    "hitboxShape": 1,
+    "hitboxRadius": 0.045,
+    "halfLength": 0.045,
+    "rotationMode": 1,
+    "blendMode": "Alpha",
+    "animation": [],
+    "animationFPS": 8,
+    "movementBehavior": 0
+  },
+  {
+    "id": "Scale",
+    "source": "Void dancer — Danmaku.rar / Shot_01.png; Touhou fan guidelines + credit",
+    "sprite": {
+      "fileID": 21300000,
+      "guid": "9f331b11ce9110343a253cd684f8e863",
+      "type": 3
+    },
+    "visualSize": {
+      "x": 0.2,
+      "y": 0.24
+    },
+    "hitboxShape": 0,
+    "hitboxRadius": 0.045,
+    "halfLength": 0,
+    "rotationMode": 1,
+    "blendMode": "Alpha",
+    "animation": [],
+    "animationFPS": 8,
+    "movementBehavior": 0
+  },
+  {
+    "id": "Needle",
+    "source": "Void dancer — Danmaku.rar / Shot_01.png; Touhou fan guidelines + credit",
+    "sprite": {
+      "fileID": 21300000,
+      "guid": "3024c4e140640a846b6711eee96a0ebf",
+      "type": 3
+    },
+    "visualSize": {
+      "x": 0.12,
+      "y": 0.36
+    },
+    "hitboxShape": 1,
+    "hitboxRadius": 0.027,
+    "halfLength": 0.045,
+    "rotationMode": 1,
+    "blendMode": "Alpha",
+    "animation": [],
+    "animationFPS": 8,
+    "movementBehavior": 0
+  },
+  {
+    "id": "Amulet",
+    "source": "Void dancer — Danmaku.rar / Shot_01.png; Touhou fan guidelines + credit",
+    "sprite": {
+      "fileID": 21300000,
+      "guid": "e74860b4ac5e06249871fe095612c0da",
+      "type": 3
+    },
+    "visualSize": {
+      "x": 0.2,
+      "y": 0.24
+    },
+    "hitboxShape": 1,
+    "hitboxRadius": 0.045,
+    "halfLength": 0.045,
+    "rotationMode": 1,
+    "blendMode": "Alpha",
+    "animation": [],
+    "animationFPS": 8,
+    "movementBehavior": 0
+  },
+  {
+    "id": "Star",
+    "source": "Void dancer — Danmaku.rar / Shot_01.png; Touhou fan guidelines + credit",
+    "sprite": {
+      "fileID": 21300000,
+      "guid": "445f811e8e466c547ad6b3a4ff277a27",
+      "type": 3
+    },
+    "visualSize": {
+      "x": 0.2,
+      "y": 0.24
+    },
+    "hitboxShape": 0,
+    "hitboxRadius": 0.045,
+    "halfLength": 0,
+    "rotationMode": 2,
+    "blendMode": "Alpha",
+    "animation": [],
+    "animationFPS": 8,
+    "movementBehavior": 0
+  },
+  {
+    "id": "Butterfly",
+    "source": "Void dancer — Danmaku.rar / Shot_01.png; Touhou fan guidelines + credit",
+    "sprite": {
+      "fileID": 21300000,
+      "guid": "1f815fbe308f7d5449e323b78d026b94",
+      "type": 3
+    },
+    "visualSize": {
+      "x": 0.32,
+      "y": 0.26
+    },
+    "hitboxShape": 0,
+    "hitboxRadius": 0.045,
+    "halfLength": 0,
+    "rotationMode": 1,
+    "blendMode": "Alpha",
+    "animation": [],
+    "animationFPS": 8,
+    "movementBehavior": 0
+  },
+  {
+    "id": "Flame",
+    "source": "Void dancer — Danmaku.rar / Shot_01.png; Touhou fan guidelines + credit",
+    "sprite": {
+      "fileID": 21300000,
+      "guid": "e8328dbeabee5d940bc4c1307f06b189",
+      "type": 3
+    },
+    "visualSize": {
+      "x": 0.21,
+      "y": 0.3
+    },
+    "hitboxShape": 0,
+    "hitboxRadius": 0.045,
+    "halfLength": 0,
+    "rotationMode": 1,
+    "blendMode": "Alpha",
+    "animation": [],
+    "animationFPS": 8,
+    "movementBehavior": 0
+  },
+  {
+    "id": "Ice",
+    "source": "Void dancer — Danmaku.rar / Shot_01.png; Touhou fan guidelines + credit",
+    "sprite": {
+      "fileID": 21300000,
+      "guid": "6248cf7bcd0d0584ba4afc0a159656a6",
+      "type": 3
+    },
+    "visualSize": {
+      "x": 0.2,
+      "y": 0.24
+    },
+    "hitboxShape": 1,
+    "hitboxRadius": 0.045,
+    "halfLength": 0.045,
+    "rotationMode": 1,
+    "blendMode": "Alpha",
+    "animation": [],
+    "animationFPS": 8,
+    "movementBehavior": 0
+  },
+  {
+    "id": "Laser",
+    "source": "Void dancer — Danmaku.rar / Shot_01.png; Touhou fan guidelines + credit",
+    "sprite": {
+      "fileID": 21300000,
+      "guid": "86df714e47e41b84e813a8ca4e3f71fe",
+      "type": 3
+    },
+    "visualSize": {
+      "x": 0.12,
+      "y": 2
+    },
+    "hitboxShape": 2,
+    "hitboxRadius": 0.05,
+    "halfLength": 0,
+    "rotationMode": 1,
+    "blendMode": "Alpha",
+    "animation": [],
+    "animationFPS": 8,
+    "movementBehavior": 0
+  }
+]

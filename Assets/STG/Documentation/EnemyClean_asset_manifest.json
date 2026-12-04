@@ -1,0 +1,72 @@
+[
+  {
+    "id": "BambooFairy",
+    "name": "竹叶妖精",
+    "source": "newly generated four-frame wingbeat animation",
+    "frames": 4,
+    "cell": [
+      96,
+      96
+    ],
+    "sheet": "BambooFairy/BambooFairy_4x1.png",
+    "gif": "BambooFairy/BambooFairy.gif",
+    "frame_duration_ms": 130,
+    "loop": true
+  },
+  {
+    "id": "LanternFairy",
+    "name": "灯火妖精",
+    "source": "palette variation of BambooFairy; shared wingbeat animation",
+    "frames": 4,
+    "cell": [
+      96,
+      96
+    ],
+    "sheet": "LanternFairy/LanternFairy_4x1.png",
+    "gif": "LanternFairy/LanternFairy.gif",
+    "frame_duration_ms": 130,
+    "loop": true
+  },
+  {
+    "id": "LakeFairy",
+    "name": "黛湖妖精",
+    "source": "palette variation of BambooFairy; shared wingbeat animation",
+    "frames": 4,
+    "cell": [
+      96,
+      96
+    ],
+    "sheet": "LakeFairy/LakeFairy_4x1.png",
+    "gif": "LakeFairy/LakeFairy.gif",
+    "frame_duration_ms": 130,
+    "loop": true
+  },
+  {
+    "id": "WindFairy",
+    "name": "山风妖精",
+    "source": "palette variation of BambooFairy; shared wingbeat animation",
+    "frames": 4,
+    "cell": [
+      96,
+      96
+    ],
+    "sheet": "WindFairy/WindFairy_4x1.png",
+    "gif": "WindFairy/WindFairy.gif",
+    "frame_duration_ms": 130,
+    "loop": true
+  },
+  {
+    "id": "Dengli",
+    "name": "灯璃",
+    "source": "newly generated four-frame hovering animation",
+    "frames": 4,
+    "cell": [
+      128,
+      128
+    ],
+    "sheet": "Dengli/Dengli_4x1.png",
+    "gif": "Dengli/Dengli.gif",
+    "frame_duration_ms": 120,
+    "loop": true
+  }
+]

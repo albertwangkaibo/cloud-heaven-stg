@@ -1,0 +1,243 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 392ca03a63fbdc242a1fe04c4425ced1, type: 3}
+  m_Name: Registry
+  m_EditorClassIdentifier: 
+  types:
+  - id: SmallOrb
+    source: "Void dancer \u2014 Danmaku.rar / Shot_01.png; Touhou fan guidelines
+      + credit"
+    sprite: {fileID: 21300000, guid: 5d643e28636f9f245b07a7fbc629b09f, type: 3}
+    visualSize: {x: 0.2, y: 0.24}
+    hitboxShape: 0
+    hitboxRadius: 0.045
+    halfLength: 0
+    rotationMode: 1
+    blendMode: Alpha
+    animation: []
+    animationFPS: 8
+    movementBehavior: 0
+  - id: MediumOrb
+    source: "Void dancer \u2014 Danmaku.rar / Shot_01.png; Touhou fan guidelines
+      + credit"
+    sprite: {fileID: 21300000, guid: 53641c616bd372545a9ad6f0d699c64c, type: 3}
+    visualSize: {x: 0.2, y: 0.24}
+    hitboxShape: 0
+    hitboxRadius: 0.045
+    halfLength: 0
+    rotationMode: 1
+    blendMode: Alpha
+    animation: []
+    animationFPS: 8
+    movementBehavior: 0
+  - id: LargeOrb
+    source: "Void dancer \u2014 Danmaku.rar / Shot_01.png; Touhou fan guidelines
+      + credit"
+    sprite: {fileID: 21300000, guid: 4d556ec5ce05ba546ae84631bf99346c, type: 3}
+    visualSize: {x: 0.58, y: 0.58}
+    hitboxShape: 0
+    hitboxRadius: 0.18
+    halfLength: 0
+    rotationMode: 1
+    blendMode: Alpha
+    animation: []
+    animationFPS: 8
+    movementBehavior: 0
+  - id: Rice
+    source: "Void dancer \u2014 Danmaku.rar / Shot_01.png; Touhou fan guidelines
+      + credit"
+    sprite: {fileID: 21300000, guid: 9267ccee76f908e4f8cdf02b0cd6e5ea, type: 3}
+    visualSize: {x: 0.2, y: 0.24}
+    hitboxShape: 1
+    hitboxRadius: 0.045
+    halfLength: 0.045
+    rotationMode: 1
+    blendMode: Alpha
+    animation: []
+    animationFPS: 8
+    movementBehavior: 0
+  - id: Scale
+    source: "Void dancer \u2014 Danmaku.rar / Shot_01.png; Touhou fan guidelines
+      + credit"
+    sprite: {fileID: 21300000, guid: 9f331b11ce9110343a253cd684f8e863, type: 3}
+    visualSize: {x: 0.2, y: 0.24}
+    hitboxShape: 0
+    hitboxRadius: 0.045
+    halfLength: 0
+    rotationMode: 1
+    blendMode: Alpha
+    animation: []
+    animationFPS: 8
+    movementBehavior: 0
+  - id: Needle
+    source: "Void dancer \u2014 Danmaku.rar / Shot_01.png; Touhou fan guidelines
+      + credit"
+    sprite: {fileID: 21300000, guid: 3024c4e140640a846b6711eee96a0ebf, type: 3}
+    visualSize: {x: 0.12, y: 0.36}
+    hitboxShape: 1
+    hitboxRadius: 0.027
+    halfLength: 0.045
+    rotationMode: 1
+    blendMode: Alpha
+    animation: []
+    animationFPS: 8
+    movementBehavior: 0
+  - id: Amulet
+    source: "Void dancer \u2014 Danmaku.rar / Shot_01.png; Touhou fan guidelines
+      + credit"
+    sprite: {fileID: 21300000, guid: e74860b4ac5e06249871fe095612c0da, type: 3}
+    visualSize: {x: 0.2, y: 0.24}
+    hitboxShape: 1
+    hitboxRadius: 0.045
+    halfLength: 0.045
+    rotationMode: 1
+    blendMode: Alpha
+    animation: []
+    animationFPS: 8
+    movementBehavior: 0
+  - id: Star
+    source: "Void dancer \u2014 Danmaku.rar / Shot_01.png; Touhou fan guidelines
+      + credit"
+    sprite: {fileID: 21300000, guid: 445f811e8e466c547ad6b3a4ff277a27, type: 3}
+    visualSize: {x: 0.2, y: 0.24}
+    hitboxShape: 0
+    hitboxRadius: 0.045
+    halfLength: 0
+    rotationMode: 2
+    blendMode: Alpha
+    animation: []
+    animationFPS: 8
+    movementBehavior: 0
+  - id: Butterfly
+    source: "Void dancer \u2014 Danmaku.rar / Shot_01.png; Touhou fan guidelines
+      + credit"
+    sprite: {fileID: 21300000, guid: 1f815fbe308f7d5449e323b78d026b94, type: 3}
+    visualSize: {x: 0.32, y: 0.26}
+    hitboxShape: 0
+    hitboxRadius: 0.045
+    halfLength: 0
+    rotationMode: 1
+    blendMode: Alpha
+    animation: []
+    animationFPS: 8
+    movementBehavior: 0
+  - id: Flame
+    source: "Void dancer \u2014 Danmaku.rar / Shot_01.png; Touhou fan guidelines
+      + credit"
+    sprite: {fileID: 21300000, guid: e8328dbeabee5d940bc4c1307f06b189, type: 3}
+    visualSize: {x: 0.21, y: 0.3}
+    hitboxShape: 0
+    hitboxRadius: 0.045
+    halfLength: 0
+    rotationMode: 1
+    blendMode: Alpha
+    animation: []
+    animationFPS: 8
+    movementBehavior: 0
+  - id: Ice
+    source: "Void dancer \u2014 Danmaku.rar / Shot_01.png; Touhou fan guidelines
+      + credit"
+    sprite: {fileID: 21300000, guid: 6248cf7bcd0d0584ba4afc0a159656a6, type: 3}
+    visualSize: {x: 0.2, y: 0.24}
+    hitboxShape: 1
+    hitboxRadius: 0.045
+    halfLength: 0.045
+    rotationMode: 1
+    blendMode: Alpha
+    animation: []
+    animationFPS: 8
+    movementBehavior: 0
+  - id: Laser
+    source: "Void dancer \u2014 Danmaku.rar / Shot_01.png; Touhou fan guidelines
+      + credit"
+    sprite: {fileID: 21300000, guid: 86df714e47e41b84e813a8ca4e3f71fe, type: 3}
+    visualSize: {x: 0.12, y: 2}
+    hitboxShape: 2
+    hitboxRadius: 0.05
+    halfLength: 0
+    rotationMode: 1
+    blendMode: Alpha
+    animation: []
+    animationFPS: 8
+    movementBehavior: 0
+  - id: BambooLeaf
+    source: "Cloud Heaven / OpenAI ImageGen, 2026-12-04"
+    sprite: {fileID: 21300000, guid: 6518f0400f5e4a4caee5ee826cc13a42, type: 3}
+    visualSize: {x: 0.17, y: 0.34}
+    hitboxShape: 1
+    hitboxRadius: 0.044
+    halfLength: 0.055
+    rotationMode: 1
+    blendMode: Alpha
+    animation: []
+    animationFPS: 8
+    movementBehavior: 0
+  - id: BambooBud
+    source: "Cloud Heaven / OpenAI ImageGen, 2026-12-04"
+    sprite: {fileID: 21300000, guid: 9f9a386b948c47b7b9742f1681836eec, type: 3}
+    visualSize: {x: 0.17, y: 0.24}
+    hitboxShape: 0
+    hitboxRadius: 0.045
+    halfLength: 0
+    rotationMode: 1
+    blendMode: Alpha
+    animation: []
+    animationFPS: 8
+    movementBehavior: 0
+  - id: BronzeCoin
+    source: "Cloud Heaven / OpenAI ImageGen 2026-12-04"
+    sprite: {fileID: 21300000, guid: aaa0be4bf6b84cb688361a51d44d8874, type: 3}
+    visualSize: {x: 0.19, y: 0.2}
+    hitboxShape: 0
+    hitboxRadius: 0.039
+    halfLength: 0
+    rotationMode: 2
+    blendMode: Alpha
+    animation: []
+    animationFPS: 8
+    movementBehavior: 0
+  - id: JadeArrow
+    source: "Cloud Heaven / OpenAI ImageGen 2026-12-04"
+    sprite: {fileID: 21300000, guid: 36812c86bd2246ae8a013fd3ecec48cb, type: 3}
+    visualSize: {x: 0.16, y: 0.25}
+    hitboxShape: 1
+    hitboxRadius: 0.029
+    halfLength: 0.05
+    rotationMode: 1
+    blendMode: Alpha
+    animation: []
+    animationFPS: 8
+    movementBehavior: 0
+  - id: DewDrop
+    source: "Cloud Heaven / OpenAI ImageGen 2026-12-04"
+    sprite: {fileID: 21300000, guid: 8bac2fc70ea942f7b4946a7255173d78, type: 3}
+    visualSize: {x: 0.17, y: 0.25}
+    hitboxShape: 1
+    hitboxRadius: 0.034
+    halfLength: 0.043
+    rotationMode: 1
+    blendMode: Alpha
+    animation: []
+    animationFPS: 8
+    movementBehavior: 0
+  - id: EmberSeed
+    source: "Cloud Heaven / OpenAI ImageGen 2026-12-04"
+    sprite: {fileID: 21300000, guid: af40d8d55b9c438391692a06785ae095, type: 3}
+    visualSize: {x: 0.22, y: 0.29}
+    hitboxShape: 0
+    hitboxRadius: 0.055
+    halfLength: 0
+    rotationMode: 1
+    blendMode: Alpha
+    animation: []
+    animationFPS: 8
+    movementBehavior: 0

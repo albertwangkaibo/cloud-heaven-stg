@@ -1,0 +1,1764 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8c77d7df10ff19458d8ead18b66c6b4, type: 3}
+  m_Name: ArtCatalog
+  m_EditorClassIdentifier: 
+  entries:
+  - key: Bullets/Rice_Red
+    sprite: {fileID: 21300000, guid: adf218c3d8d31774d91beca72a97c0ea, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Rice_Blue
+    sprite: {fileID: 21300000, guid: 32f61052315f3c2438c845cfdd0de2b6, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Rice_Green
+    sprite: {fileID: 21300000, guid: ae0abb838497acf4c9a7d03e86cae85c, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Rice_Gold
+    sprite: {fileID: 21300000, guid: f13b4fcb7ed75304db61c53aae043cbb, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Rice_Pink
+    sprite: {fileID: 21300000, guid: 4bc123ac8135d914884ea08b25168966, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Rice_Cyan
+    sprite: {fileID: 21300000, guid: 5df09e55a1ea64d479bcc8432483ec2d, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Needle_Red
+    sprite: {fileID: 21300000, guid: 7f02305b8ff277445bd4392b2fda16bf, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Needle_Blue
+    sprite: {fileID: 21300000, guid: 6f504da3a641fc846955be0cf8522c64, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Needle_Green
+    sprite: {fileID: 21300000, guid: 064ebf19c9d931e47be4ffdebaa434f5, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Needle_Gold
+    sprite: {fileID: 21300000, guid: d0886417fab25714cadeb9c795f5bfac, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Needle_Pink
+    sprite: {fileID: 21300000, guid: 326cf05758ddde0408cc942a5a3ee2ac, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Needle_Cyan
+    sprite: {fileID: 21300000, guid: 7a0316f8eeb79fb418358755f8954180, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Butterfly_Red
+    sprite: {fileID: 21300000, guid: 3db3889500a263b439c20c7fd070a281, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Butterfly_Blue
+    sprite: {fileID: 21300000, guid: 5781cad2dd6cc2146ae06d7b7204074b, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Butterfly_Green
+    sprite: {fileID: 21300000, guid: 9f3be45ca11f16a4189ea1e8d5c3c8a2, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Butterfly_Gold
+    sprite: {fileID: 21300000, guid: 2c6ae63cd576ce74e88860f0f269e93b, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Butterfly_Pink
+    sprite: {fileID: 21300000, guid: 99271ddca6d884d43b60b4b166436e9d, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Butterfly_Cyan
+    sprite: {fileID: 21300000, guid: 921d4678d07850a40a59e4be19fff4c2, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Star_Red
+    sprite: {fileID: 21300000, guid: 6d6fec96f9c311840b27f099cf3f79fd, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Star_Blue
+    sprite: {fileID: 21300000, guid: 093672f533dc18c4485b7a76d581895f, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Star_Green
+    sprite: {fileID: 21300000, guid: 8c1598e0e7a9f644a8ed81784bc56bfb, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Star_Gold
+    sprite: {fileID: 21300000, guid: f3b302c61efc2de43adba6f501f532bf, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Star_Pink
+    sprite: {fileID: 21300000, guid: 42ba6ac06d7effd4598f55a7b9d80088, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Star_Cyan
+    sprite: {fileID: 21300000, guid: fff02ce3072dd3c499ca63feb732d29b, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Drop_Red
+    sprite: {fileID: 21300000, guid: 38edd4c8e08baef4c9fc65e353c7abf2, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Drop_Blue
+    sprite: {fileID: 21300000, guid: e250b38ae84818742bf7ddaddb2beecf, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Drop_Green
+    sprite: {fileID: 21300000, guid: c8f72ed9d037c794da46e11fd83ba21e, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Drop_Gold
+    sprite: {fileID: 21300000, guid: 5df0b79acf60552459cf43e4a44ad083, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Drop_Pink
+    sprite: {fileID: 21300000, guid: 179828a0445e5594d88bbec1d4be8082, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Drop_Cyan
+    sprite: {fileID: 21300000, guid: 30cb3d12a8613f343bc63dc902de1186, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Amulet_Red
+    sprite: {fileID: 21300000, guid: 59b2df7efd36aea46b579b534da72679, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Amulet_Blue
+    sprite: {fileID: 21300000, guid: fe1bfee9439a2694891bade8131355bd, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Amulet_Green
+    sprite: {fileID: 21300000, guid: 7bcbe4e6c5647694e876d896c1bce612, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Amulet_Gold
+    sprite: {fileID: 21300000, guid: 27fb53bc07ec4e14eb61f4058b383416, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Amulet_Pink
+    sprite: {fileID: 21300000, guid: eae6938e993d3c9478b237a808baec8f, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Amulet_Cyan
+    sprite: {fileID: 21300000, guid: ad604867b3bad9242aba139721d7ee27, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Knife_Red
+    sprite: {fileID: 21300000, guid: b8f3772eee7acc344ae3e4cb8519b5bb, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Knife_Blue
+    sprite: {fileID: 21300000, guid: 450b69cd2f3f5544381c2089614cb4de, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Knife_Green
+    sprite: {fileID: 21300000, guid: 9dba72f33ecc8e54f98b0dcc55d8a390, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Knife_Gold
+    sprite: {fileID: 21300000, guid: 3d6f03d2a1c71ed49b35dd9af0ce1b86, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Knife_Pink
+    sprite: {fileID: 21300000, guid: 2da55ba97e38e364c987eb13b1bf58a7, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Knife_Cyan
+    sprite: {fileID: 21300000, guid: a84a5601ecebda847879092464002839, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/LargeOrb_Red
+    sprite: {fileID: 21300000, guid: 90d5099478a4602498ccb00b84a22fe1, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/LargeOrb_Blue
+    sprite: {fileID: 21300000, guid: 01b35d61a09d23c40906805cd28e5a6c, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/LargeOrb_Green
+    sprite: {fileID: 21300000, guid: 591bac281fa3a2d4aae887fa642a7991, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/LargeOrb_Gold
+    sprite: {fileID: 21300000, guid: 822fb38e17bdc3346bd0374fb70688cf, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/LargeOrb_Pink
+    sprite: {fileID: 21300000, guid: 2347c1e169d4c5c46bea6035cecb963e, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/LargeOrb_Cyan
+    sprite: {fileID: 21300000, guid: 5fb26e2d183895d499ff624619d6f02b, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/SmallOrb_Red
+    sprite: {fileID: 21300000, guid: 66cc84e7e14c6914286dd3f67797ebcd, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/SmallOrb_Blue
+    sprite: {fileID: 21300000, guid: 892111d1a7958a84e91035df2fad5c9f, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/SmallOrb_Green
+    sprite: {fileID: 21300000, guid: 2fecd48a70380a94a978da03f77e08cb, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/SmallOrb_Gold
+    sprite: {fileID: 21300000, guid: 7c223ab3dd8b8e44d83b4c9dc13ea8fa, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/SmallOrb_Pink
+    sprite: {fileID: 21300000, guid: 934f1498d0de2b1418100cb6aa466924, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/SmallOrb_Cyan
+    sprite: {fileID: 21300000, guid: e0a6b94b22e3c9c4cabc46f68ac20ad3, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Ring_Red
+    sprite: {fileID: 21300000, guid: 288d0212a36ae014b995a0ed94f196e1, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Ring_Blue
+    sprite: {fileID: 21300000, guid: 5fec81511e6374d4ab557c3e675aef86, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Ring_Green
+    sprite: {fileID: 21300000, guid: 254cbffe3a6d59b42a8182d99ff86710, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Ring_Gold
+    sprite: {fileID: 21300000, guid: 168715331c3d4d740940cde560f48a55, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Ring_Pink
+    sprite: {fileID: 21300000, guid: 02530b26013ad96478a3df261493cfbe, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/Ring_Cyan
+    sprite: {fileID: 21300000, guid: 9d209632fbed6cf48823facd0489a916, type: 3}
+    source: Ryann Thierry / MKII Shot Sheet
+  - key: Bullets/RiceRed
+    sprite: {fileID: 21300000, guid: adf218c3d8d31774d91beca72a97c0ea, type: 3}
+    source: Ryann Thierry / MKII
+  - key: Bullets/RiceCyan
+    sprite: {fileID: 21300000, guid: 5df09e55a1ea64d479bcc8432483ec2d, type: 3}
+    source: Ryann Thierry / MKII
+  - key: Bullets/RoundGold
+    sprite: {fileID: 21300000, guid: 7c223ab3dd8b8e44d83b4c9dc13ea8fa, type: 3}
+    source: Ryann Thierry / MKII
+  - key: Bullets/StarPink
+    sprite: {fileID: 21300000, guid: 42ba6ac06d7effd4598f55a7b9d80088, type: 3}
+    source: Ryann Thierry / MKII
+  - key: Bullets/Amulet
+    sprite: {fileID: 21300000, guid: 59b2df7efd36aea46b579b534da72679, type: 3}
+    source: Ryann Thierry / MKII
+  - key: Bullets/Laser
+    sprite: {fileID: 21300000, guid: f30acf69bc84b404b8e3513033555da1, type: 3}
+    source: Void dancer
+  - key: Portraits/Daiyousei
+    sprite: {fileID: 21300000, guid: 9548803ba499bb3408d0123863ffd513, type: 3}
+    source: Ryogo / p-lux.net
+  - key: Characters/Daiyousei_Portrait
+    sprite: {fileID: 21300000, guid: 9548803ba499bb3408d0123863ffd513, type: 3}
+    source: Ryogo / p-lux.net
+  - key: Characters/Reimu_Idle0
+    sprite: {fileID: 21300000, guid: ba468cf27fe835b41bbcc4ade2ac1c16, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Idle1
+    sprite: {fileID: 21300000, guid: d9a91d0faddd3924f8398a769e65cec6, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Down_Idle0
+    sprite: {fileID: 21300000, guid: 6900ba69583582e47a901dff1068ea85, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Down_Idle1
+    sprite: {fileID: 21300000, guid: a5e5ff46aab37af49ba681d121972b96, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Left_Idle0
+    sprite: {fileID: 21300000, guid: 134926d6b1397e64781656622db9714c, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Left_Idle1
+    sprite: {fileID: 21300000, guid: 4c63e737cefc0ca40a66517049d50180, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Right_Idle0
+    sprite: {fileID: 21300000, guid: baa8a02f4eecb544887c898ddd90b5df, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Right_Idle1
+    sprite: {fileID: 21300000, guid: f476b6b29aa26d649a4a7b96e9ca5c59, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Walk0
+    sprite: {fileID: 21300000, guid: 8a3a8be3447d7704dbf8c5a33ed8d702, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Walk1
+    sprite: {fileID: 21300000, guid: 8e83ad339caaa074e8223035868ba5e9, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Walk2
+    sprite: {fileID: 21300000, guid: 3c1558cd7b568a24a9860fc92de81922, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Walk3
+    sprite: {fileID: 21300000, guid: 13af1dea4ae1ac94b9f82f7df43508e4, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Down_Walk0
+    sprite: {fileID: 21300000, guid: cc8790d5565b4794badd29b6270a6204, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Down_Walk1
+    sprite: {fileID: 21300000, guid: 580bf2c5ad08a574cb691eaf07e70f6b, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Down_Walk2
+    sprite: {fileID: 21300000, guid: 21475a432435e904ba542ce8fa46a624, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Down_Walk3
+    sprite: {fileID: 21300000, guid: 1e4ca56475cecfa47975bb137218fea9, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Left_Walk0
+    sprite: {fileID: 21300000, guid: 7ba5d09c7f2c38949a13c0cda36ac97a, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Left_Walk1
+    sprite: {fileID: 21300000, guid: 02672d13549caaf4bb94173d417eb3e9, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Left_Walk2
+    sprite: {fileID: 21300000, guid: 711a83d11baedf142a7022bff3f9df8e, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Left_Walk3
+    sprite: {fileID: 21300000, guid: 96a3491dd5b6bd04099fb4c410c3aa9a, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Right_Walk0
+    sprite: {fileID: 21300000, guid: 9113c74be832e9045a21f44d7a4019fb, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Right_Walk1
+    sprite: {fileID: 21300000, guid: 3446206a54ba1244196ea31f97e76063, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Right_Walk2
+    sprite: {fileID: 21300000, guid: ee50840ec0562714e9b7e12d0821169e, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Right_Walk3
+    sprite: {fileID: 21300000, guid: de69077cf98d09148878dfaced85f3c5, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Attack0
+    sprite: {fileID: 21300000, guid: dc775f361923f064c9d092646b8653b3, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Attack1
+    sprite: {fileID: 21300000, guid: 959d92ce2bb7e4146a0b85cbc89d07ba, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Attack2
+    sprite: {fileID: 21300000, guid: 2a73ebfcfc05562478e7c51a3f1617f7, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Attack3
+    sprite: {fileID: 21300000, guid: 21998c15b58b5514cbc8c2f887aafc14, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Down_Attack0
+    sprite: {fileID: 21300000, guid: 33646c89db963674b903e328077d3982, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Down_Attack1
+    sprite: {fileID: 21300000, guid: da026c9cb6278dd4299b8511bb655a9c, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Down_Attack2
+    sprite: {fileID: 21300000, guid: 41bec28437a6c50468be64cc7f5f1653, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Down_Attack3
+    sprite: {fileID: 21300000, guid: c7980867b8f5f094ebcf2dc1b05c148b, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Left_Attack0
+    sprite: {fileID: 21300000, guid: 1cedb90fea5f6e34fbea6106a69ada48, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Left_Attack1
+    sprite: {fileID: 21300000, guid: 44d3a892a48b32940b678de6b9ea269c, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Left_Attack2
+    sprite: {fileID: 21300000, guid: cacec89c0cffe72499c72ee27c81a29a, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Left_Attack3
+    sprite: {fileID: 21300000, guid: bfb3578b2dd94eb429bb4a90b073cc57, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Right_Attack0
+    sprite: {fileID: 21300000, guid: 3c73082fe295e1741b1cce3ae31a6423, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Right_Attack1
+    sprite: {fileID: 21300000, guid: dadb7b6f8d467a64cb33d96120d315e5, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Right_Attack2
+    sprite: {fileID: 21300000, guid: 37949f8cc84781b4a9a2a41bb29b2b24, type: 3}
+    source: code farmer
+  - key: Characters/Reimu_Right_Attack3
+    sprite: {fileID: 21300000, guid: 2d77e98c4c7887a48a60f7bfae04fe46, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Idle0
+    sprite: {fileID: 21300000, guid: d48f7419271c26e47aa5e3a2307e9f6b, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Idle1
+    sprite: {fileID: 21300000, guid: 9e75a65758f2e90419c949146fe3d481, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Down_Idle0
+    sprite: {fileID: 21300000, guid: 878586c76df53c84dbe90178dd389069, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Down_Idle1
+    sprite: {fileID: 21300000, guid: 90c87a3b19f4df342854a0f1d20e6993, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Left_Idle0
+    sprite: {fileID: 21300000, guid: fcdd24086054baf45bbc62d33ad572c9, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Left_Idle1
+    sprite: {fileID: 21300000, guid: 96b8a4ed84478fe439c6792daf8c659d, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Right_Idle0
+    sprite: {fileID: 21300000, guid: c81fcda985fbc3641af01ea6aeda3374, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Right_Idle1
+    sprite: {fileID: 21300000, guid: 03a8fb0dc4b5a064084086b3803f7f45, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Walk0
+    sprite: {fileID: 21300000, guid: cdfed75e4ce95f64eae97f67431f64c4, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Walk1
+    sprite: {fileID: 21300000, guid: f8cbb326cc9abd3449c168e90bb4aebd, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Walk2
+    sprite: {fileID: 21300000, guid: d7fde29aaca953e42a8745ad4c0e61ac, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Walk3
+    sprite: {fileID: 21300000, guid: 3c7352f73b3240544aca1dfdd8017ea2, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Down_Walk0
+    sprite: {fileID: 21300000, guid: 24bc65ae63408d8468788257de300452, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Down_Walk1
+    sprite: {fileID: 21300000, guid: b408dfd746a2646449879f50f955c69a, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Down_Walk2
+    sprite: {fileID: 21300000, guid: 0c7079c33046d84488f431fd7d71ba0b, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Down_Walk3
+    sprite: {fileID: 21300000, guid: 7d2b0a75a550f67488710cc97073c3e8, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Left_Walk0
+    sprite: {fileID: 21300000, guid: b80dd3cf2c06482488e510bc2985a0bd, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Left_Walk1
+    sprite: {fileID: 21300000, guid: fa139ddce4f3b0e4c8c83e352c97379c, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Left_Walk2
+    sprite: {fileID: 21300000, guid: 8bc90115552cb7f4fa5e3d29ead5183f, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Left_Walk3
+    sprite: {fileID: 21300000, guid: 3636e5605ed99c4459fdace5cb86a828, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Right_Walk0
+    sprite: {fileID: 21300000, guid: f60c8f844f9867a45b1fffb6995629b4, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Right_Walk1
+    sprite: {fileID: 21300000, guid: e25878c2fc3be574b8baf176c52c1489, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Right_Walk2
+    sprite: {fileID: 21300000, guid: a2adeb3d731354f4c8dca9b5b4d2baba, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Right_Walk3
+    sprite: {fileID: 21300000, guid: 33ebbbb450ae31d4dbb95d7db65a2d97, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Attack0
+    sprite: {fileID: 21300000, guid: c57b827fa8b4a974f88e13bf7694eec5, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Attack1
+    sprite: {fileID: 21300000, guid: aa23d5609b0fd144e96bf484fdd81534, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Attack2
+    sprite: {fileID: 21300000, guid: d1169811a600efa40b05152d7b7f572f, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Attack3
+    sprite: {fileID: 21300000, guid: d033c5c7aa9511049a983e5cf21e8e5a, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Down_Attack0
+    sprite: {fileID: 21300000, guid: ebf04caada3c247409a18a2dd1464902, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Down_Attack1
+    sprite: {fileID: 21300000, guid: ecb1dc95d36a9db49b6be3890ae49781, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Down_Attack2
+    sprite: {fileID: 21300000, guid: 0944012cc9f97974ea16a36f3471a0db, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Down_Attack3
+    sprite: {fileID: 21300000, guid: 187d8d0386b0663408627ff0455dd2f5, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Left_Attack0
+    sprite: {fileID: 21300000, guid: d1924be9036ce794a95c6a5845b416a8, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Left_Attack1
+    sprite: {fileID: 21300000, guid: 16445e853133c6d47bd8625eef0cfa66, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Left_Attack2
+    sprite: {fileID: 21300000, guid: f7b8179e45f9dbb44af9bde5cf231b3f, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Left_Attack3
+    sprite: {fileID: 21300000, guid: 99995e887d3e8f14198cf9d00b5ac7b9, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Right_Attack0
+    sprite: {fileID: 21300000, guid: 1c23a27c287d6bd46960ebd40d45dd13, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Right_Attack1
+    sprite: {fileID: 21300000, guid: ec492f8f3cf0f964681ff0725fddba90, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Right_Attack2
+    sprite: {fileID: 21300000, guid: a31f7f390f7c20843a4bf4058888147e, type: 3}
+    source: code farmer
+  - key: Characters/Marisa_Right_Attack3
+    sprite: {fileID: 21300000, guid: 6c53790643c49de43b8702ec5c9cf8d2, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Idle0
+    sprite: {fileID: 21300000, guid: 70449bb921e8b75408e6cce123f3d0b7, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Idle1
+    sprite: {fileID: 21300000, guid: f796d3500a6f99244a63298b06cb088c, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Down_Idle0
+    sprite: {fileID: 21300000, guid: b0542fd3a25560f4287a31fa6b0c08f3, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Down_Idle1
+    sprite: {fileID: 21300000, guid: 5f909f1fd063b1f40b508180b7ed9311, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Left_Idle0
+    sprite: {fileID: 21300000, guid: 94a8d0df94ead1c43a40b65c9e309e72, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Left_Idle1
+    sprite: {fileID: 21300000, guid: fa16d1c56e70c4d47b6a8043bd23ccd6, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Right_Idle0
+    sprite: {fileID: 21300000, guid: 4b994687950fe0d498c30aadc06cc4d0, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Right_Idle1
+    sprite: {fileID: 21300000, guid: 4efe527b2cc68774eb363fb14e55f31a, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Walk0
+    sprite: {fileID: 21300000, guid: ca1d6184312cf754bb678e5edcdf46e3, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Walk1
+    sprite: {fileID: 21300000, guid: 2eadd7bcc8dfb4c4b8741b7f2f602143, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Walk2
+    sprite: {fileID: 21300000, guid: f7a8738a949c1b340977f4493032229e, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Walk3
+    sprite: {fileID: 21300000, guid: 5e9a568c7d8f7ea448bda8abdd776fc9, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Down_Walk0
+    sprite: {fileID: 21300000, guid: 54d30327937a7f14f895765f48416033, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Down_Walk1
+    sprite: {fileID: 21300000, guid: 3f9bfd2410b08c140ad95159a50d90f7, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Down_Walk2
+    sprite: {fileID: 21300000, guid: 9d531c7375f0233488ebf37df6c25ddb, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Down_Walk3
+    sprite: {fileID: 21300000, guid: b1cd0cf781788cd47983d4d0d0ceb7a4, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Left_Walk0
+    sprite: {fileID: 21300000, guid: 4d98e3884e6e5ed4da80fbd3ec4e470b, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Left_Walk1
+    sprite: {fileID: 21300000, guid: bbb2eb377228c194ebb7ff6aeff59a09, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Left_Walk2
+    sprite: {fileID: 21300000, guid: 11c573d76da812645aafe7effb9a8c22, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Left_Walk3
+    sprite: {fileID: 21300000, guid: e15e41a1517e7244a813759657f2e1b3, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Right_Walk0
+    sprite: {fileID: 21300000, guid: 7952f66cc36e09046ae74ed390e4d238, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Right_Walk1
+    sprite: {fileID: 21300000, guid: 44e2c03e0b1c8cd4bb7af3dbbc28ebb3, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Right_Walk2
+    sprite: {fileID: 21300000, guid: 0cdb24860bb7bd445b9a0f79e0c96cce, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Right_Walk3
+    sprite: {fileID: 21300000, guid: fe381b42cae424e48875b09f0ad3e5a1, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Attack0
+    sprite: {fileID: 21300000, guid: 450fc28964735864890c712be977107a, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Attack1
+    sprite: {fileID: 21300000, guid: 4e28eb9da9409704281f8dc1685b23d6, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Attack2
+    sprite: {fileID: 21300000, guid: 2808c8879457f0f47968eb8b9fe97016, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Attack3
+    sprite: {fileID: 21300000, guid: a853f6c29ab51fd42b98af827b99374c, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Down_Attack0
+    sprite: {fileID: 21300000, guid: 490fb3768d4f26c47b51a4d1bb9bba29, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Down_Attack1
+    sprite: {fileID: 21300000, guid: 48ad0dc4ec2e3c743a86624392974546, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Down_Attack2
+    sprite: {fileID: 21300000, guid: 24b18dd6ab5290d44ab02eceab86b059, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Down_Attack3
+    sprite: {fileID: 21300000, guid: af96e37c68c30ad4cb09fa2afcfc7fb1, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Left_Attack0
+    sprite: {fileID: 21300000, guid: 62ad609a439b35b4e9aec40bfdcc202c, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Left_Attack1
+    sprite: {fileID: 21300000, guid: a24ed5fdab65dbb4badbb28326602f4d, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Left_Attack2
+    sprite: {fileID: 21300000, guid: c2571701e81bb984da441724386727f4, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Left_Attack3
+    sprite: {fileID: 21300000, guid: 440ae661a5ced5d43bbf2cbdf46822dc, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Right_Attack0
+    sprite: {fileID: 21300000, guid: 2c0e0b6d2eccde242bb2f6289a019374, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Right_Attack1
+    sprite: {fileID: 21300000, guid: b53ab8ef7990b9645aa00cce1fed4c99, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Right_Attack2
+    sprite: {fileID: 21300000, guid: 2b90226ba75810743a8d99b75ec9ce1d, type: 3}
+    source: code farmer
+  - key: Characters/Fairy_Right_Attack3
+    sprite: {fileID: 21300000, guid: 5d9fbde8e3b5b6842bd69fd8c9310bce, type: 3}
+    source: code farmer
+  - key: Items/Power
+    sprite: {fileID: 21300000, guid: 56f981f47a73c5543bf457ca2f3bce3d, type: 3}
+    source: Void dancer
+  - key: Items/Point
+    sprite: {fileID: 21300000, guid: c196251ce3dc13f4b8a5b6fc10abf9a0, type: 3}
+    source: Void dancer
+  - key: Items/Bomb
+    sprite: {fileID: 21300000, guid: 5d45587aaff65ba4f933ddd82d2b64d1, type: 3}
+    source: Void dancer
+  - key: Items/Life
+    sprite: {fileID: 21300000, guid: 304648040fe3ff447998e25117a18960, type: 3}
+    source: Void dancer
+  - key: Backgrounds/Bamboo
+    sprite: {fileID: 21300000, guid: ede299a029657294197de7ba93673296, type: 3}
+    source: MOMONGA / karsiori credited composite
+  - key: Backgrounds/Lake
+    sprite: {fileID: 21300000, guid: 92e86e9d74f051e49ac35b75ad1dc205, type: 3}
+    source: MOMONGA / karsiori credited composite
+  - key: Backgrounds/Peaks
+    sprite: {fileID: 21300000, guid: c564d4972fe10b24892a2ee00e053a2d, type: 3}
+    source: MOMONGA / karsiori credited composite
+  - key: Backgrounds/Title
+    sprite: {fileID: 21300000, guid: 677277141c4501246b0130ca8cecc7bb, type: 3}
+    source: MOMONGA / karsiori credited composite
+  - key: UI/Button
+    sprite: {fileID: 21300000, guid: 31a1f4d29793b0f40b27db166bffc9d6, type: 3}
+    source: Existing project pixel UI
+  - key: UI/Card
+    sprite: {fileID: 21300000, guid: af5634ba217874c449880d60277a30e9, type: 3}
+    source: Existing project pixel UI
+  - key: UI/Panel
+    sprite: {fileID: 21300000, guid: 5f1b5445474eca344b05cb4aa9e25bbb, type: 3}
+    source: Existing project pixel UI
+  - key: Effects/MagicCircle
+    sprite: {fileID: 21300000, guid: ab048c2e8ea9d0943a2f40e201b916b5, type: 3}
+    source: Void dancer
+  - key: Items/BombRing
+    sprite: {fileID: 21300000, guid: ab048c2e8ea9d0943a2f40e201b916b5, type: 3}
+    source: Void dancer
+  - key: Portraits/Reimu_cutin
+    sprite: {fileID: 21300000, guid: 39d22df8d0746744d9aeda0d1428e080, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u751F\u6210\u56FE\u7247\uFF1B2026-12-01\uFF1B\u88C1\u5207\u3001\u900F\u660E\u53BB\u5E95\u53CA\u59FF\u6001\u53D8\u6362"
+  - key: Portraits/Marisa_cutin
+    sprite: {fileID: 21300000, guid: e9d4d2282da4283408660a5345e7bda9, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u751F\u6210\u56FE\u7247\uFF1B2026-12-01\uFF1B\u88C1\u5207\u3001\u900F\u660E\u53BB\u5E95\u53CA\u59FF\u6001\u53D8\u6362"
+  - key: Portraits/Qingyun_cutin
+    sprite: {fileID: 21300000, guid: b9c53efa0a1617f40b30c54d31654072, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u751F\u6210\u56FE\u7247\uFF1B2026-12-01\uFF1B\u88C1\u5207\u3001\u900F\u660E\u53BB\u5E95\u53CA\u59FF\u6001\u53D8\u6362"
+  - key: Portraits/Dengli_smug
+    sprite: {fileID: 21300000, guid: 61d79ff515a737944a28ef4156f2af54, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u751F\u6210\u56FE\u7247\uFF1B2026-12-01\uFF1B\u88C1\u5207\u3001\u900F\u660E\u53BB\u5E95\u53CA\u59FF\u6001\u53D8\u6362"
+  - key: Portraits/Dengli_angry
+    sprite: {fileID: 21300000, guid: 9339896fa5c784a45aa5dc5a4fa51d27, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u751F\u6210\u56FE\u7247\uFF1B2026-12-01\uFF1B\u88C1\u5207\u3001\u900F\u660E\u53BB\u5E95\u53CA\u59FF\u6001\u53D8\u6362"
+  - key: Expressions/Reimu_defeated
+    sprite: {fileID: 21300000, guid: 54602cbf5f24b9d4aa76b389a5372214, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u751F\u6210\u56FE\u7247\uFF1B2026-12-01\uFF1B\u88C1\u5207\u3001\u900F\u660E\u53BB\u5E95\u53CA\u59FF\u6001\u53D8\u6362"
+  - key: Expressions/Marisa_defeated
+    sprite: {fileID: 21300000, guid: 0db761325741bb844b071c1399d4944e, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u751F\u6210\u56FE\u7247\uFF1B2026-12-01\uFF1B\u88C1\u5207\u3001\u900F\u660E\u53BB\u5E95\u53CA\u59FF\u6001\u53D8\u6362"
+  - key: Expressions/Qingyun_smug
+    sprite: {fileID: 21300000, guid: 4b527a671f2219141b91032130fefee9, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u751F\u6210\u56FE\u7247\uFF1B2026-12-01\uFF1B\u88C1\u5207\u3001\u900F\u660E\u53BB\u5E95\u53CA\u59FF\u6001\u53D8\u6362"
+  - key: Flight/LanternFairy_Idle0
+    sprite: {fileID: 21300000, guid: ba873582a05e8e541b936da74d068077, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u751F\u6210\u56FE\u7247\uFF1B2026-12-01\uFF1B\u88C1\u5207\u3001\u900F\u660E\u53BB\u5E95\u53CA\u59FF\u6001\u53D8\u6362"
+  - key: Flight/LanternFairy_Idle1
+    sprite: {fileID: 21300000, guid: bfcc055a2568f37449d349c619fe69e4, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u751F\u6210\u56FE\u7247\uFF1B2026-12-01\uFF1B\u88C1\u5207\u3001\u900F\u660E\u53BB\u5E95\u53CA\u59FF\u6001\u53D8\u6362"
+  - key: Flight/LanternFairy_Idle2
+    sprite: {fileID: 21300000, guid: 5f348bc1b807728449ad85fdb711e826, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u751F\u6210\u56FE\u7247\uFF1B2026-12-01\uFF1B\u88C1\u5207\u3001\u900F\u660E\u53BB\u5E95\u53CA\u59FF\u6001\u53D8\u6362"
+  - key: Flight/LanternFairy_Idle3
+    sprite: {fileID: 21300000, guid: 6775cf491bbebeb40ba6c8bc33c07c3e, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u751F\u6210\u56FE\u7247\uFF1B2026-12-01\uFF1B\u88C1\u5207\u3001\u900F\u660E\u53BB\u5E95\u53CA\u59FF\u6001\u53D8\u6362"
+  - key: Portraits/Marisa_neutral
+    sprite: {fileID: 21300000, guid: a798756505224024c8b365be71de5234, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Portraits/Marisa_happy
+    sprite: {fileID: 21300000, guid: 85fb834fa6fdab64a97e8a3f5ee2870b, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Portraits/Marisa_surprised
+    sprite: {fileID: 21300000, guid: 8357d0a14e575224ea0e794425bd294c, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Portraits/Dengli_neutral
+    sprite: {fileID: 21300000, guid: c457ed2674ba96644a1ebb6c86828487, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Portraits/Dengli_happy
+    sprite: {fileID: 21300000, guid: d6ff3f861e78593449d4382742a49cb8, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Portraits/Dengli_surprised
+    sprite: {fileID: 21300000, guid: 2bf6dd7d3bc3f6e49b2b8555df0f5397, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Portraits/Reimu_neutral
+    sprite: {fileID: 21300000, guid: 2f99244ac5e0b7141be391678f57d81b, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Portraits/Reimu_happy
+    sprite: {fileID: 21300000, guid: 3a04cd5b4658a534b826e464089afcd9, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Portraits/Reimu_surprised
+    sprite: {fileID: 21300000, guid: 63776bd78057085478935a7f855986c1, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Portraits/Reimu_angry
+    sprite: {fileID: 21300000, guid: 779c737f955ae204887026d9680cdb59, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Reimu_neutral
+    sprite: {fileID: 21300000, guid: 7b001c9b50d28f44eb7526cd2d6553e1, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Reimu_happy
+    sprite: {fileID: 21300000, guid: d777f4af0712c434e954dbd9d207e0b7, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Reimu_happy2
+    sprite: {fileID: 21300000, guid: 61e60dfe4f0847f46b8467203e98a047, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Reimu_surprised
+    sprite: {fileID: 21300000, guid: fb5a37efec6c4d14093471247644a411, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Reimu_angry
+    sprite: {fileID: 21300000, guid: 71aecc21137d6a848ada599d8767299a, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Reimu_smug
+    sprite: {fileID: 21300000, guid: d24f318d97e1f4d41bc734e07db6d6f9, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Marisa_neutral
+    sprite: {fileID: 21300000, guid: d8741f76c29bf5a4994c174d204a5160, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Marisa_happy
+    sprite: {fileID: 21300000, guid: dc536e8e0177a5f479207dda1319e272, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Marisa_happy2
+    sprite: {fileID: 21300000, guid: c5c271220e48c2047b2380cef0ddcefd, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Marisa_surprised
+    sprite: {fileID: 21300000, guid: f60356db2db2c6047b0e27b997b7db11, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Marisa_angry
+    sprite: {fileID: 21300000, guid: a7ddc0d0fc3a8ba428af30530c416922, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Marisa_smug
+    sprite: {fileID: 21300000, guid: fa0d700852a684c45ab72151e8d72ece, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Dengli_neutral
+    sprite: {fileID: 21300000, guid: 717823739d91ff44f92b4fb1ecae223a, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Dengli_happy
+    sprite: {fileID: 21300000, guid: 810ec3341d19d8d4bb911f726d482e9e, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Dengli_happy2
+    sprite: {fileID: 21300000, guid: 310c124560f51a94684c1ab1eedd5350, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Dengli_surprised
+    sprite: {fileID: 21300000, guid: 312177cb5b3926f4eb3a9d979ca8e622, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Dengli_angry
+    sprite: {fileID: 21300000, guid: 7e100add548f8a74688bbb9432012b80, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Dengli_defeated
+    sprite: {fileID: 21300000, guid: a107e21ca72bc034c8205118f6da2182, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Qingyun_neutral
+    sprite: {fileID: 21300000, guid: 89a23e937972dee42a8b8513f7bda534, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Qingyun_happy
+    sprite: {fileID: 21300000, guid: 7846cad0091cdc641810c8e698065ae1, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Qingyun_happy2
+    sprite: {fileID: 21300000, guid: ef5cad503e9200f44b48fdfd5211205f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Qingyun_surprised
+    sprite: {fileID: 21300000, guid: fed7112544f800f4c9212e7034e0a5c3, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Qingyun_angry
+    sprite: {fileID: 21300000, guid: 11aff53ca6e336b4aa21741b116dee5e, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Qingyun_defeated
+    sprite: {fileID: 21300000, guid: 0d6dc526ed983754fa61e359c65950e5, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Dailing_neutral
+    sprite: {fileID: 21300000, guid: 08d85c5343fd1d94d9393bd1270bc286, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Dailing_happy
+    sprite: {fileID: 21300000, guid: 3e3a57ec95b44a946a7886bb9241a8db, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Dailing_happy2
+    sprite: {fileID: 21300000, guid: 5d96d7e09382670449ccae5e0da75d2a, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Dailing_surprised
+    sprite: {fileID: 21300000, guid: 176e3988d14be16468e52fcd125737f9, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Dailing_angry
+    sprite: {fileID: 21300000, guid: 882baaf19f2b1754a8194e515bc81737, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Dailing_defeated
+    sprite: {fileID: 21300000, guid: 6801032a34945c54082b6bcc0a4da4fd, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Danxia_neutral
+    sprite: {fileID: 21300000, guid: b5dfff8975012ee4fb18fabf1707fb5d, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Danxia_happy
+    sprite: {fileID: 21300000, guid: 1fe0eacac61220e49b8cbdda96dd0695, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Danxia_happy2
+    sprite: {fileID: 21300000, guid: 7978ce5cc11922449bfb1fe204dcf842, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Danxia_surprised
+    sprite: {fileID: 21300000, guid: 921dd546662aea64386c60c28f9697d5, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Danxia_angry
+    sprite: {fileID: 21300000, guid: 44eaa2352b4d6f24293bf12351a4eda7, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Danxia_defeated
+    sprite: {fileID: 21300000, guid: eeb7e652fd9229a4f94f1bf41f1229ef, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Yunling_neutral
+    sprite: {fileID: 21300000, guid: 57409d03eaf3f7249b23e3ea829bc6a6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Yunling_happy
+    sprite: {fileID: 21300000, guid: 0b331b0e135225d46a4dc9fcc6416952, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Yunling_happy2
+    sprite: {fileID: 21300000, guid: f047b44a5685c06479bc559be16e52f6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Yunling_surprised
+    sprite: {fileID: 21300000, guid: 516297b08782bd24da622d86cf6a0f6b, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Yunling_angry
+    sprite: {fileID: 21300000, guid: 5ddacf4ba6d62f94ea10c8a4dc08e7d0, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Yunling_defeated
+    sprite: {fileID: 21300000, guid: bb4d66fde7f78bf4c923f39d299c419c, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Jinhua_neutral
+    sprite: {fileID: 21300000, guid: 7c09a4ef42949704c8f0468d224037c6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Jinhua_happy
+    sprite: {fileID: 21300000, guid: 7a9b5cb880963a243be75ff84a28f194, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Jinhua_happy2
+    sprite: {fileID: 21300000, guid: 6067a44e830034e43916b78956529367, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Jinhua_surprised
+    sprite: {fileID: 21300000, guid: 4b76aef23754c2240b8de545c8282488, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Jinhua_angry
+    sprite: {fileID: 21300000, guid: de77bb4c2c0790348b20c5ae1fb420fd, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Jinhua_defeated
+    sprite: {fileID: 21300000, guid: 819b3226052e879468be047028a2a69d, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Yuchuan_neutral
+    sprite: {fileID: 21300000, guid: 6c51d9d9fa5c2f241b9dc5f8c005dee6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Yuchuan_happy
+    sprite: {fileID: 21300000, guid: cba4ff5eab549e545b1ae0c378f477f7, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Yuchuan_happy2
+    sprite: {fileID: 21300000, guid: addcac083cf57cd4cbc6441367b4bd0a, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Yuchuan_surprised
+    sprite: {fileID: 21300000, guid: 0638f1d7ba0b03046b653f9359dc525c, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Yuchuan_angry
+    sprite: {fileID: 21300000, guid: 49b22136967010f43a83af919aaf1db1, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Expressions/Yuchuan_defeated
+    sprite: {fileID: 21300000, guid: 52b3374502bd6554880525841d253ba1, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_Defeated3
+    sprite: {fileID: -9217915470900345627, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_MoveLeft1
+    sprite: {fileID: -8006488393061846187, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_MoveRight3
+    sprite: {fileID: -7526835121870074596, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_Cast0
+    sprite: {fileID: -7246433755207469951, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_MoveLeft0
+    sprite: {fileID: -6980408314427535917, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_MoveLeft3
+    sprite: {fileID: -6022930109151097895, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_Idle3
+    sprite: {fileID: -5805326261354932221, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_Hit3
+    sprite: {fileID: -5032677756956663786, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_Hit0
+    sprite: {fileID: -4777364771763828849, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_Defeated1
+    sprite: {fileID: -4755680372311672256, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_Cast2
+    sprite: {fileID: -4040104801192191120, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_MoveRight2
+    sprite: {fileID: -3891099582633578664, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_MoveRight1
+    sprite: {fileID: -3365534037563197126, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_Idle1
+    sprite: {fileID: -3027764522498963109, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_Defeated0
+    sprite: {fileID: -1914839796519293617, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_Idle0
+    sprite: {fileID: -1255502690710508696, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_Defeated2
+    sprite: {fileID: -1070919597719900068, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_Hit2
+    sprite: {fileID: -987111136431528526, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_Idle2
+    sprite: {fileID: 622036682869601465, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_Cast3
+    sprite: {fileID: 1680589656977573011, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_MoveLeft2
+    sprite: {fileID: 1974732599468912160, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_Cast1
+    sprite: {fileID: 4557432976093358917, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_Hit1
+    sprite: {fileID: 6427211234732587159, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Reimu_MoveRight0
+    sprite: {fileID: 7620594952815681125, guid: 8796d688c5236494d82187f721d1b682, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Characters/ReimuPortrait
+    sprite: {fileID: 21300000, guid: 2f99244ac5e0b7141be391678f57d81b, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Characters/Reimu_Portrait
+    sprite: {fileID: 21300000, guid: 2f99244ac5e0b7141be391678f57d81b, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Portraits/Reimu
+    sprite: {fileID: 21300000, guid: 2f99244ac5e0b7141be391678f57d81b, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_Defeated2
+    sprite: {fileID: -9086346223564082747, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_Idle0
+    sprite: {fileID: -8270539341934626231, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_Idle2
+    sprite: {fileID: -5822334588271721898, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_Defeated1
+    sprite: {fileID: -4218063269699967588, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_Hit0
+    sprite: {fileID: -3900785194773181398, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_MoveRight2
+    sprite: {fileID: -2156031937663505333, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_MoveRight1
+    sprite: {fileID: -1694260934160298135, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_Cast2
+    sprite: {fileID: -991517055234561974, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_Defeated3
+    sprite: {fileID: -152034169152343808, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_Hit2
+    sprite: {fileID: 844436933194093933, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_MoveLeft3
+    sprite: {fileID: 1405797446200642696, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_MoveLeft1
+    sprite: {fileID: 1539957864270259304, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_Cast3
+    sprite: {fileID: 3325322438546247293, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_MoveLeft2
+    sprite: {fileID: 4225488565629818247, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_Idle1
+    sprite: {fileID: 5487781244344380291, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_Hit1
+    sprite: {fileID: 5877153062568828576, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_Cast0
+    sprite: {fileID: 6239076565414361538, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_MoveRight0
+    sprite: {fileID: 6328282576331861908, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_MoveLeft0
+    sprite: {fileID: 6968947285684993568, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_Idle3
+    sprite: {fileID: 7281318226011938155, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_Cast1
+    sprite: {fileID: 7326779019950674905, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_MoveRight3
+    sprite: {fileID: 8320152236044766848, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_Hit3
+    sprite: {fileID: 8723634923580477104, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Marisa_Defeated0
+    sprite: {fileID: 8844108780718245982, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Characters/MarisaPortrait
+    sprite: {fileID: 21300000, guid: a798756505224024c8b365be71de5234, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Characters/Marisa_Portrait
+    sprite: {fileID: 21300000, guid: a798756505224024c8b365be71de5234, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Portraits/Marisa
+    sprite: {fileID: 21300000, guid: a798756505224024c8b365be71de5234, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_MoveLeft3
+    sprite: {fileID: -8510066132603227891, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_Hit2
+    sprite: {fileID: -5092228957074494442, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_MoveRight1
+    sprite: {fileID: -3813715669981786098, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_Idle2
+    sprite: {fileID: -3675965677959285471, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_Idle0
+    sprite: {fileID: -2102111454468172892, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_Hit1
+    sprite: {fileID: -1094506646241355508, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_Cast1
+    sprite: {fileID: -843744677319642333, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_MoveRight3
+    sprite: {fileID: -729442513211122711, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_Defeated1
+    sprite: {fileID: 400274187700511283, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_Cast3
+    sprite: {fileID: 846690256802008314, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_Defeated3
+    sprite: {fileID: 1445642367465190805, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_Defeated0
+    sprite: {fileID: 1936231022984613404, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_MoveLeft0
+    sprite: {fileID: 2286333931107299627, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_MoveRight2
+    sprite: {fileID: 2654060504936625420, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_MoveLeft1
+    sprite: {fileID: 3608951728598797465, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_Hit0
+    sprite: {fileID: 3620276166653561716, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_Defeated2
+    sprite: {fileID: 3836083343004316849, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_Cast2
+    sprite: {fileID: 5212783182867090374, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_MoveRight0
+    sprite: {fileID: 6081892745061788060, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_MoveLeft2
+    sprite: {fileID: 7730597567805105829, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_Idle3
+    sprite: {fileID: 7774893136462824372, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_Cast0
+    sprite: {fileID: 8185056614957936899, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_Hit3
+    sprite: {fileID: 8635688191849518835, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Dengli_Idle1
+    sprite: {fileID: 8795269401706745871, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Characters/DengliPortrait
+    sprite: {fileID: 21300000, guid: c457ed2674ba96644a1ebb6c86828487, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Characters/Dengli_Portrait
+    sprite: {fileID: 21300000, guid: c457ed2674ba96644a1ebb6c86828487, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Portraits/Dengli
+    sprite: {fileID: 21300000, guid: c457ed2674ba96644a1ebb6c86828487, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Characters/Fairy
+    sprite: {fileID: -2102111454468172892, guid: b88abfa00b49bc145b1459e754877267, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BAI\u4EBA\u7269\u56FE\uFF1B\u7EA7\u522B\u89C1CHARACTER_QUALITY.md"
+  - key: Flight/Qingyun_Idle0
+    sprite: {fileID: 1574838088, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Qingyun_Idle1
+    sprite: {fileID: 1835651060, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Qingyun_Idle2
+    sprite: {fileID: -1395176736, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Qingyun_Idle3
+    sprite: {fileID: 360054638, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Qingyun_MoveLeft0
+    sprite: {fileID: 1574838088, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Qingyun_MoveLeft1
+    sprite: {fileID: 1835651060, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Qingyun_MoveLeft2
+    sprite: {fileID: -1395176736, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Qingyun_MoveLeft3
+    sprite: {fileID: 360054638, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Qingyun_MoveRight0
+    sprite: {fileID: 1574838088, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Qingyun_MoveRight1
+    sprite: {fileID: 1835651060, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Qingyun_MoveRight2
+    sprite: {fileID: -1395176736, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Qingyun_MoveRight3
+    sprite: {fileID: 360054638, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Qingyun_Cast0
+    sprite: {fileID: 1574838088, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Qingyun_Cast1
+    sprite: {fileID: 1835651060, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Qingyun_Cast2
+    sprite: {fileID: -1395176736, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Qingyun_Cast3
+    sprite: {fileID: 360054638, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Qingyun_Hit0
+    sprite: {fileID: 1574838088, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Qingyun_Hit1
+    sprite: {fileID: 1835651060, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Qingyun_Hit2
+    sprite: {fileID: -1395176736, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Qingyun_Hit3
+    sprite: {fileID: 360054638, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Qingyun_Defeated0
+    sprite: {fileID: 1574838088, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Qingyun_Defeated1
+    sprite: {fileID: 1835651060, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Qingyun_Defeated2
+    sprite: {fileID: -1395176736, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Qingyun_Defeated3
+    sprite: {fileID: 360054638, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Characters/Qingyun
+    sprite: {fileID: 1574838088, guid: e65013a52c5a09242894b9e886459cc6, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_Idle0
+    sprite: {fileID: 1017614221, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_Idle1
+    sprite: {fileID: -1843862948, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_Idle2
+    sprite: {fileID: -990032653, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_Idle3
+    sprite: {fileID: 1635260165, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_MoveLeft0
+    sprite: {fileID: 1017614221, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_MoveLeft1
+    sprite: {fileID: -1843862948, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_MoveLeft2
+    sprite: {fileID: -990032653, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_MoveLeft3
+    sprite: {fileID: 1635260165, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_MoveRight0
+    sprite: {fileID: 1017614221, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_MoveRight1
+    sprite: {fileID: -1843862948, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_MoveRight2
+    sprite: {fileID: -990032653, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_MoveRight3
+    sprite: {fileID: 1635260165, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_Cast0
+    sprite: {fileID: 1017614221, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_Cast1
+    sprite: {fileID: -1843862948, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_Cast2
+    sprite: {fileID: -990032653, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_Cast3
+    sprite: {fileID: 1635260165, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_Hit0
+    sprite: {fileID: 1017614221, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_Hit1
+    sprite: {fileID: -1843862948, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_Hit2
+    sprite: {fileID: -990032653, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_Hit3
+    sprite: {fileID: 1635260165, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_Defeated0
+    sprite: {fileID: 1017614221, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_Defeated1
+    sprite: {fileID: -1843862948, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_Defeated2
+    sprite: {fileID: -990032653, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Dailing_Defeated3
+    sprite: {fileID: 1635260165, guid: 611823ba8c324a94e936dbc23f04141f, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_Idle0
+    sprite: {fileID: -1262865836, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_Idle1
+    sprite: {fileID: 286642515, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_Idle2
+    sprite: {fileID: -895354460, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_Idle3
+    sprite: {fileID: -1047647845, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_MoveLeft0
+    sprite: {fileID: -1262865836, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_MoveLeft1
+    sprite: {fileID: 286642515, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_MoveLeft2
+    sprite: {fileID: -895354460, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_MoveLeft3
+    sprite: {fileID: -1047647845, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_MoveRight0
+    sprite: {fileID: -1262865836, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_MoveRight1
+    sprite: {fileID: 286642515, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_MoveRight2
+    sprite: {fileID: -895354460, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_MoveRight3
+    sprite: {fileID: -1047647845, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_Cast0
+    sprite: {fileID: -1262865836, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_Cast1
+    sprite: {fileID: 286642515, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_Cast2
+    sprite: {fileID: -895354460, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_Cast3
+    sprite: {fileID: -1047647845, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_Hit0
+    sprite: {fileID: -1262865836, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_Hit1
+    sprite: {fileID: 286642515, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_Hit2
+    sprite: {fileID: -895354460, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_Hit3
+    sprite: {fileID: -1047647845, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_Defeated0
+    sprite: {fileID: -1262865836, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_Defeated1
+    sprite: {fileID: 286642515, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_Defeated2
+    sprite: {fileID: -895354460, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Danxia_Defeated3
+    sprite: {fileID: -1047647845, guid: a539aa44d7245c942912803c4966eadb, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_Idle0
+    sprite: {fileID: -785873643, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_Idle1
+    sprite: {fileID: -1261811773, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_Idle2
+    sprite: {fileID: 596010656, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_Idle3
+    sprite: {fileID: 494054796, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_MoveLeft0
+    sprite: {fileID: -785873643, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_MoveLeft1
+    sprite: {fileID: -1261811773, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_MoveLeft2
+    sprite: {fileID: 596010656, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_MoveLeft3
+    sprite: {fileID: 494054796, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_MoveRight0
+    sprite: {fileID: -785873643, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_MoveRight1
+    sprite: {fileID: -1261811773, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_MoveRight2
+    sprite: {fileID: 596010656, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_MoveRight3
+    sprite: {fileID: 494054796, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_Cast0
+    sprite: {fileID: -785873643, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_Cast1
+    sprite: {fileID: -1261811773, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_Cast2
+    sprite: {fileID: 596010656, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_Cast3
+    sprite: {fileID: 494054796, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_Hit0
+    sprite: {fileID: -785873643, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_Hit1
+    sprite: {fileID: -1261811773, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_Hit2
+    sprite: {fileID: 596010656, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_Hit3
+    sprite: {fileID: 494054796, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_Defeated0
+    sprite: {fileID: -785873643, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_Defeated1
+    sprite: {fileID: -1261811773, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_Defeated2
+    sprite: {fileID: 596010656, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yunling_Defeated3
+    sprite: {fileID: 494054796, guid: eb0e343ac91e7324a8022df289f5faaa, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_Idle0
+    sprite: {fileID: -1230030296, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_Idle1
+    sprite: {fileID: 1748595140, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_Idle2
+    sprite: {fileID: -349736275, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_Idle3
+    sprite: {fileID: -1835501976, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_MoveLeft0
+    sprite: {fileID: -1230030296, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_MoveLeft1
+    sprite: {fileID: 1748595140, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_MoveLeft2
+    sprite: {fileID: -349736275, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_MoveLeft3
+    sprite: {fileID: -1835501976, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_MoveRight0
+    sprite: {fileID: -1230030296, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_MoveRight1
+    sprite: {fileID: 1748595140, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_MoveRight2
+    sprite: {fileID: -349736275, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_MoveRight3
+    sprite: {fileID: -1835501976, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_Cast0
+    sprite: {fileID: -1230030296, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_Cast1
+    sprite: {fileID: 1748595140, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_Cast2
+    sprite: {fileID: -349736275, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_Cast3
+    sprite: {fileID: -1835501976, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_Hit0
+    sprite: {fileID: -1230030296, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_Hit1
+    sprite: {fileID: 1748595140, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_Hit2
+    sprite: {fileID: -349736275, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_Hit3
+    sprite: {fileID: -1835501976, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_Defeated0
+    sprite: {fileID: -1230030296, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_Defeated1
+    sprite: {fileID: 1748595140, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_Defeated2
+    sprite: {fileID: -349736275, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Jinhua_Defeated3
+    sprite: {fileID: -1835501976, guid: 828b43554b25d504c96faa73c8777c78, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_Idle0
+    sprite: {fileID: 2012422328, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_Idle1
+    sprite: {fileID: 1208618219, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_Idle2
+    sprite: {fileID: -1098296440, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_Idle3
+    sprite: {fileID: 1979183331, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_MoveLeft0
+    sprite: {fileID: 2012422328, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_MoveLeft1
+    sprite: {fileID: 1208618219, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_MoveLeft2
+    sprite: {fileID: -1098296440, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_MoveLeft3
+    sprite: {fileID: 1979183331, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_MoveRight0
+    sprite: {fileID: 2012422328, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_MoveRight1
+    sprite: {fileID: 1208618219, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_MoveRight2
+    sprite: {fileID: -1098296440, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_MoveRight3
+    sprite: {fileID: 1979183331, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_Cast0
+    sprite: {fileID: 2012422328, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_Cast1
+    sprite: {fileID: 1208618219, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_Cast2
+    sprite: {fileID: -1098296440, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_Cast3
+    sprite: {fileID: 1979183331, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_Hit0
+    sprite: {fileID: 2012422328, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_Hit1
+    sprite: {fileID: 1208618219, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_Hit2
+    sprite: {fileID: -1098296440, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_Hit3
+    sprite: {fileID: 1979183331, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_Defeated0
+    sprite: {fileID: 2012422328, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_Defeated1
+    sprite: {fileID: 1208618219, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_Defeated2
+    sprite: {fileID: -1098296440, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: Flight/Yuchuan_Defeated3
+    sprite: {fileID: 1979183331, guid: e33922f4c69c6884ba092edc4b44fa33, type: 3}
+    source: "\u7528\u6237\u63D0\u4F9BTouhouJinyun_BossAssets_V2\uFF1B\u6E05\u5355\u89C1V2_asset_manifest.json"
+  - key: CleanEnemies/BambooFairy0
+    sprite: {fileID: -1280254393, guid: 5df931fa77ecc2d498a0c51049a7a702, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: CleanEnemies/BambooFairy1
+    sprite: {fileID: 1086398063, guid: 5df931fa77ecc2d498a0c51049a7a702, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: CleanEnemies/BambooFairy2
+    sprite: {fileID: 499324045, guid: 5df931fa77ecc2d498a0c51049a7a702, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: CleanEnemies/BambooFairy3
+    sprite: {fileID: -1845112665, guid: 5df931fa77ecc2d498a0c51049a7a702, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: CleanEnemies/LanternFairy0
+    sprite: {fileID: 1473151806, guid: d45af14fd16c10d46b29e3177138e614, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: CleanEnemies/LanternFairy1
+    sprite: {fileID: -278328045, guid: d45af14fd16c10d46b29e3177138e614, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: CleanEnemies/LanternFairy2
+    sprite: {fileID: -1829132128, guid: d45af14fd16c10d46b29e3177138e614, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: CleanEnemies/LanternFairy3
+    sprite: {fileID: -244107648, guid: d45af14fd16c10d46b29e3177138e614, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: CleanEnemies/LakeFairy0
+    sprite: {fileID: 2078102328, guid: 02956099757ac4b4395e269b047d4477, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: CleanEnemies/LakeFairy1
+    sprite: {fileID: 951924240, guid: 02956099757ac4b4395e269b047d4477, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: CleanEnemies/LakeFairy2
+    sprite: {fileID: -721067730, guid: 02956099757ac4b4395e269b047d4477, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: CleanEnemies/LakeFairy3
+    sprite: {fileID: -2081201053, guid: 02956099757ac4b4395e269b047d4477, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: CleanEnemies/WindFairy0
+    sprite: {fileID: -1821421665, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: CleanEnemies/WindFairy1
+    sprite: {fileID: 679632496, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: CleanEnemies/WindFairy2
+    sprite: {fileID: 938205451, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: CleanEnemies/WindFairy3
+    sprite: {fileID: -1818535296, guid: 98b587e2862134c4385ed09f08006e51, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: CleanEnemies/Dengli0
+    sprite: {fileID: -558218759, guid: bcd0bf3781d69a342bdea3501963780a, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: CleanEnemies/Dengli1
+    sprite: {fileID: -1331565211, guid: bcd0bf3781d69a342bdea3501963780a, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: CleanEnemies/Dengli2
+    sprite: {fileID: -1802827588, guid: bcd0bf3781d69a342bdea3501963780a, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: CleanEnemies/Dengli3
+    sprite: {fileID: -322614343, guid: bcd0bf3781d69a342bdea3501963780a, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: Backgrounds/Campus
+    sprite: {fileID: 21300000, guid: 7d93f6c92d62dc34cabd3682571671b6, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: Backgrounds/Clouds
+    sprite: {fileID: 21300000, guid: cb14ab8afed96494aa200640d9ebb017, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: Backgrounds/LakeNight
+    sprite: {fileID: 21300000, guid: c9f5b8c3a3a2a6a43bf9fea2d31d4309, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: Backgrounds/River
+    sprite: {fileID: 21300000, guid: b2605adc8807bbc4391bd746e56e858f, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: Backgrounds/Temple
+    sprite: {fileID: 21300000, guid: bce3a5269ed616d49a3059163f035206, type: 3}
+    source: "\u7528\u6237\u6E05\u6670\u654C\u673A\u5305/\u7528\u6237AI\u80CC\u666F\u88C1\u5207\uFF1B\u89C1\u7D20\u6750\u6E05\u5355"
+  - key: Portraits/Qingyun_neutral
+    sprite: {fileID: 21300000, guid: 3adc97ff5b4579646898898f03e682ad, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Qingyun_happy
+    sprite: {fileID: 21300000, guid: d8c0e5c97dc3fbb44b649d2b11bbccd3, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Qingyun_angry
+    sprite: {fileID: 21300000, guid: 601488c57e8436c46967d28016927f2d, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Qingyun_surprised
+    sprite: {fileID: 21300000, guid: 0b6ee1f8f53107641b1cb3f4e27657e6, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Qingyun_smug
+    sprite: {fileID: 21300000, guid: 6c39c8bd6fea97246a1afda106a21a16, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Qingyun_defeated
+    sprite: {fileID: 21300000, guid: 05adb40b68b7eb74cbfbec9c9351d664, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Dailing_neutral
+    sprite: {fileID: 21300000, guid: 45fbd45145e7b6c4a9084038eae1199a, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Dailing_happy
+    sprite: {fileID: 21300000, guid: fdaa70d7510fea942a7903b3a4d32e29, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Dailing_angry
+    sprite: {fileID: 21300000, guid: 76b51446dfe9b184484d7b34dd553e82, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Dailing_surprised
+    sprite: {fileID: 21300000, guid: d6feaf6763e0bd344be0e5c8770df4e7, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Dailing_smug
+    sprite: {fileID: 21300000, guid: db6484399fe4aa34a8914ad823a84491, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Dailing_defeated
+    sprite: {fileID: 21300000, guid: 06a50021840228d4e920c8834e2f47aa, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Danxia_neutral
+    sprite: {fileID: 21300000, guid: 89471ef1cd714b340951f282fb6c9ca1, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Danxia_happy
+    sprite: {fileID: 21300000, guid: 790b3aefba1d0c5438d3dfc908beba10, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Danxia_angry
+    sprite: {fileID: 21300000, guid: 9deb168cda0d910449e5b0877463243d, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Danxia_surprised
+    sprite: {fileID: 21300000, guid: ee7847bd4828d1e4bb52b44b2f7ca226, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Danxia_smug
+    sprite: {fileID: 21300000, guid: 8491dd47f80d5014191de18907498e6f, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Danxia_defeated
+    sprite: {fileID: 21300000, guid: b58a345ff29b0304ab7924777802ba16, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Yunling_neutral
+    sprite: {fileID: 21300000, guid: a7cefd7bd8370014b8d12567f66db9b5, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Yunling_happy
+    sprite: {fileID: 21300000, guid: 35e306b961dff644f9c10bc0fe823711, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Yunling_angry
+    sprite: {fileID: 21300000, guid: 02f3aec8a8cabf14180441596fa31f7f, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Yunling_surprised
+    sprite: {fileID: 21300000, guid: fc8e2dd00a660354c9536e7c986553c7, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Yunling_smug
+    sprite: {fileID: 21300000, guid: 116d7e9ea6f40fa409765a2eab2a55c7, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Yunling_defeated
+    sprite: {fileID: 21300000, guid: 68bd68a168704b341bd9d20184b64289, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Jinhua_neutral
+    sprite: {fileID: 21300000, guid: ac5289d1342cb494abc6766c93e02241, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Jinhua_happy
+    sprite: {fileID: 21300000, guid: 3b20bba06cdbbd546a6f4cf5a7c23da8, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Jinhua_angry
+    sprite: {fileID: 21300000, guid: 37af57dad2174324589547fad54a684c, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Jinhua_surprised
+    sprite: {fileID: 21300000, guid: 9369113c8b05ccb4a86a49a4eaa6d75b, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Jinhua_smug
+    sprite: {fileID: 21300000, guid: 9eaf9ea79b4afc04eba5973cfeb8cbcc, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Jinhua_defeated
+    sprite: {fileID: 21300000, guid: ffad46edf08ea1d4bb8733a507763121, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Yuchuan_neutral
+    sprite: {fileID: 21300000, guid: 286a11791d1a65242a5a7918db513f90, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Yuchuan_happy
+    sprite: {fileID: 21300000, guid: 20915c09399aa5540abd873cffc56b75, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Yuchuan_angry
+    sprite: {fileID: 21300000, guid: b642306f7d02e234da96c597f5328985, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Yuchuan_surprised
+    sprite: {fileID: 21300000, guid: be254e0f45aba8249aef11bf357f8443, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Yuchuan_smug
+    sprite: {fileID: 21300000, guid: c66920a52b350e44186dbc0d7cdcf629, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Yuchuan_defeated
+    sprite: {fileID: 21300000, guid: b40f10d611a5061418da09e0e20524b0, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Qingyun
+    sprite: {fileID: 21300000, guid: 3adc97ff5b4579646898898f03e682ad, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Characters/QingyunPortrait
+    sprite: {fileID: 21300000, guid: 3adc97ff5b4579646898898f03e682ad, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Characters/Qingyun_Portrait
+    sprite: {fileID: 21300000, guid: 3adc97ff5b4579646898898f03e682ad, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Dailing
+    sprite: {fileID: 21300000, guid: 45fbd45145e7b6c4a9084038eae1199a, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Characters/DailingPortrait
+    sprite: {fileID: 21300000, guid: 45fbd45145e7b6c4a9084038eae1199a, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Characters/Dailing_Portrait
+    sprite: {fileID: 21300000, guid: 45fbd45145e7b6c4a9084038eae1199a, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Danxia
+    sprite: {fileID: 21300000, guid: 89471ef1cd714b340951f282fb6c9ca1, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Characters/DanxiaPortrait
+    sprite: {fileID: 21300000, guid: 89471ef1cd714b340951f282fb6c9ca1, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Characters/Danxia_Portrait
+    sprite: {fileID: 21300000, guid: 89471ef1cd714b340951f282fb6c9ca1, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Yunling
+    sprite: {fileID: 21300000, guid: a7cefd7bd8370014b8d12567f66db9b5, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Characters/YunlingPortrait
+    sprite: {fileID: 21300000, guid: a7cefd7bd8370014b8d12567f66db9b5, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Characters/Yunling_Portrait
+    sprite: {fileID: 21300000, guid: a7cefd7bd8370014b8d12567f66db9b5, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Jinhua
+    sprite: {fileID: 21300000, guid: ac5289d1342cb494abc6766c93e02241, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Characters/JinhuaPortrait
+    sprite: {fileID: 21300000, guid: ac5289d1342cb494abc6766c93e02241, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Characters/Jinhua_Portrait
+    sprite: {fileID: 21300000, guid: ac5289d1342cb494abc6766c93e02241, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Portraits/Yuchuan
+    sprite: {fileID: 21300000, guid: 286a11791d1a65242a5a7918db513f90, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Characters/YuchuanPortrait
+    sprite: {fileID: 21300000, guid: 286a11791d1a65242a5a7918db513f90, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"
+  - key: Characters/Yuchuan_Portrait
+    sprite: {fileID: 21300000, guid: 286a11791d1a65242a5a7918db513f90, type: 3}
+    source: "\u7528\u6237Jinyun_Boss_Portraits_V3\u6574\u5957\u516D\u8868\u60C5"

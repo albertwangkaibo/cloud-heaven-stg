@@ -1,0 +1,10 @@
+using System.Collections;
+using System.Collections.Generic;
+using System.IO;
+using UnityEngine;
+public class StageResourceQA:MonoBehaviour {
+ public bool allStages;IEnumerator Start(){yield return null;var g=FindObjectOfType<CloudHeaven>();var rows=new List<string>{"stage,character,powerStart,recovery,spawned,killed,powerEnd,points,midbosses,finish,poolExhaustions"};for(int s=0;s<(allStages?7:1);s++)for(int who=0;who<2;who++)for(int mode=0;mode<3;mode++){g.selectedCharacter=who;g.StagePractice();g.campaign.selectedStage=s;g.difficulty=DanmakuDifficulty.Normal;g.easy=false;g.Begin();g.AdvanceDialogueAll();g.developerMode=true;g.developerPaused=true;g.developerInvincible=true;g.invincibleUntil=100000;g.power=mode==0?400:mode==1?0:100;int start=g.power;var w=g.stageWorld;g.enemiesKilled=0;g.poolExhaustions=0;int steps=0;bool missed=false;while(g.state=="Stage"&&steps++<120*180){ // Legal input, no teleport: sweep to priority target; periodically move up for pickup.
+ if(mode==2&&!missed&&w.totalTime>5){g.deathPendingUntil=g.SimulationClock;missed=true;}Vector2 target=new Vector2(Mathf.Sin(w.totalTime*.55f)*2.8f,-3.4f);foreach(var a in w.actors)if(a.alive&&a.pos.y<3.8f){target=new Vector2(a.pos.x,-2.2f);if(a.midboss)break;}if(w.eventIndex>0&&w.timeline.events[w.eventIndex-1].reward)target.y=2.3f;var move=Vector2.ClampMagnitude(target-g.playerPos,1);g.SetTestInput(move,true,true);g.Step(Time.fixedDeltaTime);if(steps%2400==0)yield return null;}
+ rows.Add(g.campaign.Current.stageId+","+who+","+start+","+(mode==2)+","+w.spawned+","+g.enemiesKilled+","+g.power+","+g.points+","+w.midbosses+","+(g.state!="Stage")+","+g.poolExhaustions);yield return null;}
+ g.ClearTestInput();g.developerMode=g.developerPaused=g.developerInvincible=false;g.ShowTitle();string root=Path.Combine(Directory.GetParent(Application.dataPath).FullName,"Verification/ContinueStage");File.WriteAllLines(Path.Combine(root,"ResourceRuns.csv"),rows);Debug.Log("STAGE_RESOURCE_QA_COMPLETE");Destroy(gameObject);}
+}

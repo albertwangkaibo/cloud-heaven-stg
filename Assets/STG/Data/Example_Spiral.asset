@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fb660ab0ae6e9d41b64f464d0415df5, type: 3}
+  m_Name: Example_Spiral
+  m_EditorClassIdentifier: 
+  nonSpell: 0
+  multiEmitter: 0
+  bulletIndex: -1
+  spellName: "\u9884\u89C8 \xB7 Spiral"
+  kind: 4
+  count: 12
+  interval: 0.7
+  angle: -90
+  spread: 100
+  rotationSpeed: 19
+  speed: 2.1
+  acceleration: 0
+  turnDelay: 1.5
+  turnAngle: 36
+  emitterOffset: {x: 0, y: 0}
+  color: {r: 1, g: 1, b: 1, a: 1}
+  sprite: {fileID: 0}
+  radius: 0.08
+  duration: 62
+  bossHP: 13000
+  easyDensity: 0.65
+  easySpeed: 0.78
+  laserWarning: 1.2
+  laserActive: 0.65
+  laserWidth: 0.17

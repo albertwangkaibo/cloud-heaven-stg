@@ -1,0 +1,9 @@
+using System.Collections;
+using System.Collections.Generic;
+using System.Globalization;
+using System.IO;
+using UnityEngine;
+public class StageSearchQA:MonoBehaviour { public bool targeted;
+ IEnumerator Start(){yield return null;var g=FindObjectOfType<CloudHeaven>();string root=Path.Combine(Directory.GetParent(Application.dataPath).FullName,"Verification/ContinueStage");Directory.CreateDirectory(root);var rows=new List<string>{"stage,difficulty,start,status,time,spawned,peak,minClearance,dangerTime,maxSpeed"};if(!targeted&&File.Exists(Path.Combine(root,"StageSearch.csv")))rows=new List<string>(File.ReadAllLines(Path.Combine(root,"StageSearch.csv")));foreach(var stage in g.campaign.stages){if(!stage.timeline||(targeted&&stage.stageId!="Temple"&&stage.stageId!="Mountain"&&stage.stageId!="Extra"))continue;for(int d=0;d<4;d++)for(int i=0;i<(d<2?3:1);i++){if(!targeted&&rows.Exists(row=>row.StartsWith(stage.stageId+","+(DanmakuDifficulty)d+","+i+",")))continue;var r=StageSearch.Run(stage.timeline,g.danmakuRegistry,(DanmakuDifficulty)d,new Vector2(i==0?0:i==1?-2:2,-3.7f));rows.Add(stage.stageId+","+(DanmakuDifficulty)d+","+i+","+(r.success?"PATH_FOUND":"NEEDS_ADJUSTMENT")+","+F(r.survived)+","+r.spawned+","+r.peak+","+F(r.minClearance)+","+F(r.dangerTime)+","+F(r.maxSpeed));if(r.success){var path=new List<string>{"time,x,y,dx,dy"};for(int j=0;j<r.path.Count;j++){var move=j<r.commands.Count?r.commands[j]:Vector2.zero;path.Add(F(j*.2f)+","+F(r.path[j].x)+","+F(r.path[j].y)+","+F(move.x)+","+F(move.y));}File.WriteAllLines(Path.Combine(root,stage.stageId+"_"+(DanmakuDifficulty)d+"_"+i+".csv"),path);}File.WriteAllLines(Path.Combine(root,targeted?"StageTargeted.csv":"StageSearch.csv"),rows);Debug.Log("STAGE_SEARCH "+rows[rows.Count-1]);yield return null;}}Debug.Log("STAGE_SEARCH_QA_COMPLETE");Destroy(gameObject);}
+ static string F(float f)=>f.ToString("F5",CultureInfo.InvariantCulture);
+}

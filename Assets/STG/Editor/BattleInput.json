@@ -1,0 +1,39 @@
+{
+  "characters": [
+    {
+      "id": "Qingyun",
+      "name": "青筠",
+      "sheet": "Assets/Art/Sprites/Bosses/BattleRedraw/Qingjun/Qingjun_Hover_4x1.png",
+      "cast": "Assets/Art/Sprites/Bosses/BattleRedraw/Qingjun/OptionalCast/Qingjun_Cast_4x1.png",
+      "notes": "bamboo flute and drifting hair"
+    },
+    {
+      "id": "Danxia",
+      "name": "丹霞",
+      "sheet": "Assets/Art/Sprites/Bosses/BattleRedraw/Danxia/Danxia_Hover_4x1.png",
+      "cast": "",
+      "notes": "talisman, gourd and moving sleeves"
+    },
+    {
+      "id": "Yunling",
+      "name": "云翎",
+      "sheet": "Assets/Art/Sprites/Bosses/BattleRedraw/Yunling/Yunling_Hover_4x1.png",
+      "cast": "",
+      "notes": "four distinct wing positions"
+    },
+    {
+      "id": "Jinhua",
+      "name": "缙华",
+      "sheet": "Assets/Art/Sprites/Bosses/BattleRedraw/Jinhua/Jinhua_Hover_4x1.png",
+      "cast": "",
+      "notes": "mountain crown, jade pendants and flowing robes"
+    },
+    {
+      "id": "Yuchuan",
+      "name": "渝川",
+      "sheet": "Assets/Art/Sprites/Bosses/BattleRedraw/Yuchuan/Yuchuan_Hover_4x1.png",
+      "cast": "",
+      "notes": "wave-patterned dress and folding fan"
+    }
+  ]
+}

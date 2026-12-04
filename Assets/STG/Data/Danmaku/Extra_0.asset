@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a41e15856187a32498dde11b92810293, type: 3}
+  m_Name: Extra_0
+  m_EditorClassIdentifier: 
+  timeline: {fileID: 11400000, guid: 6b34f2e965919d040b7a6decd8815fe6, type: 2}
+  theme: "\u7AEF\u7740\u76D6\u7897\u8336\u7684\u767E\u5E74\u6C5F\u68A6 / \u91D1\u521A\u7891\xB7\u5609\u9675\u6C5F"
+  image: "\u975E\u7B26 \xB7 \u77F3\u9636\u542C\u6F6E"
+  primaryType: Ice
+  secondaryType: SmallOrb
+  dodge: "潮头推进时先在波谷站稳，等折返的蝴蝶经过再换位。"
+  expectedDifficulty: "Normal \u540E\u6BB5/Extra\uFF0C\u4FDD\u5B88\u521D\u8C03"
+  previousDifference: "\u5EFA\u7ACB\u89D2\u8272\u6838\u5FC3\u5F39\u578B"
+  secondaryDescription: "\u65E0\u53E0\u52A0\u526F\u653B\u51FB"
+  mechanism: 2
+  primaryColor: {r: 1, g: 1, b: 1, a: 1}
+  secondaryColor: {r: 0.7, g: 0.9, b: 1, a: 1}
+  levels:
+  - count: 7
+    aimedCount: 2
+    interval: 1.2
+    speed: 1.65
+    spread: 90
+    gap: 1.7
+    warning: 1.6
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 5
+  - count: 9
+    aimedCount: 2
+    interval: 1.05
+    speed: 1.9
+    spread: 100
+    gap: 1.45
+    warning: 1.5
+    angularSpeed: 23
+    burstDelay: 1.6
+    burstCount: 6
+  - count: 11
+    aimedCount: 2
+    interval: 0.9
+    speed: 2.15
+    spread: 110
+    gap: 1.2
+    warning: 1.4
+    angularSpeed: 28
+    burstDelay: 1.6
+    burstCount: 7
+  - count: 13
+    aimedCount: 2
+    interval: 0.765
+    speed: 2.344
+    spread: 110
+    gap: 1.2
+    warning: 1.4
+    angularSpeed: 28
+    burstDelay: 1.6
+    burstCount: 7
+  cycle: 6
+  rest: 1.4
+  primaryEnabled: 1
+  secondaryEnabled: 1

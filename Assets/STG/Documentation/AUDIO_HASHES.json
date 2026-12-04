@@ -1,0 +1,47 @@
+[
+  {
+    "file": "Dark PHOENiX - 竹取飞翔.mp3",
+    "path": "Assets/STG/Resources/STG/Audio/UserProvided/BambooRock.mp3",
+    "sha256": "3e07068865ff59c415f9d16ffe55b70dc5bee854e6fb8b49149ccaa934d8e599",
+    "duration": 229.17333333333335,
+    "samplerate": 44100,
+    "channels": 2,
+    "permission": "用户确认游戏及源码随附许可；书面材料未提供"
+  },
+  {
+    "file": "CROW'SCLAW - Over The Lake, Over The Rainbow.mp3",
+    "path": "Assets/STG/Resources/STG/Audio/UserProvided/LakeRock.mp3",
+    "sha256": "4a2f88c62cf0a93ca0d92048b199de15f2d849f19657348ddbaad1009900136f",
+    "duration": 261.0,
+    "samplerate": 44100,
+    "channels": 2,
+    "permission": "用户确认游戏及源码随附许可；书面材料未提供"
+  },
+  {
+    "file": "彩音 ~xi-on~ - 東方妖々夢 ～ Ancient Temple.mp3",
+    "path": "Assets/STG/Resources/STG/Audio/UserProvided/TempleRock.mp3",
+    "sha256": "a13e1093850118bf7bcbb8a578c1fbefe1c6fbcc2551e9abb0f09bbf9e27a7a1",
+    "duration": 271.0,
+    "samplerate": 44100,
+    "channels": 2,
+    "permission": "用户确认游戏及源码随附许可；书面材料未提供"
+  },
+  {
+    "file": "Demetori - 妖怪の山 ～ Mysterious Mountain.mp3",
+    "path": "Assets/STG/Resources/STG/Audio/UserProvided/MountainRock.mp3",
+    "sha256": "c329a69cb1495712cd807cfbece86e9a9826a02aaabbdc4878014fe67551f39b",
+    "duration": 324.3896371882086,
+    "samplerate": 44100,
+    "channels": 2,
+    "permission": "用户确认游戏及源码随附许可；书面材料未提供"
+  },
+  {
+    "file": "IOSYS - Eternal Fantasia.mp3",
+    "path": "Assets/STG/Resources/STG/Audio/UserProvided/StaffRock.mp3",
+    "sha256": "b58087e3ec8653ab2641f1a7e6aefe42257b1fe5215e1fe87de47568589a82be",
+    "duration": 496.0,
+    "samplerate": 44100,
+    "channels": 2,
+    "permission": "用户确认游戏及源码随附许可；书面材料未提供"
+  }
+]

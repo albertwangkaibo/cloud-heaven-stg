@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a41e15856187a32498dde11b92810293, type: 3}
+  m_Name: Extra_3
+  m_EditorClassIdentifier: 
+  timeline: {fileID: 11400000, guid: 21ee17853c0555f4b99006660f74ffcc, type: 2}
+  theme: "\u7AEF\u7740\u76D6\u7897\u8336\u7684\u767E\u5E74\u6C5F\u68A6 / \u91D1\u521A\u7891\xB7\u5609\u9675\u6C5F"
+  image: "\u68A6\u7B26\u300C\u77F3\u5DF7\u91CC\u7684\u6162\u65F6\u95F4\u300D"
+  primaryType: Ice
+  secondaryType: Needle
+  dodge: "慢晶在巷中驻留后再次提速，先过追钟针，再从第二条斜巷出。"
+  expectedDifficulty: "Normal \u540E\u6BB5/Extra\uFF0C\u4FDD\u5B88\u521D\u8C03"
+  previousDifference: "巷影、驻留、追钟。需要辨识相邻拍的路线变化。"
+  secondaryDescription: "同一组内由当前一拍触发的应答。"
+  mechanism: 40
+  primaryColor: {r: 1, g: 1, b: 1, a: 1}
+  secondaryColor: {r: 1, g: 0.96, b: 0.86, a: 1}
+  levels:
+  - count: 12
+    aimedCount: 1
+    interval: 1.13
+    speed: 2.08
+    spread: 20
+    gap: 2.1
+    warning: 1.65
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 3
+  - count: 16
+    aimedCount: 2
+    interval: 1
+    speed: 2.6
+    spread: 20
+    gap: 1.57
+    warning: 1.55
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 4
+  - count: 19
+    aimedCount: 2
+    interval: 0.91
+    speed: 2.78
+    spread: 20
+    gap: 1.44
+    warning: 1.47
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 5
+  - count: 22
+    aimedCount: 3
+    interval: 0.84
+    speed: 2.96
+    spread: 20
+    gap: 1.35
+    warning: 1.4
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 6
+  cycle: 7
+  rest: 1.4
+  primaryEnabled: 1
+  secondaryEnabled: 1

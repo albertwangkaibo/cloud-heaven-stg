@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a41e15856187a32498dde11b92810293, type: 3}
+  m_Name: Temple_1
+  m_EditorClassIdentifier: 
+  timeline: {fileID: 11400000, guid: 102bf8babce21aa48b30ec0550b2e3d1, type: 2}
+  theme: "\u5C1A\u672A\u51B7\u5374\u7684\u5343\u5E74\u7089\u706B / \u7F19\u4E91\u5BFA\u5916\u5C71\u5883"
+  image: "\u70BC\u7B26\u300C\u5C1A\u672A\u901A\u8FC7\u7684\u5B9E\u9A8C\u62A5\u544A\u300D"
+  primaryType: Amulet
+  secondaryType: Needle
+  dodge: "一部分札弹会预告后偏出测线，针束瞄准后借原测线脱离。"
+  expectedDifficulty: "Normal \u4E2D\u6BB5"
+  previousDifference: "取样、异常预告、改道。需要辨识相邻拍的路线变化。"
+  secondaryDescription: "同一组内由当前一拍触发的应答。"
+  mechanism: 31
+  primaryColor: {r: 1, g: 0.93, b: 0.82, a: 1}
+  secondaryColor: {r: 1, g: 0.96, b: 0.86, a: 1}
+  levels:
+  - count: 9
+    aimedCount: 1
+    interval: 1.13
+    speed: 1.94
+    spread: 20
+    gap: 2.1
+    warning: 1.65
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 3
+  - count: 12
+    aimedCount: 2
+    interval: 1
+    speed: 2.43
+    spread: 20
+    gap: 1.57
+    warning: 1.55
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 4
+  - count: 14
+    aimedCount: 2
+    interval: 0.91
+    speed: 2.6
+    spread: 20
+    gap: 1.44
+    warning: 1.47
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 5
+  - count: 16
+    aimedCount: 3
+    interval: 0.84
+    speed: 2.77
+    spread: 20
+    gap: 1.35
+    warning: 1.4
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 6
+  cycle: 6
+  rest: 1.4
+  primaryEnabled: 1
+  secondaryEnabled: 1

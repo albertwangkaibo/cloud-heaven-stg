@@ -1,0 +1,626 @@
+[
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Animation/hover_4x1.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Qingjun\\Animation\\hover_4x1.png",
+    "size": [
+      512,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "db265ca9e3c070499b8230fa5f08cee90186e07162846dc7f94aa2da7e618e46"
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Portraits/angry.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Qingjun\\Portraits\\angry.png",
+    "size": [
+      640,
+      768
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "b03908b9cdfbfd2f9a20fe5e1a70ac0ebc19272b2e99ca4c14f999ff867f67b5"
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Portraits/angry_native.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Qingjun\\Portraits\\angry_native.png",
+    "size": [
+      627,
+      627
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "b26b986b74e56907d743bdcab448c333cc6eef04ee04e00481a911430d507e48"
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Portraits/neutral.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Qingjun\\Portraits\\neutral.png",
+    "size": [
+      640,
+      768
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "0b6f2bcb8a0ecae97ce0a5e8a31ae619aeffef378c4c1fda1515fad633958abd"
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Portraits/neutral_native.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Qingjun\\Portraits\\neutral_native.png",
+    "size": [
+      627,
+      627
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "db2ea46ddb60439212bffd5dee99d5da07b970998e722de3971fc85431d16b6d"
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Portraits/smug.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Qingjun\\Portraits\\smug.png",
+    "size": [
+      640,
+      768
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "64174de9d21edc5bda634902cb9126c550a657ccfe622e1d58262444f2a9f9c2"
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Portraits/smug_native.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Qingjun\\Portraits\\smug_native.png",
+    "size": [
+      627,
+      627
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "f07a235f6512b8a83460d85cc576292e74ef07d99307c1cadc5b034924a99997"
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Portraits/surprised.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Qingjun\\Portraits\\surprised.png",
+    "size": [
+      640,
+      768
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "e4a8481a3a94e66ba27cc0203e26120638fda1be8cfb6af3ac0d238b1c8a260f"
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Portraits/surprised_native.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Qingjun\\Portraits\\surprised_native.png",
+    "size": [
+      627,
+      627
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "29d30c779dc752dfc5e189c17121721d8cc410e8328c8c3f3bd731ddce78a896"
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Animation/Frames/hover_00.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Qingjun\\Animation\\Frames\\hover_00.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "f799ed99dcca82dadf89e1ba644914e3ddb8a84cfdcec6cdac955614628cb837"
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Animation/Frames/hover_01.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Qingjun\\Animation\\Frames\\hover_01.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "cd2ef75d95fce46b2986a1d9702bf839ad29318d516364ea8e68dc472b14563b"
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Animation/Frames/hover_02.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Qingjun\\Animation\\Frames\\hover_02.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "d6330c6cf9a3fac17c63c529bf7ea427de4bef11f845cb42eef2a614eb10f608"
+  },
+  {
+    "path": "Assets/Art/Bosses/Qingjun/Animation/Frames/hover_03.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Qingjun\\Animation\\Frames\\hover_03.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "163554e00c775c2171bd3f17c46f01eabf2f40847594e09b3a12ff52d2fc1059"
+  },
+  {
+    "path": "Assets/Art/Bosses/Dailing/Animation/hover_4x1.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Dailing\\Animation\\hover_4x1.png",
+    "size": [
+      512,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "81f5c8e35b7188b60ddf119da7c01dc07c5d691482723668fd724324125526b4"
+  },
+  {
+    "path": "Assets/Art/Bosses/Dailing/Portraits/neutral.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Dailing\\Portraits\\neutral.png",
+    "size": [
+      640,
+      768
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "bfef2a13aa8862d00243e6ac34040115bf1952cc3b4e03396486b5ac8fffc5a2"
+  },
+  {
+    "path": "Assets/Art/Bosses/Dailing/Portraits/neutral_native.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Dailing\\Portraits\\neutral_native.png",
+    "size": [
+      207,
+      255
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "ccc04dc791727580e2e6a39cd3f17efe5cfb5fa956943c453459b3032678c20b"
+  },
+  {
+    "path": "Assets/Art/Bosses/Dailing/Animation/Frames/hover_00.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Dailing\\Animation\\Frames\\hover_00.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "a6bc2434548db89ea9a707feaf6cf641cbe9088f2744d502d6056417de4ab9b0"
+  },
+  {
+    "path": "Assets/Art/Bosses/Dailing/Animation/Frames/hover_01.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Dailing\\Animation\\Frames\\hover_01.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "0a77465cd9dfb2bf9be508f36f76e48760971a5123c67f8cd9db9eb5f10426c5"
+  },
+  {
+    "path": "Assets/Art/Bosses/Dailing/Animation/Frames/hover_02.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Dailing\\Animation\\Frames\\hover_02.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "c5fff176387bd00d2c5f7b78a2184b9fc6b520fe411e8eb2cc5a9a283187b753"
+  },
+  {
+    "path": "Assets/Art/Bosses/Dailing/Animation/Frames/hover_03.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Dailing\\Animation\\Frames\\hover_03.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "49ff7a0c42046c14de88d98277e62c8dd903392a7b340f8ed6e3900c4efbb414"
+  },
+  {
+    "path": "Assets/Art/Bosses/Danxia/Animation/hover_4x1.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Danxia\\Animation\\hover_4x1.png",
+    "size": [
+      512,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "0387d2785a1076530cfd1548e14c0379be5f804a691c555ed3259432d0df53eb"
+  },
+  {
+    "path": "Assets/Art/Bosses/Danxia/Portraits/neutral.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Danxia\\Portraits\\neutral.png",
+    "size": [
+      640,
+      768
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "171bc8e31ef7dd726b911de08ecc53c9bba871287b936936a78c483f2c10d91e"
+  },
+  {
+    "path": "Assets/Art/Bosses/Danxia/Portraits/neutral_native.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Danxia\\Portraits\\neutral_native.png",
+    "size": [
+      205,
+      256
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "fbba202bd56e79250dcaaec21c725530e52f6a055ba405d4e72611f0df1c6f70"
+  },
+  {
+    "path": "Assets/Art/Bosses/Danxia/Animation/Frames/hover_00.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Danxia\\Animation\\Frames\\hover_00.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "e4c6c1c4964f99fe4d92401efb7da2f81c58354dd7fff73f6bab9f48ae3d9daa"
+  },
+  {
+    "path": "Assets/Art/Bosses/Danxia/Animation/Frames/hover_01.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Danxia\\Animation\\Frames\\hover_01.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "4b06e5e9fdd428384a30d6fe8a98905b7594de0aad3d6e3d9e996a6aedd490b6"
+  },
+  {
+    "path": "Assets/Art/Bosses/Danxia/Animation/Frames/hover_02.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Danxia\\Animation\\Frames\\hover_02.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "e35f4e8fdd2ec38b64b07a3bcc2b61a56de07fb90d4484643a1bfa647be32fc0"
+  },
+  {
+    "path": "Assets/Art/Bosses/Danxia/Animation/Frames/hover_03.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Danxia\\Animation\\Frames\\hover_03.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "44ee2896520f70aedeeb2c2fce185b3b4a60f38791f6591fc407e83afddd1a5c"
+  },
+  {
+    "path": "Assets/Art/Bosses/Yunling/Animation/hover_4x1.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Yunling\\Animation\\hover_4x1.png",
+    "size": [
+      512,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "a8516c60469e0b7c44cae9bc5603a8f9f0140a9edb80ed17e24314753dfa518d"
+  },
+  {
+    "path": "Assets/Art/Bosses/Yunling/Portraits/neutral.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Yunling\\Portraits\\neutral.png",
+    "size": [
+      640,
+      768
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "f6cfecf7c69aee4a17dc9fe67f497f513285690209042f57299a55cf83ad02c7"
+  },
+  {
+    "path": "Assets/Art/Bosses/Yunling/Portraits/neutral_native.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Yunling\\Portraits\\neutral_native.png",
+    "size": [
+      221,
+      262
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "92c3b94f079d860d3173353abf327efea2e0ea7b00c098acdc7519d7097effdf"
+  },
+  {
+    "path": "Assets/Art/Bosses/Yunling/Animation/Frames/hover_00.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Yunling\\Animation\\Frames\\hover_00.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "c1338390dbba1b934ae11b377c3089ed4de068199584eec7914757baec2f5faf"
+  },
+  {
+    "path": "Assets/Art/Bosses/Yunling/Animation/Frames/hover_01.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Yunling\\Animation\\Frames\\hover_01.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "c8d75ea4e7e990ee407a9718d09b99a1248507a84d99d305107d2e73a917af60"
+  },
+  {
+    "path": "Assets/Art/Bosses/Yunling/Animation/Frames/hover_02.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Yunling\\Animation\\Frames\\hover_02.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "59be7dcdd12dabb74e4597c0902be9c0ee362805e8c7732d6b7c21c8322a4d7f"
+  },
+  {
+    "path": "Assets/Art/Bosses/Yunling/Animation/Frames/hover_03.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Yunling\\Animation\\Frames\\hover_03.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "bbcfcbc0d17270ccac6e2c31a59fb0b69f7e5468875ef2aee26fe2be1de9dd41"
+  },
+  {
+    "path": "Assets/Art/Bosses/Jinhua/Animation/hover_4x1.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Jinhua\\Animation\\hover_4x1.png",
+    "size": [
+      512,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "e55f4185d3bbec60031d39ed0f8040d55fa1100bd398bbba18aae0abf88048ad"
+  },
+  {
+    "path": "Assets/Art/Bosses/Jinhua/Portraits/neutral.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Jinhua\\Portraits\\neutral.png",
+    "size": [
+      640,
+      768
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "da5d4f35ef98347f1af62e149d0502eef0ad5c96f9de931462211bca52b57b4c"
+  },
+  {
+    "path": "Assets/Art/Bosses/Jinhua/Portraits/neutral_native.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Jinhua\\Portraits\\neutral_native.png",
+    "size": [
+      217,
+      262
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "790794edd90d5db8d0db8674323da55897ec90266f1c05b9516338676c2b5bf0"
+  },
+  {
+    "path": "Assets/Art/Bosses/Jinhua/Animation/Frames/hover_00.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Jinhua\\Animation\\Frames\\hover_00.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "3413dab0c6aa93cd908223e21ccdc2b924526e2bb5bab096d8f8f1df7a768d01"
+  },
+  {
+    "path": "Assets/Art/Bosses/Jinhua/Animation/Frames/hover_01.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Jinhua\\Animation\\Frames\\hover_01.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "74751d83627c6fccc4c8d91e1d0096e429140b73bc3c51fd75bf6c1efebfafe0"
+  },
+  {
+    "path": "Assets/Art/Bosses/Jinhua/Animation/Frames/hover_02.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Jinhua\\Animation\\Frames\\hover_02.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "5c04c5d17f8e476a172d03b51380986e94bba4592568ed9c2f70ebdb431b880a"
+  },
+  {
+    "path": "Assets/Art/Bosses/Jinhua/Animation/Frames/hover_03.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Jinhua\\Animation\\Frames\\hover_03.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "dbabd1089f3cd9e3dc6bd71bf9465e7634f111eebb3c4139d690aed534a404ad"
+  },
+  {
+    "path": "Assets/Art/Bosses/Yuchuan/Animation/hover_4x1.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Yuchuan\\Animation\\hover_4x1.png",
+    "size": [
+      512,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "e5cc4d46c59a0f17be97f6366c3a63f891bd7283eeb96fbbf29a5a02b65fbce5"
+  },
+  {
+    "path": "Assets/Art/Bosses/Yuchuan/Portraits/neutral.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Yuchuan\\Portraits\\neutral.png",
+    "size": [
+      640,
+      768
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "15d1be69c55ce5641bec2cd91f037e3e88b253731133dc98acb50f85632f4d1c"
+  },
+  {
+    "path": "Assets/Art/Bosses/Yuchuan/Portraits/neutral_native.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Yuchuan\\Portraits\\neutral_native.png",
+    "size": [
+      211,
+      262
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "7b3caa71f14d3119342fa6d6238b6abbd1c5878035b7cdcc45b76ef45e7e3493"
+  },
+  {
+    "path": "Assets/Art/Bosses/Yuchuan/Animation/Frames/hover_00.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Yuchuan\\Animation\\Frames\\hover_00.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "c43ad0aa8f8a00506ed85c1f2130527982c01326acf5c6ee735af7b2280bdd32"
+  },
+  {
+    "path": "Assets/Art/Bosses/Yuchuan/Animation/Frames/hover_01.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Yuchuan\\Animation\\Frames\\hover_01.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "288d20858522b579c9825011390e1eb981c34d651b8b69120a99c47dfc4ddedf"
+  },
+  {
+    "path": "Assets/Art/Bosses/Yuchuan/Animation/Frames/hover_02.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Yuchuan\\Animation\\Frames\\hover_02.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "580737ccae00e120c75c048201926763404c9fd599ea6c5654b21b37e3a8d1e3"
+  },
+  {
+    "path": "Assets/Art/Bosses/Yuchuan/Animation/Frames/hover_03.png",
+    "source": "C:\\Users\\17297\\Downloads\\TouhouJinyun_BossAssets_V2\\Yuchuan\\Animation\\Frames\\hover_03.png",
+    "size": [
+      128,
+      128
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "sha256": "57ec3efe09a46a5a5ba9e25e6503feb2d2bae5bc842db1003846f35fa6b2071a"
+  }
+]

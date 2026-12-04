@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5888af2131824a47bbeaa4c0ff04c2f, type: 3}
+  m_Name: Marisa
+  m_EditorClassIdentifier: 
+  characterId: Marisa
+  displayName: "\u96FE\u96E8\u9B54\u7406\u6C99"
+  provenance: "\u7528\u6237\u63D0\u4F9BAI\u56FE\u7247\u88C1\u5207\uFF1B\u5DE6\u53F3/\u53D7\u51FB\u4E3A\u52A8\u4F5C\u6837\u672C\u590D\u7528\u3002\u7F3A\u5931\u5B8C\u6574\u5DEE\u5206\u56DE\u9000\u4E2D\u6027\u7ACB\u7ED8\uFF0C\u5934\u50CF\u8868\u8FBE\u60C5\u7EEA\u3002"
+  qualityStatus: "战斗图由 ImageGen 重新生成，四帧悬停与倾身、三张施法姿势与一张受击姿势，反向倾身使用镜像。"
+  selectionPortrait: {fileID: 21300000, guid: cc766a162d0872d4fa8f3084d107c7c7, type: 3}
+  portrait: {fileID: 21300000, guid: a798756505224024c8b365be71de5234, type: 3}
+  cutin: {fileID: 21300000, guid: a798756505224024c8b365be71de5234, type: 3}
+  blink: {fileID: 21300000, guid: 85fb834fa6fdab64a97e8a3f5ee2870b, type: 3}
+  expressions:
+  - id: neutral
+    sprite: {fileID: 21300000, guid: d8741f76c29bf5a4994c174d204a5160, type: 3}
+    portrait: {fileID: 21300000, guid: a798756505224024c8b365be71de5234, type: 3}
+    note: "\u72EC\u7ACB\u56FE\u63D0\u4F9B\u5B8C\u6574\u534A\u8EAB\u5DEE\u5206"
+  - id: happy
+    sprite: {fileID: 21300000, guid: dc536e8e0177a5f479207dda1319e272, type: 3}
+    portrait: {fileID: 21300000, guid: 85fb834fa6fdab64a97e8a3f5ee2870b, type: 3}
+    note: "\u72EC\u7ACB\u56FE\u63D0\u4F9B\u5B8C\u6574\u534A\u8EAB\u5DEE\u5206"
+  - id: angry
+    sprite: {fileID: 21300000, guid: a7ddc0d0fc3a8ba428af30530c416922, type: 3}
+    portrait: {fileID: 0}
+    note: "\u8BBE\u5B9A\u677F\u5934\u50CF\u8349\u7A3F\uFF1B\u5B8C\u6574\u534A\u8EAB\u56DE\u9000neutral"
+  - id: surprised
+    sprite: {fileID: 21300000, guid: f60356db2db2c6047b0e27b997b7db11, type: 3}
+    portrait: {fileID: 21300000, guid: 8357d0a14e575224ea0e794425bd294c, type: 3}
+    note: "\u72EC\u7ACB\u56FE\u63D0\u4F9B\u5B8C\u6574\u534A\u8EAB\u5DEE\u5206"
+  - id: smug
+    sprite: {fileID: 21300000, guid: fa0d700852a684c45ab72151e8d72ece, type: 3}
+    portrait: {fileID: 0}
+    note: "\u8BBE\u5B9A\u677F\u5934\u50CF\u8349\u7A3F\uFF1B\u5B8C\u6574\u534A\u8EAB\u56DE\u9000neutral"
+  - id: defeated
+    sprite: {fileID: 21300000, guid: 0db761325741bb844b071c1399d4944e, type: 3}
+    portrait: {fileID: 0}
+    note: "\u8BBE\u5B9A\u677F\u5934\u50CF\u8349\u7A3F\uFF1B\u5B8C\u6574\u534A\u8EAB\u56DE\u9000neutral"
+  idle:
+  - {fileID: -8270539341934626231, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+  - {fileID: 5487781244344380291, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+  - {fileID: -5822334588271721898, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+  - {fileID: 7281318226011938155, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+  moveLeft:
+  - {fileID: 6968947285684993568, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+  - {fileID: 1539957864270259304, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+  - {fileID: 4225488565629818247, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+  - {fileID: 1405797446200642696, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+  moveRight:
+  - {fileID: 6328282576331861908, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+  - {fileID: -1694260934160298135, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+  - {fileID: -2156031937663505333, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+  - {fileID: 8320152236044766848, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+  cast:
+  - {fileID: 6239076565414361538, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+  - {fileID: 7326779019950674905, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+  - {fileID: -991517055234561974, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+  - {fileID: 3325322438546247293, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+  hit:
+  - {fileID: -3900785194773181398, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+  - {fileID: 5877153062568828576, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+  - {fileID: 844436933194093933, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+  - {fileID: 8723634923580477104, guid: 4a63a4858f4deb1429f06368f7a72cda, type: 3}
+  controller: {fileID: 9100000, guid: bb005e0a441bc0e429c8e786a9f4a6f5, type: 2}
+  visualPrefab: {fileID: 1726319832924384040, guid: b77cab91521b286419b74b845f75f0c3, type: 3}
+  visualScale: 0.8
+  hitRadius: 0.07
+  spellColor: {r: 0.7, g: 0.85, b: 1, a: 1}

@@ -1,0 +1,290 @@
+[
+  {
+    "id": "Qingyun",
+    "sourceId": "Qingjun",
+    "name": "青筠",
+    "expression": "neutral",
+    "path": "Assets/Art/Portraits/Bosses/V3/Qingjun/neutral.png",
+    "sha256": "76edaae75dffe7c8fcb9ddbb4f0e13c6ee682e12ef5aa0b172ce68cecf3d7850"
+  },
+  {
+    "id": "Qingyun",
+    "sourceId": "Qingjun",
+    "name": "青筠",
+    "expression": "happy",
+    "path": "Assets/Art/Portraits/Bosses/V3/Qingjun/happy.png",
+    "sha256": "0e7567d3190ee92a5d5824ebbda4c2ab9c867a80d4d2e66393fa72f3fe2b7164"
+  },
+  {
+    "id": "Qingyun",
+    "sourceId": "Qingjun",
+    "name": "青筠",
+    "expression": "angry",
+    "path": "Assets/Art/Portraits/Bosses/V3/Qingjun/angry.png",
+    "sha256": "4fd4738896644dd5d83b58cbddf6a2c32047f0b414714ee01b4f058bea7af942"
+  },
+  {
+    "id": "Qingyun",
+    "sourceId": "Qingjun",
+    "name": "青筠",
+    "expression": "surprised",
+    "path": "Assets/Art/Portraits/Bosses/V3/Qingjun/surprised.png",
+    "sha256": "0c0d2f79142bab2fa47d6fa65727c2d660a9fa095699ea93a575259aadd0560d"
+  },
+  {
+    "id": "Qingyun",
+    "sourceId": "Qingjun",
+    "name": "青筠",
+    "expression": "smug",
+    "path": "Assets/Art/Portraits/Bosses/V3/Qingjun/smug.png",
+    "sha256": "737bb67330cbb65ce47c5c91650763082c581a2b948cd674c61b161e4edf1acb"
+  },
+  {
+    "id": "Qingyun",
+    "sourceId": "Qingjun",
+    "name": "青筠",
+    "expression": "defeated",
+    "path": "Assets/Art/Portraits/Bosses/V3/Qingjun/defeated.png",
+    "sha256": "449696888fe4055e1ee51e2a4e746068c93c8b824dca770223fbfe4967a06044"
+  },
+  {
+    "id": "Dailing",
+    "sourceId": "Dailing",
+    "name": "黛泠",
+    "expression": "neutral",
+    "path": "Assets/Art/Portraits/Bosses/V3/Dailing/neutral.png",
+    "sha256": "5be866a3834d3733d799a397badb6b9440837d6bb034e129e03ff14d46d933be"
+  },
+  {
+    "id": "Dailing",
+    "sourceId": "Dailing",
+    "name": "黛泠",
+    "expression": "happy",
+    "path": "Assets/Art/Portraits/Bosses/V3/Dailing/happy.png",
+    "sha256": "4e1854482c3f1082f3057372081324e717584c2012ace2b4ebc205e606a9c4b0"
+  },
+  {
+    "id": "Dailing",
+    "sourceId": "Dailing",
+    "name": "黛泠",
+    "expression": "angry",
+    "path": "Assets/Art/Portraits/Bosses/V3/Dailing/angry.png",
+    "sha256": "0ae66e56c32a0f7637c5cb3659075b09701711a36fff403405e8846a6e95ab8b"
+  },
+  {
+    "id": "Dailing",
+    "sourceId": "Dailing",
+    "name": "黛泠",
+    "expression": "surprised",
+    "path": "Assets/Art/Portraits/Bosses/V3/Dailing/surprised.png",
+    "sha256": "1e433346fcf7828f2bfb6e7755123da02b9ca6b58974158f21cd784472941640"
+  },
+  {
+    "id": "Dailing",
+    "sourceId": "Dailing",
+    "name": "黛泠",
+    "expression": "smug",
+    "path": "Assets/Art/Portraits/Bosses/V3/Dailing/smug.png",
+    "sha256": "728d9376a67f59850fe1d0262535cbc9776daea78cffa06ebfe4340798b36814"
+  },
+  {
+    "id": "Dailing",
+    "sourceId": "Dailing",
+    "name": "黛泠",
+    "expression": "defeated",
+    "path": "Assets/Art/Portraits/Bosses/V3/Dailing/defeated.png",
+    "sha256": "60675e8aa924647b754c95f47afdb41ec70936a56c6d444bee965a646e6b57e1"
+  },
+  {
+    "id": "Danxia",
+    "sourceId": "Danxia",
+    "name": "丹霞",
+    "expression": "neutral",
+    "path": "Assets/Art/Portraits/Bosses/V3/Danxia/neutral.png",
+    "sha256": "e98f83dfb0753ac828fb4d420ab3b9f78997481fdeaf126f4908d758596f64a9"
+  },
+  {
+    "id": "Danxia",
+    "sourceId": "Danxia",
+    "name": "丹霞",
+    "expression": "happy",
+    "path": "Assets/Art/Portraits/Bosses/V3/Danxia/happy.png",
+    "sha256": "c6bd243baa388a624551d6566d19383613eef92a8c65e161d98ecf73be4e3a87"
+  },
+  {
+    "id": "Danxia",
+    "sourceId": "Danxia",
+    "name": "丹霞",
+    "expression": "angry",
+    "path": "Assets/Art/Portraits/Bosses/V3/Danxia/angry.png",
+    "sha256": "bc859c138b77eeaeb637767b9f8a7abe7b5275f1a6dd947e5a2116b5836ef31b"
+  },
+  {
+    "id": "Danxia",
+    "sourceId": "Danxia",
+    "name": "丹霞",
+    "expression": "surprised",
+    "path": "Assets/Art/Portraits/Bosses/V3/Danxia/surprised.png",
+    "sha256": "623d71ead15ef090dd0e487c7b97697e80f0c01d37c502b1a26455cd723cb3b1"
+  },
+  {
+    "id": "Danxia",
+    "sourceId": "Danxia",
+    "name": "丹霞",
+    "expression": "smug",
+    "path": "Assets/Art/Portraits/Bosses/V3/Danxia/smug.png",
+    "sha256": "b7a8782fd3250240573ad123ba14ffeb994c41ccea32d19cf0b307f77867e5c2"
+  },
+  {
+    "id": "Danxia",
+    "sourceId": "Danxia",
+    "name": "丹霞",
+    "expression": "defeated",
+    "path": "Assets/Art/Portraits/Bosses/V3/Danxia/defeated.png",
+    "sha256": "15b854ec9282d8be3cc3d436f539449a47ac08c49302ad5539875c44b7a704f3"
+  },
+  {
+    "id": "Yunling",
+    "sourceId": "Yunling",
+    "name": "云翎",
+    "expression": "neutral",
+    "path": "Assets/Art/Portraits/Bosses/V3/Yunling/neutral.png",
+    "sha256": "f3b1e14287a24c8ce3e368b13613882bfa68babed89d5b33bc0ef1b1497cb6c2"
+  },
+  {
+    "id": "Yunling",
+    "sourceId": "Yunling",
+    "name": "云翎",
+    "expression": "happy",
+    "path": "Assets/Art/Portraits/Bosses/V3/Yunling/happy.png",
+    "sha256": "359cfd67e0777e9ec6bf496624875a60f53b1b0558ef1281e1056724a9744fee"
+  },
+  {
+    "id": "Yunling",
+    "sourceId": "Yunling",
+    "name": "云翎",
+    "expression": "angry",
+    "path": "Assets/Art/Portraits/Bosses/V3/Yunling/angry.png",
+    "sha256": "3797ded8f7c6bf7cbe98bf0da9c1b54534d5e2b1b91b21d61bbb7aec1cd3debc"
+  },
+  {
+    "id": "Yunling",
+    "sourceId": "Yunling",
+    "name": "云翎",
+    "expression": "surprised",
+    "path": "Assets/Art/Portraits/Bosses/V3/Yunling/surprised.png",
+    "sha256": "e8490b7622555a5b2c384609d56c93abf8004cb864f16f191451cf8e6f2624ae"
+  },
+  {
+    "id": "Yunling",
+    "sourceId": "Yunling",
+    "name": "云翎",
+    "expression": "smug",
+    "path": "Assets/Art/Portraits/Bosses/V3/Yunling/smug.png",
+    "sha256": "3e42ad999945bbdcdda94c8bce343eff47e7cbc8ee20fca2f88dca3124ef0e39"
+  },
+  {
+    "id": "Yunling",
+    "sourceId": "Yunling",
+    "name": "云翎",
+    "expression": "defeated",
+    "path": "Assets/Art/Portraits/Bosses/V3/Yunling/defeated.png",
+    "sha256": "aa408d5205aeba683e27081928255b485ebba14f1f05dc2b689153cd9b20ab5d"
+  },
+  {
+    "id": "Jinhua",
+    "sourceId": "Jinhua",
+    "name": "缙华",
+    "expression": "neutral",
+    "path": "Assets/Art/Portraits/Bosses/V3/Jinhua/neutral.png",
+    "sha256": "c28945eaa24d4051ce6a43f6d2767b0f46b9c9b88d059cc6c71660a89371fd52"
+  },
+  {
+    "id": "Jinhua",
+    "sourceId": "Jinhua",
+    "name": "缙华",
+    "expression": "happy",
+    "path": "Assets/Art/Portraits/Bosses/V3/Jinhua/happy.png",
+    "sha256": "718b22a7170d9242efed30143c16cb45de51e4da9ef44149ac26b546108ee653"
+  },
+  {
+    "id": "Jinhua",
+    "sourceId": "Jinhua",
+    "name": "缙华",
+    "expression": "angry",
+    "path": "Assets/Art/Portraits/Bosses/V3/Jinhua/angry.png",
+    "sha256": "b0eab4dcc9a8f37635b2701ded7a605fba2621f46009f7418c249b21a890900d"
+  },
+  {
+    "id": "Jinhua",
+    "sourceId": "Jinhua",
+    "name": "缙华",
+    "expression": "surprised",
+    "path": "Assets/Art/Portraits/Bosses/V3/Jinhua/surprised.png",
+    "sha256": "2447af0f5e35590344f1b400396ee40e6878e0a23828303f32e4220b2354e524"
+  },
+  {
+    "id": "Jinhua",
+    "sourceId": "Jinhua",
+    "name": "缙华",
+    "expression": "smug",
+    "path": "Assets/Art/Portraits/Bosses/V3/Jinhua/smug.png",
+    "sha256": "fac5d02f2352d4aeafb74d5ec9b19ae90c13f673b382a784d2c901d99996b49e"
+  },
+  {
+    "id": "Jinhua",
+    "sourceId": "Jinhua",
+    "name": "缙华",
+    "expression": "defeated",
+    "path": "Assets/Art/Portraits/Bosses/V3/Jinhua/defeated.png",
+    "sha256": "6e787a66ed1246eab37402631d5e08b7f8ce9a631f967360d5c91988e0bb8552"
+  },
+  {
+    "id": "Yuchuan",
+    "sourceId": "Yuchuan",
+    "name": "渝川",
+    "expression": "neutral",
+    "path": "Assets/Art/Portraits/Bosses/V3/Yuchuan/neutral.png",
+    "sha256": "0e4a0c9a950592e40e06c8fcf3d7a9f12f07261f32f36d876849a84123a95f9f"
+  },
+  {
+    "id": "Yuchuan",
+    "sourceId": "Yuchuan",
+    "name": "渝川",
+    "expression": "happy",
+    "path": "Assets/Art/Portraits/Bosses/V3/Yuchuan/happy.png",
+    "sha256": "77e959c07aedd17fec55511cf037f0f349617a00ef3cf3a958f78bf44ebbb6ed"
+  },
+  {
+    "id": "Yuchuan",
+    "sourceId": "Yuchuan",
+    "name": "渝川",
+    "expression": "angry",
+    "path": "Assets/Art/Portraits/Bosses/V3/Yuchuan/angry.png",
+    "sha256": "ca948bf0fd5eb6fd37762c126b558c9388c0b923e996562602d76ea52128c74c"
+  },
+  {
+    "id": "Yuchuan",
+    "sourceId": "Yuchuan",
+    "name": "渝川",
+    "expression": "surprised",
+    "path": "Assets/Art/Portraits/Bosses/V3/Yuchuan/surprised.png",
+    "sha256": "95a0b93259342a8e0eb713b3f75c8730bb9310277b2b4a318cffee41d2bf5a63"
+  },
+  {
+    "id": "Yuchuan",
+    "sourceId": "Yuchuan",
+    "name": "渝川",
+    "expression": "smug",
+    "path": "Assets/Art/Portraits/Bosses/V3/Yuchuan/smug.png",
+    "sha256": "08f008cccd6f5d59f286f13f143a12bf8a3b65f8e0a0e0ac5377b8a92673880b"
+  },
+  {
+    "id": "Yuchuan",
+    "sourceId": "Yuchuan",
+    "name": "渝川",
+    "expression": "defeated",
+    "path": "Assets/Art/Portraits/Bosses/V3/Yuchuan/defeated.png",
+    "sha256": "adbac550c1f8e60d5cc7f0a5088ba2aad765ad128fffd1e765b62173c92db2aa"
+  }
+]

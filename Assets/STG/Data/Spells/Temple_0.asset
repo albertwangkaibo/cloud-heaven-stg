@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fb660ab0ae6e9d41b64f464d0415df5, type: 3}
+  m_Name: Temple_0
+  m_EditorClassIdentifier: 
+  design: {fileID: 11400000, guid: 3f41bfb70a781a842a0e6690e4c15e91, type: 2}
+  nonSpell: 1
+  multiEmitter: 0
+  bulletIndex: 2
+  spellName: "\u975E\u7B26 \xB7 \u4E09\u6627\u7089\u706B"
+  kind: 4
+  count: 18
+  interval: 0.7
+  angle: -90
+  spread: 110
+  rotationSpeed: -18
+  speed: 2.2
+  acceleration: 0
+  turnDelay: 1.2
+  turnAngle: 32
+  laneSpacing: 9
+  swayAngle: 22
+  normalLaserCount: 3
+  easyLaserCount: 2
+  normalAimedCount: 5
+  easyAimedCount: 3
+  comboLaserEvery: 5
+  emitterOffset: {x: 0, y: 0}
+  color: {r: 1, g: 1, b: 1, a: 1}
+  sprite: {fileID: 21300000, guid: adf218c3d8d31774d91beca72a97c0ea, type: 3}
+  radius: 0.065
+  duration: 50
+  bossHP: 7450
+  easyDensity: 0.6
+  easySpeed: 0.73
+  laserWarning: 1.2
+  laserActive: 0.6
+  laserWidth: 0.14

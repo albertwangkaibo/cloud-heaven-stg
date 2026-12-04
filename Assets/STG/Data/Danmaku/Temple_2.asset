@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a41e15856187a32498dde11b92810293, type: 3}
+  m_Name: Temple_2
+  m_EditorClassIdentifier: 
+  timeline: {fileID: 11400000, guid: 8e991804bea53124bab55f218ad63f7c, type: 2}
+  theme: "\u5C1A\u672A\u51B7\u5374\u7684\u5343\u5E74\u7089\u706B / \u7F19\u4E91\u5BFA\u5916\u5C71\u5883"
+  image: "\u7089\u7B26\u300C\u4E5D\u8F6C\u672A\u6210\u7684\u91D1\u4E39\u300D"
+  primaryType: EmberSeed
+  secondaryType: Flame
+  dodge: "数母弹两种开裂时刻，借炉口喷火通过后的空档斜穿。"
+  expectedDifficulty: "Normal \u4E2D\u6BB5"
+  previousDifference: "下药、开炉、双炉定时。需要辨识相邻拍的路线变化。"
+  secondaryDescription: "同一组内由当前一拍触发的应答。"
+  mechanism: 32
+  primaryColor: {r: 1, g: 0.89, b: 0.68, a: 1}
+  secondaryColor: {r: 1, g: 1, b: 1, a: 1}
+  levels:
+  - count: 7
+    aimedCount: 1
+    interval: 1.13
+    speed: 1.98
+    spread: 22
+    gap: 2.01
+    warning: 1.65
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 3
+  - count: 9
+    aimedCount: 2
+    interval: 1
+    speed: 2.48
+    spread: 22
+    gap: 1.5
+    warning: 1.55
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 4
+  - count: 11
+    aimedCount: 2
+    interval: 0.91
+    speed: 2.65
+    spread: 22
+    gap: 1.38
+    warning: 1.47
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 5
+  - count: 13
+    aimedCount: 3
+    interval: 0.84
+    speed: 2.83
+    spread: 22
+    gap: 1.29
+    warning: 1.4
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 6
+  cycle: 6
+  rest: 1.4
+  primaryEnabled: 1
+  secondaryEnabled: 1

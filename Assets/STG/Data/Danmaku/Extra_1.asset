@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a41e15856187a32498dde11b92810293, type: 3}
+  m_Name: Extra_1
+  m_EditorClassIdentifier: 
+  timeline: {fileID: 11400000, guid: 34e900f88bd602e419ccdd33ff2cfea8, type: 2}
+  theme: "\u7AEF\u7740\u76D6\u7897\u8336\u7684\u767E\u5E74\u6C5F\u68A6 / \u91D1\u521A\u7891\xB7\u5609\u9675\u6C5F"
+  image: "\u6C5F\u7B26\u300C\u5609\u9675\u767E\u5E74\u68A6\u300D"
+  primaryType: Butterfly
+  secondaryType: Scale
+  dodge: "弧潮先离岸再折回，过掉上游后沿另一岸让开贴岸浪。"
+  expectedDifficulty: "Normal \u540E\u6BB5/Extra\uFF0C\u4FDD\u5B88\u521D\u8C03"
+  previousDifference: "回潮、反折、贴岸。需要辨识相邻拍的路线变化。"
+  secondaryDescription: "同一组内由当前一拍触发的应答。"
+  mechanism: 38
+  primaryColor: {r: 0.96, g: 0.88, b: 1, a: 1}
+  secondaryColor: {r: 0.88, g: 0.97, b: 1, a: 1}
+  levels:
+  - count: 14
+    aimedCount: 1
+    interval: 1.13
+    speed: 2.06
+    spread: 21
+    gap: 2.25
+    warning: 1.65
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 3
+  - count: 18
+    aimedCount: 2
+    interval: 1
+    speed: 2.57
+    spread: 21
+    gap: 1.72
+    warning: 1.55
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 4
+  - count: 22
+    aimedCount: 2
+    interval: 0.91
+    speed: 2.75
+    spread: 21
+    gap: 1.6
+    warning: 1.47
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 5
+  - count: 25
+    aimedCount: 3
+    interval: 0.84
+    speed: 2.93
+    spread: 21
+    gap: 1.5
+    warning: 1.4
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 6
+  cycle: 6
+  rest: 1.4
+  primaryEnabled: 1
+  secondaryEnabled: 1

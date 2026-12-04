@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d56296da9beedb42a081b49da5daa32, type: 3}
+  m_Name: Final_7
+  m_EditorClassIdentifier: 
+  characterId: WindFairy
+  identity: Laser
+  dodge: "1.65\u79D2\u7EC6\u7EBF\u9501\u5B9A\u540E\u79BB\u5F00\uFF0C\u6D3B\u52A8\u540E\u56DE\u4F4D"
+  role: 8
+  path: 4
+  bullet: Laser
+  levels:
+  - count: 3
+    hp: 510
+    moveSpeed: 1
+    shotInterval: 3.4
+    bulletSpeed: 1.45
+    shotCount: 3
+  - count: 4
+    hp: 576
+    moveSpeed: 1.1
+    shotInterval: 3.4
+    bulletSpeed: 1.65
+    shotCount: 3
+  - count: 5
+    hp: 643
+    moveSpeed: 1.2
+    shotInterval: 3.3
+    bulletSpeed: 1.85
+    shotCount: 4
+  - count: 5
+    hp: 643
+    moveSpeed: 1.2
+    shotInterval: 3.3
+    bulletSpeed: 2.054
+    shotCount: 4
+  powerDrops: 1
+  pointDrops: 1
+  bombDrops: 0
+  lifeDrops: 0
+  score: 160
+  entryWarning: 1
+  lifetime: 9

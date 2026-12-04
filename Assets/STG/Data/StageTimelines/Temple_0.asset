@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d56296da9beedb42a081b49da5daa32, type: 3}
+  m_Name: Temple_0
+  m_EditorClassIdentifier: 
+  characterId: HearthWisp
+  identity: "双炉巡工"
+  dodge: "左右两股炉焰摆开后走交点外沿。"
+  role: 13
+  path: 9
+  bullet: EmberSeed
+  levels:
+  - count: 4
+    hp: 315
+    moveSpeed: 1
+    shotInterval: 2.05
+    bulletSpeed: 1.45
+    shotCount: 3
+  - count: 4
+    hp: 356
+    moveSpeed: 1.1
+    shotInterval: 1.692
+    bulletSpeed: 1.65
+    shotCount: 5
+  - count: 5
+    hp: 397
+    moveSpeed: 1.2
+    shotInterval: 1.625
+    bulletSpeed: 1.85
+    shotCount: 6
+  - count: 5
+    hp: 397
+    moveSpeed: 1.2
+    shotInterval: 1.317
+    bulletSpeed: 2.054
+    shotCount: 8
+  powerDrops: 1
+  pointDrops: 1
+  bombDrops: 0
+  lifeDrops: 0
+  score: 160
+  entryWarning: 1
+  lifetime: 9

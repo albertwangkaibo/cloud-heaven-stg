@@ -1,0 +1,14 @@
+[
+  {
+    "file": "Assets\\Shared\\TitleFonts\\MaShanZheng-Regular.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/mashanzheng/MaShanZheng-Regular.ttf",
+    "license": "SIL OFL 1.1",
+    "sha256": "6d2546bb189c732a8ca29af9e22457b152387d158aa459e4ac2ce1e51788b7fb"
+  },
+  {
+    "file": "Assets\\Shared\\TitleFonts\\CormorantGaramond-Italic.ttf",
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/cormorantgaramond/CormorantGaramond-Italic%5Bwght%5D.ttf",
+    "license": "SIL OFL 1.1",
+    "sha256": "0f48ea6abb2084537854f7174c470991a463b13036309e3b50a81511611c530d"
+  }
+]

@@ -1,0 +1,244 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0efe8c238e266f245aff2d6376050a52, type: 3}
+  m_Name: Mountain
+  m_EditorClassIdentifier: 
+  timeline: {fileID: 11400000, guid: 688af15a92349ff44a5415fdbecca692, type: 2}
+  stageId: Mountain
+  title: "Stage 5 \xB7 \u5609\u9675\u6C5F\u4E0A\u5439\u6765\u7684\u98CE"
+  location: "\u72EE\u5B50\u5CF0"
+  bossId: Yunling
+  bossTitle: "\u63A0\u8FC7\u6C5F\u9762\u7684\u5C71\u98CE\u4F7F\u8005"
+  storyPrefix: mountain
+  background: {fileID: 21300000, guid: c564d4972fe10b24892a2ee00e053a2d, type: 3}
+  backgroundKey: Peaks
+  stageMusic: Mountain
+  bossMusic: Mountain
+  stageDuration: 100
+  bossMoveAmplitude: 1.4
+  bossMoveSpeed: 0.7
+  phases:
+  - {fileID: 11400000, guid: 8a17c439f3ae70e4b84fc0fd25433573, type: 2}
+  - {fileID: 11400000, guid: b7cd0c06e2a4dd24ba138b877fdf97aa, type: 2}
+  - {fileID: 11400000, guid: a23f33ef80a6dfc4ab2d64f50fd3e268, type: 2}
+  waves:
+  - at: 2
+    enemy: LanternFairy
+    count: 4
+    path: 4
+    hp: 60
+    speed: 0.78
+    interval: 1.52
+    origin: {x: 4.2, y: 3.8}
+    spacing: 0.3
+    attack: 4
+  - at: 6.3
+    enemy: WindFairy
+    count: 4
+    path: 0
+    hp: 68
+    speed: 0.96
+    interval: 1.52
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 4
+  - at: 10.6
+    enemy: WindFairy
+    count: 5
+    path: 1
+    hp: 76
+    speed: 1.14
+    interval: 1.52
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 0
+  - at: 14.9
+    enemy: WindFairy
+    count: 4
+    path: 2
+    hp: 84
+    speed: 0.78
+    interval: 1.52
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 0
+  - at: 19.2
+    enemy: LanternFairy
+    count: 4
+    path: 3
+    hp: 60
+    speed: 0.96
+    interval: 1.52
+    origin: {x: -4.2, y: 3.8}
+    spacing: 0.3
+    attack: 1
+  - at: 23.5
+    enemy: WindFairy
+    count: 5
+    path: 4
+    hp: 68
+    speed: 1.14
+    interval: 1.52
+    origin: {x: 4.2, y: 3.8}
+    spacing: 0.3
+    attack: 1
+  - at: 27.8
+    enemy: WindFairy
+    count: 4
+    path: 0
+    hp: 76
+    speed: 0.78
+    interval: 1.52
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 2
+  - at: 32.1
+    enemy: WindFairy
+    count: 4
+    path: 1
+    hp: 84
+    speed: 0.96
+    interval: 1.52
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 2
+  - at: 36.4
+    enemy: LanternFairy
+    count: 5
+    path: 2
+    hp: 60
+    speed: 1.14
+    interval: 1.52
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 3
+  - at: 40.7
+    enemy: WindFairy
+    count: 4
+    path: 3
+    hp: 68
+    speed: 0.78
+    interval: 1.52
+    origin: {x: -4.2, y: 3.8}
+    spacing: 0.3
+    attack: 3
+  - at: 45
+    enemy: WindFairy
+    count: 4
+    path: 4
+    hp: 76
+    speed: 0.96
+    interval: 1.52
+    origin: {x: 4.2, y: 3.8}
+    spacing: 0.3
+    attack: 4
+  - at: 49.3
+    enemy: WindFairy
+    count: 5
+    path: 0
+    hp: 84
+    speed: 1.14
+    interval: 1.52
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 4
+  - at: 53.6
+    enemy: LanternFairy
+    count: 4
+    path: 1
+    hp: 60
+    speed: 0.78
+    interval: 1.52
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 0
+  - at: 57.9
+    enemy: WindFairy
+    count: 4
+    path: 2
+    hp: 68
+    speed: 0.96
+    interval: 1.52
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 0
+  - at: 62.2
+    enemy: WindFairy
+    count: 5
+    path: 3
+    hp: 76
+    speed: 1.14
+    interval: 1.52
+    origin: {x: -4.2, y: 3.8}
+    spacing: 0.3
+    attack: 1
+  - at: 66.5
+    enemy: WindFairy
+    count: 4
+    path: 4
+    hp: 84
+    speed: 0.78
+    interval: 1.52
+    origin: {x: 4.2, y: 3.8}
+    spacing: 0.3
+    attack: 1
+  - at: 70.8
+    enemy: LanternFairy
+    count: 4
+    path: 0
+    hp: 60
+    speed: 0.96
+    interval: 1.52
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 2
+  - at: 75.1
+    enemy: WindFairy
+    count: 5
+    path: 1
+    hp: 68
+    speed: 1.14
+    interval: 1.52
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 2
+  - at: 79.4
+    enemy: WindFairy
+    count: 4
+    path: 2
+    hp: 76
+    speed: 0.78
+    interval: 1.52
+    origin: {x: 0, y: 4.9}
+    spacing: 1.45
+    attack: 3
+  - at: 83.7
+    enemy: WindFairy
+    count: 4
+    path: 3
+    hp: 84
+    speed: 0.96
+    interval: 1.52
+    origin: {x: -4.2, y: 3.8}
+    spacing: 0.3
+    attack: 3
+  - at: 88
+    enemy: LanternFairy
+    count: 5
+    path: 4
+    hp: 60
+    speed: 1.14
+    interval: 1.52
+    origin: {x: 4.2, y: 3.8}
+    spacing: 0.3
+    attack: 4
+  extra: 0

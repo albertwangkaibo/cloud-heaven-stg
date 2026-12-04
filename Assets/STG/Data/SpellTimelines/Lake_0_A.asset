@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a41e15856187a32498dde11b92810293, type: 3}
+  m_Name: Lake_0_A
+  m_EditorClassIdentifier: 
+  timeline: {fileID: 0}
+  theme: "\u5012\u5F71\u4E2D\u7684\u7B2C\u4E8C\u8F6E\u6708\u4EAE / \u9EDB\u6E56\u5E7B\u6708"
+  image: "\u975E\u7B26 \xB7 \u6C34\u955C\u6D9F\u6F2A"
+  primaryType: SmallOrb
+  secondaryType: SmallOrb
+  dodge: "看清涟漪上一圈的缺口，穿过后再读下一圈。"
+  expectedDifficulty: "Normal \u4E2D\u6BB5"
+  previousDifference: "\u5EFA\u7ACB\u89D2\u8272\u6838\u5FC3\u5F39\u578B"
+  secondaryDescription: "\u65E0\u53E0\u52A0\u526F\u653B\u51FB"
+  mechanism: 3
+  primaryColor: {r: 1, g: 1, b: 1, a: 1}
+  secondaryColor: {r: 0.7, g: 0.9, b: 1, a: 1}
+  levels:
+  - count: 20
+    aimedCount: 2
+    interval: 0.474
+    speed: 1.65
+    spread: 90
+    gap: 1.8
+    warning: 1.6
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 5
+  - count: 32
+    aimedCount: 2
+    interval: 0.37
+    speed: 1.9
+    spread: 100
+    gap: 1.22
+    warning: 1.5
+    angularSpeed: 23
+    burstDelay: 1.6
+    burstCount: 6
+  - count: 37
+    aimedCount: 2
+    interval: 0.337
+    speed: 2.15
+    spread: 110
+    gap: 1.06
+    warning: 1.4
+    angularSpeed: 28
+    burstDelay: 1.6
+    burstCount: 7
+  - count: 43
+    aimedCount: 2
+    interval: 0.307
+    speed: 2.344
+    spread: 110
+    gap: 0.94
+    warning: 1.4
+    angularSpeed: 28
+    burstDelay: 1.6
+    burstCount: 7
+  cycle: 6.7
+  rest: 0
+  primaryEnabled: 1
+  secondaryEnabled: 1

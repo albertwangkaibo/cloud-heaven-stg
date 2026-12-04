@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a41e15856187a32498dde11b92810293, type: 3}
+  m_Name: Final_2_B
+  m_EditorClassIdentifier: 
+  timeline: {fileID: 0}
+  theme: "\u60E7\u6015\u88AB\u9057\u5FD8\u7684\u53E4\u8001\u5C71\u795E / \u4E5D\u5CF0\u4E4B\u5DC5"
+  image: "\u754C\u7B26\u300C\u73B0\u5B9E\u4E0E\u5E7B\u60F3\u7684\u63A5\u7F1D\u300D"
+  primaryType: Star
+  secondaryType: SmallOrb
+  dodge: "\u7B49\u5F85\u51FA\u5F39\u9501\u5B9A\u540E\u77ED\u8DDD\u79BB\u6A2A\u79FB\u5F15\u5F00\u81EA\u673A\u72D9\uFF0C\u4F11\u6B62\u671F\u56DE\u4E2D"
+  expectedDifficulty: "Normal \u540E\u6BB5/Extra\uFF0C\u4FDD\u5B88\u521D\u8C03"
+  previousDifference: "\u7531 CounterSpiral \u6539\u4E3A Bait\uFF0C\u907F\u5F39\u6307\u4EE4\u6539\u53D8"
+  secondaryDescription: "\u65E0\u53E0\u52A0\u526F\u653B\u51FB"
+  mechanism: 3
+  primaryColor: {r: 1, g: 0.82, b: 0.85, a: 1}
+  secondaryColor: {r: 0.7, g: 0.9, b: 1, a: 1}
+  levels:
+  - count: 9
+    aimedCount: 2
+    interval: 1.638
+    speed: 1.4025
+    spread: 54
+    gap: 2
+    warning: 1.6
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 5
+  - count: 10
+    aimedCount: 2
+    interval: 1.409
+    speed: 1.615
+    spread: 54
+    gap: 2
+    warning: 1.5
+    angularSpeed: 23
+    burstDelay: 1.6
+    burstCount: 6
+  - count: 11
+    aimedCount: 2
+    interval: 1.282
+    speed: 1.65
+    spread: 54
+    gap: 2
+    warning: 1.4
+    angularSpeed: 28
+    burstDelay: 1.6
+    burstCount: 7
+  - count: 13
+    aimedCount: 2
+    interval: 1.09
+    speed: 1.799
+    spread: 54
+    gap: 2
+    warning: 1.4
+    angularSpeed: 28
+    burstDelay: 1.6
+    burstCount: 7
+  cycle: 5.7
+  rest: 0
+  primaryEnabled: 1
+  secondaryEnabled: 1

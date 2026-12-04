@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a41e15856187a32498dde11b92810293, type: 3}
+  m_Name: Mountain_1
+  m_EditorClassIdentifier: 
+  timeline: {fileID: 11400000, guid: d139bef164700da40af086a2d55b9c04, type: 2}
+  theme: "\u63A0\u8FC7\u6C5F\u9762\u7684\u5C71\u98CE\u4F7F\u8005 / \u72EE\u5B50\u5CF0"
+  image: "\u98CE\u7B26\u300C\u5609\u9675\u6C5F\u4E0A\u884C\u821F\u300D"
+  primaryType: Scale
+  secondaryType: Needle
+  dodge: "在两道船尾之间先横移，再逆向绕开穿槽的快针。"
+  expectedDifficulty: "Normal \u4E2D\u6BB5"
+  previousDifference: "行舟、双尾流、逆风。需要辨识相邻拍的路线变化。"
+  secondaryDescription: "同一组内由当前一拍触发的应答。"
+  mechanism: 33
+  primaryColor: {r: 0.88, g: 0.97, b: 1, a: 1}
+  secondaryColor: {r: 1, g: 0.96, b: 0.86, a: 1}
+  levels:
+  - count: 9
+    aimedCount: 1
+    interval: 1.13
+    speed: 1.95
+    spread: 21
+    gap: 1.98
+    warning: 1.65
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 3
+  - count: 12
+    aimedCount: 2
+    interval: 1
+    speed: 2.44
+    spread: 21
+    gap: 1.48
+    warning: 1.55
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 4
+  - count: 14
+    aimedCount: 2
+    interval: 0.91
+    speed: 2.61
+    spread: 21
+    gap: 1.36
+    warning: 1.47
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 5
+  - count: 16
+    aimedCount: 3
+    interval: 0.84
+    speed: 2.78
+    spread: 21
+    gap: 1.27
+    warning: 1.4
+    angularSpeed: 18
+    burstDelay: 1.6
+    burstCount: 6
+  cycle: 6
+  rest: 1.4
+  primaryEnabled: 1
+  secondaryEnabled: 1
